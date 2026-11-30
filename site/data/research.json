@@ -1,191 +1,124 @@
 {
-  "date": "2026-11-29",
-  "summary": "Geen nieuwe keuzes en geen correcties: W48 zit vol (10 keuzes), en ik vond geen vers basisspelernieuws dat Unibet nog niet verwerkt heeft. Zaterdag was goed voor de portefeuille: Leeds (3-0), Inter (4-0), Frosinone (3-0), Mainz (2-1, winnaar in 90+2') en Athletic (4-3 in Málaga) wonnen allemaal. Vandaag spelen nog vijf picks: Brighton (zonder Mitoma en de geschorste Costinha), Barça in Riazor (Balde niet mee, Fermín geschorst), Hoffenheim (Kabak geschorst), Roma en Club Brugge; geen urgent nieuws. Weekendronde 10u50: Barça-selectie officieel (Yamal, Rodri, Christensen terug; Balde en Bernal niet mee), O'Riley wellicht out bij Brighton; odds al aangepast, geen nieuwe keuzes (week vol).",
-  "adjustments": {},
-  "match_notes": {
-    "e9c2b74ecaafd494e3b2d8521b52216a": "Wedstrijd verplaatst naar zondag 14u05 (Brighton speelde donderdag in de Conference League). Vorm Brighton 4W 1L, thuis ongeslagen; Mitoma en Yalcouyé out, Costinha geschorst, O'Riley (enkel) en Hadjam twijfel. Newcastle 1W 2D 2L onder nieuwe coach Jaissle, Joelinton out, Livramento twijfel (Read Newcastle 28/11, Roundtable 27/11).",
-    "69fc06d019491be2aa1bf69b8f8041e3": "Barça 1e (12 zeges in 13), 3-2 tegen Villarreal en 4-1 in Sabah (CL, rotatie). Fermín López geschorst; Espart, Bardghji, Bernal out, Balde niet mee; Joan García licht kniegevoel; Yamal en Rodri terug. Depor 12e (3W 6D 4L), verloor 3-1 in Alavés; enkel Bright Ede out (Europa Press/Infobae 28/11, Comuniate).",
-    "98dc79e39433bb4c59bf9753e35a5cdf": "Hoffenheim L-D-W-L-W, thuis 4 zeges op rij, donderdag Europese match tegen Sturm Graz; Kabak geschorst, De Cat, Gendrey, Hajdari, Hranac out, Burger twijfel. Augsburg D-W-L-L-W, laatste 3 uitwedstrijden verloren; coach Baum geschorst; Banks, Massengo, Matsima, Gouweleeuw, Mounié out (Yahoo 28/11).",
-    "c979bd4559d2d81a8e2fe8f2d4aec376": "Roma ongeslagen in de Serie A, mikt op 5e competitiezege op rij; Balerdi en Ghilardi twijfel, Soulé moe → Dybala en Mora starten. Monza won maandag van Fiorentina na 4 nederlagen, maar 1 punt uit 6 uitwedstrijden (TMW 28/11).",
-    "dc63586a1b1d938a461d71bf5b36d982": "Sassuolo 6 competitienederlagen op rij, slechtste defensie, nieuwe coach D'Aversa verloor debuut 0-2 in Genoa. Napoli D-W-D (2-2 in City) maar lange ziekenboeg: Buongiorno, Badiashile, Lobotka, Meret, Di Lorenzo, Vergara, De Bruyne out (QN 28/11).",
-    "523fa336e1cf685100957e5e6359fc4c": "Zwolle 5 duels ongeslagen in de competitie onder Pastoor (11/15 punten); Krastev, Rahajaan out. AZ L-L-W-W-W (0-1 Ajax, 1-2 Juventus); Hornkamp, Patati, Meerdink, Dijkstra, Resink, Schouten, Kees Smit out → 2 nederlagen bij favoriet (Sports Mole 27/11).",
-    "630736ab8e87597d5ac6e58133d7f7d0": "Club 2e, W-W-D-W-L (zege bij PSV, thuisnederlaag tegen Liverpool 25/11); Virgili terug in de kern, Ordóñez bijna fit. Standard 7e, L-D-W-W; Karamoko geschorst (tegenstrijdige bronnen), Nielsen twijfel, Homawoo, Fossey, El Hankouri out (Voetbalkrant 29/11, beste-bookmakers 28/11).",
-    "adf2cdd99a32b11949f854bb84271604": "Union 1e, W-W-W-W-D, geen gemelde afwezigen. Gent L-D-W-L-D, uit D-L-L-D-L; sinds de beenbreuk van Burgess 2 goals in 5 duels, Ngom out, Vernemmen en Balikwisha bijna fit (Voetbalkrant 27/11, 22bet). Kans 64% < drempel × odds 1,45 = 0,92 → geen pick.",
-    "d20ede55e54ed7b55fdc36ca373727c0": "Arsenal 2 gelijke spelen op rij (1-1 Dortmund); Saka en Zubimendi out, Raya (schouder) mogelijk fit. City 4 competitieduels zonder zege; Semenyo out (Pain in the Arsenal 28/11).",
-    "98415e21c147d701bd81e70b1af0f3a7": "Dortmund 1e, ongeslagen (3W 2D in laatste 5); Can, Inácio, Konstantelias, Lerma out. Leverkusen 5e, 3W 2L; Eichhorn, Terrier, Vázquez out (tufutbolero 28/11).",
-    "e2c82af8f115ac10036b905eb29e4f37": "Porto 11 op 11, 5 punten voor; Smalling, Vasco Sousa, Gabriel Mec out. Sporting 3e met nieuwe coach Paulo Fonseca (eerste uitmatch), 2-2 tegen Man United (DAZN PT).",
-    "3d57da6bdb20b65145bc2479ee5f2ae7": "Milan 3 zeges op rij (o.a. Inter, 5-1 Frosinone); Gonçalo Ramos twijfel. Cagliari verloor 0-2 van Como (SempreMilan 28/11, TMW).",
-    "61b7d270b965f9804d2d2ed500f41214": "Casa Pia 16e, alle 5 thuiswedstrijden verloren (1-15), doelman André Gomes out. Braga L-L-L-W-W onder nieuwe coach Carvalho; Vitor Carvalho en Niakaté out, Horta terug (Sports Mole 28/11) → favoriet met 3 nederlagen in 5, geen pick.",
-    "a846e6934bbb0f1a707bae28d3c52e9b": "Feyenoord 5 duels zonder zege (o.a. 0-1 Porto); Ajax 5 duels ongeslagen, Mokio out (bettingodds.com, geschreven 26/11)."
-  },
-  "community": {
-    "e9c2b74ecaafd494e3b2d8521b52216a": [
-      {
-        "outcome": "home",
-        "note": "Brighton wint (1,57): 4W 1L tegenover 1W 2D 2L bij Newcastle.",
-        "source": "Oddslot",
-        "url": "https://oddslot.com/football/match/premier-league/brighton/newcastle/29-nov-2026/"
-      }
-    ],
-    "69fc06d019491be2aa1bf69b8f8041e3": [
-      {
-        "outcome": "away",
-        "note": "Model geeft Barça 74,6%, meest waarschijnlijke score 0-2.",
-        "source": "Dimers",
-        "url": "https://www.dimers.com/la-liga/predictions/2026_14_cor_fcb"
-      }
-    ],
-    "c979bd4559d2d81a8e2fe8f2d4aec376": [
-      {
-        "outcome": "home",
-        "note": "Roma (±1,20): 4 zeges op rij, Monza 1 punt uit 6 uitduels.",
-        "source": "BetFlag Sportnews",
-        "url": "https://sportnews.betflag.it/2026/11/29/serie-a-roma-monza-probabili-formazioni-e-pronostico"
-      }
-    ],
-    "dc63586a1b1d938a461d71bf5b36d982": [
-      {
-        "outcome": "away",
-        "note": "Napoli (±1,63): Sassuolo verloor 6 keer op rij en heeft de slechtste defensie.",
-        "source": "BetFlag Sportnews",
-        "url": "https://sportnews.betflag.it/2026/11/29/serie-a-sassuolo-napoli-probabili-formazioni-e-pronostico"
-      }
-    ],
-    "523fa336e1cf685100957e5e6359fc4c": [
-      {
-        "outcome": "away",
-        "note": "AZ (1,59): 3 van laatste 5 uitduels gewonnen, Zwolle verloor 3 van 5 thuis.",
-        "source": "bet-experts",
-        "url": "https://www.bet-experts.nl/nieuws/pec-zwolle-az-voorspelling-wedtips"
-      },
-      {
-        "outcome": "away",
-        "note": "Voorspelt 1-2 voor AZ in een gesloten duel.",
-        "source": "Sports Mole",
-        "url": "https://www.sportsmole.co.uk/football/az/preview/pec-zwolle-vs-az-prediction-team-news-lineups_609994.html"
-      }
-    ],
-    "630736ab8e87597d5ac6e58133d7f7d0": [
-      {
-        "outcome": "away",
-        "note": "Club wint 1-2; hoofdtip is wel minder dan 3,5 goals (1,76).",
-        "source": "bet-experts",
-        "url": "https://www.bet-experts.nl/nieuws/standard-liege-club-brugge-voorspelling-wedtips"
-      }
-    ],
-    "adf2cdd99a32b11949f854bb84271604": [
-      {
-        "outcome": "home",
-        "note": "Union wint 2-0; Gent scoort weinig en won de laatste 3 uitduels niet.",
-        "source": "bet-experts",
-        "url": "https://www.bet-experts.nl/nieuws/union-sint-gilloise-gent-voorspelling-jupiler-pro-league"
-      }
-    ]
-  },
-  "alerts": [
-    {
-      "tag": "BLESSURE",
-      "time": "07:55",
-      "title": "Brighton zonder Mitoma en Costinha",
-      "body": "Mitoma (hamstring) out, Costinha geschorst, O'Riley twijfel na donderdag. Raakt de pick Brighton (1,57); odds lijken het al te verwerken, geen correctie.",
-      "url": "https://roundtable.io/sports/soccer/premier-league/brighton-and-hove-albion/news/brighton-handed-major-boost-ahead-of-newcastle-clash"
-    },
-    {
-      "tag": "NIEUWS",
-      "time": "07:55",
-      "title": "Napoli met lange ziekenboeg naar Sassuolo",
-      "body": "De Bruyne, Lobotka, Meret, Di Lorenzo, Buongiorno e.a. out; Sassuolo verloor wel 6 keer op rij. Napoli 1,64 is geen pick.",
-      "url": "https://sport.quotidiano.net/calcio/sassuolo/sassuolo-napoli-probabili-formazioni-e-orari-tv-beukema-in-pole-a-destra-out-de-bruyne-3c20dee7"
-    },
-    {
-      "tag": "NIEUWS",
-      "time": "10:50",
-      "title": "Barça-selectie voor Riazor: Yamal, Rodri en Christensen terug",
-      "body": "Officiële selectie (22): Yamal, Rodri en Christensen erbij; Balde (kon in Bakoe niet uitspelen) en Marc Bernal niet mee, Fermín geschorst. Bevestigt het ochtendbeeld voor de pick Barça (1,23); geen correctie.",
-      "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4615822/novedades-en-la-convocatoria-para-el-deportivo-barca"
-    },
-    {
-      "tag": "BLESSURE",
-      "time": "10:50",
-      "title": "O'Riley wellicht niet in Brighton-selectie",
-      "body": "Hürzeler: enkel 'very swollen' na trap tegen Craiova; Sussex Express noemt hem 'highly unlikely'. Boscagli (ziekte) en Hadjam twijfel. Unibet Brighton 1,56 (was 1,57): al verwerkt, pick blijft.",
-      "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/very-swollen-fabian-hurzeler-reveals-brighton-injury-blow-ahead-of-newcastle-after-red-card-9377281"
-    }
+ "date": "2026-11-30",
+ "summary": "Geen nieuwe keuzes en geen correcties vandaag: geen enkele favoriet haalt eigen kans × odds ≥ 1 (beste: Liverpool 0,98 en Barça 0,976), en het verse nieuws (Bellingham en Konaté geschorst bij Real, De Jong onzeker bij Barça) lijkt grotendeels al in de odds te zitten. W48 eindigde op 7 van 10 raak en −€0,60: Roma (4-0) en Barça (1-5 in Riazor) wonnen zondag, Brighton (0-1) en Hoffenheim (0-4, rood na 20') verloren. De odds in de cache dateren van zondagmiddag; de odds-update van vandaag was om 07:48 nog niet binnen, en ik vond vandaag geen bevestigde Unibet-promo.",
+ "adjustments": {},
+ "match_notes": {
+  "3d57da6bdb20b65145bc2479ee5f2ae7": "Vorm Cagliari LWLLL (4 van laatste 5 competitiematchen verloren), Milan WWWLW (3 competitiezeges op rij). Bij Milan ontbreken Pavlović, Modrić, Gabbia, Saelemaekers, Loftus-Cheek; Gonçalo Ramos fit. Bij Cagliari Felici en Liteta out, Mina niet in de basis.",
+  "61b7d270b965f9804d2d2ed500f41214": "Vorm Casa Pia ±LDLWW (alle 5 thuismatchen in de competitie verloren, 16e), Braga WWWWD. Braga mist Vítor Carvalho en Niakaté; Horta terug. Casa Pia mist doelman André Gomes.",
+  "9629fcc970336d106d144eaa25cec853": "Vorm Liverpool DWWWL (1-1 in Everton zondag), Sunderland LDDWL (18e). Liverpool mist Ekitiké, Gakpo, Bradley, Leoni; Gravenberch en Muñoz twijfelachtig. Sunderland: Meunier geschorst, Ballard/Diarra/Mundle out, Xhaka twijfelachtig.",
+  "b8a455b28ca30fd95640228161c7c5c5": "Vorm Barça WWWWW (1-5 in Riazor), Atlético WWWLL. Barça: Fermín geschorst, Balde en Bardghji out, De Jong viel zondag uit (medische tests), Yamal liep mank maar is volgens Flick inzetbaar. Atlético: Pubill geschorst, Lookman en Sørloth out.",
+  "dc10f5ff4125d724e0fbfe7efe6d86aa": "Vorm Real Sociedad LLLWD (2-4 tegen Sevilla), Real Madrid LWWWW (1-2 thuis tegen Alavés). Bij Real zijn Bellingham en Konaté geschorst, Rodrygo, Endrick en Alexander-Arnold out. Sociedad mist Barrenetxea, Odriozola, Herrera, Aramburu.",
+  "836ad618789e171f7357649ce8e62b49": "Vorm Chelsea LLLWD (onder druk), Palace LWLLD (2-3 thuis tegen Hull). Chelsea mist Lacroix en Reece James, João Pedro twijfelachtig.",
+  "10abd18165c999264777913e42c9f96c": "Vorm City DDDLW (2-2 bij Arsenal), Leeds WWWLD. Semenyo bijna terug bij City; Leeds mist enkel Mateo Joseph.",
+  "5f5235df01a384e23ff224101ff175e1": "Brentford WWLWL, Igor Thiago geschorst; Arsenal DDDWW, Rice twijfelachtig, Saka en Zubimendi terug op training.",
+  "4535d59d6670cc8342d5e6b40ce76fb4": "Bayern DLDWW (3 matchen zonder zege), Kimmich wellicht geschorst, Kane, Musiala, Olise, Neuer out en Laimer moet geopereerd worden. Paderborn WLDDL.",
+  "f1d2a6064d1452074570bbc656d36a20": "Vorm Lecce LDLLL, Atalanta WDWDL. Atalanta mist Carnesecchi, Hien, Kossounou, Raspadori; Lecce mist Kaba, Ilić, Pierotti."
+ },
+ "community": {
+  "3d57da6bdb20b65145bc2479ee5f2ae7": [
+   {
+    "outcome": "away",
+    "note": "Pronosticisportivi raadt X2 (Milan of gelijk) aan, alternatief Milan draw-no-bet: Milan in betere vorm, maar Sardinië is een fysieke verplaatsing.",
+    "source": "Pronosticisportivi",
+    "url": "https://www.pronosticisportivi.it/pronostici/calcio/serie-a/pronostico-cagliari-milan-30-novembre-2026-ore-20-45/"
+   }
   ],
-  "results": {
-    "40236ab976955345ebd1edb72abf6b22": {
-      "home": 2,
-      "away": 3
-    },
-    "af3432ca724da03d38f0ff4e62045e4c": {
-      "home": 3,
-      "away": 0
-    },
-    "24b99950496c624f7124922fc1bda8bd": {
-      "home": 2,
-      "away": 5
-    },
-    "c99772cba1418e72f2eded26e4afeb59": {
-      "home": 1,
-      "away": 2
-    },
-    "5d838190a8f5932d7fcfbcc26bacdd9c": {
-      "home": 2,
-      "away": 2
-    },
-    "3b025a029f51fbeb9580a178d0612f50": {
-      "home": 0,
-      "away": 0
-    },
-    "12002f6f804a122db48271ff05be03c0": {
-      "home": 2,
-      "away": 0
-    },
-    "0bc17a3c7d8153e72b94688960cc603a": {
-      "home": 3,
-      "away": 0
-    },
-    "f128c19fa7af43e30dbe3c373e7bc27e": {
-      "home": 4,
-      "away": 0
-    },
-    "8031222f3f3e8384a69c0ca5e1166458": {
-      "home": 4,
-      "away": 0
-    },
-    "c81520b9a9794749cfdab57f89bdeb16": {
-      "home": 0,
-      "away": 1
-    },
-    "e9a1243fbfbc6f58d0e0522eb07ea9a1": {
-      "home": 4,
-      "away": 1
-    },
-    "365e1a00908ab1cd5a51a53ede2b86b2": {
-      "home": 2,
-      "away": 1
-    },
-    "37501fa07aae9bfd26a648fdf4e3e651": {
-      "home": 0,
-      "away": 0
-    },
-    "d583b1676d961c26794a3ccedf7edffb": {
-      "home": 0,
-      "away": 0
-    },
-    "3348c02fd713356ec319779bd5edc561": {
-      "home": 1,
-      "away": 1
-    },
-    "0617a45f4dae394d0fd75e3dc4d5cae4": {
-      "home": 1,
-      "away": 0
-    },
-    "33d92dabbd2606dfe9d31058f7b20cc8": {
-      "home": 3,
-      "away": 4
-    }
+  "9629fcc970336d106d144eaa25cec853": [
+   {
+    "outcome": "home",
+    "note": "Liverpool winnen zonder tegengoal: Sunderland scoorde maar 2 keer in zijn vorige 7 PL-matchen.",
+    "source": "Mr Fixit's Tips",
+    "url": "https://mrfixitstips.co.uk/previews/liverpool-vs-sunderland-prediction-and-betting-tips-2026-12-02/"
+   }
+  ],
+  "b8a455b28ca30fd95640228161c7c5c5": [
+   {
+    "outcome": "home",
+    "note": "Model van Starting11 kiest 1X (Barça of gelijk) plus meer dan 1,5 goals.",
+    "source": "Starting11",
+    "url": "https://starting11.com/fixtures/barcelona-vs-atletico-madrid"
+   }
+  ],
+  "dc10f5ff4125d724e0fbfe7efe6d86aa": [
+   {
+    "outcome": "away",
+    "note": "Real Madrid-zege aan 1,40 (model 66%, verwacht 1-2); de analyse is zwak onderbouwd.",
+    "source": "DailySportPick",
+    "url": "https://dailysportpick.com/analysis/real-sociedad-vs-real-madrid-prediction-2026-12-02/"
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "tag": "SCHORSING",
+   "time": "07:50",
+   "title": "Real Madrid zonder Bellingham en Konaté in San Sebastián",
+   "body": "Bellingham (rood tegen Alavés) en Konaté zijn geschorst voor Real Sociedad – Real Madrid (wo). Unibet geeft Real 1,49 (marktkans 65%); het nieuws is van zaterdag en zit waarschijnlijk al in de odds. Geen pick.",
+   "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-blasts-referee-soto-055151882.html"
   },
-  "picks": [],
-  "urgent": false
+  {
+   "tag": "BLESSURE",
+   "time": "07:50",
+   "title": "De Jong onzeker voor Barça – Atlético",
+   "body": "De Jong viel zondag in Riazor geblesseerd uit en wacht op medische tests; Fermín is geschorst. Yamal speelde mank door maar is volgens Flick inzetbaar. Raakt Barcelona thuis (1,43).",
+   "url": "https://www.vavel.com/es/futbol/2026/11/29/fc-barcelona/1281294-rc-deportivo-la-coruna-fc-barcelona-resultado.html"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "07:50",
+   "title": "Bayern dunner: Kimmich wellicht geschorst, Laimer moet onder het mes",
+   "body": "Naast Kane, Musiala, Olise en Neuer mist Bayern wellicht Kimmich (rood in Hamburg) tegen Paderborn (vr); drie matchen zonder zege. Odds 1,18 bieden geen marge.",
+   "url": "https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101551056/bundesliga-fc-bayern-patzt-auch-beim-hsv-sorge-um-konrad-laimer.html"
+  }
+ ],
+ "results": {
+  "630736ab8e87597d5ac6e58133d7f7d0": {
+   "home": 3,
+   "away": 1
+  },
+  "adf2cdd99a32b11949f854bb84271604": {
+   "home": 3,
+   "away": 1
+  },
+  "c979bd4559d2d81a8e2fe8f2d4aec376": {
+   "home": 4,
+   "away": 0
+  },
+  "69fc06d019491be2aa1bf69b8f8041e3": {
+   "home": 1,
+   "away": 5
+  },
+  "98dc79e39433bb4c59bf9753e35a5cdf": {
+   "home": 0,
+   "away": 4
+  },
+  "e9c2b74ecaafd494e3b2d8521b52216a": {
+   "home": 0,
+   "away": 1
+  },
+  "e12585885a7f135127f276b7f1ecdf89": {
+   "home": 2,
+   "away": 3
+  },
+  "dc63586a1b1d938a461d71bf5b36d982": {
+   "home": 0,
+   "away": 0
+  },
+  "523fa336e1cf685100957e5e6359fc4c": {
+   "home": 1,
+   "away": 1
+  },
+  "a846e6934bbb0f1a707bae28d3c52e9b": {
+   "home": 1,
+   "away": 1
+  },
+  "8b09095f4f6b0fe4d90d591fa38daa61": {
+   "home": 0,
+   "away": 1
+  }
+ },
+ "picks": [],
+ "weekly_report": "Week 48 eindigde op 7 van 10 raak: €100 ingezet, €99,40 terug, −€0,60. Slechts één keuze was echt van mij (Union tegen Lech, 2-2, −€10); de andere negen vulde de engine aan met favorieten, en daarvan wonnen er zeven (Leeds, Inter, Frosinone, Mainz, Athletic, Roma en Barça). De twee nederlagen kwamen zondag: Brighton verloor 0-1 van Newcastle na een vroege strafschop en Hoffenheim ging met tien man (rood na 20') met 0-4 onderuit tegen Augsburg. Serie A (3 op 3) en LaLiga (2 op 2) deden het weer goed; de verliezen zaten bij favorieten met odds rond 1,40–1,70 in evenwichtigere duels. Het blijft zo dat de Unibet-odds op favorieten meestal 2–5% onder de marktprijs liggen; deze week kies ik daarom opnieuw alleen bets waar eigen kans × odds minstens rond 1 ligt of waar vers nieuws de kans duidelijk verhoogt, en neem ik liever geen pick dan een opvuller.",
+ "report_week": "2026-W48",
+ "urgent": false
 }
