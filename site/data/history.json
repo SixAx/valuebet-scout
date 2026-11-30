@@ -5128,13 +5128,15 @@
    "ev": 0.1298,
    "score": 8.5,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.744,
-   "clv": 0.0098
+   "clv": 0.0098,
+   "result": "3-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "0617a45f4dae394d0fd75e3dc4d5cae4|draw",
@@ -5172,13 +5174,15 @@
    "ev": 0.0646,
    "score": 7.0,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.81,
-   "clv": 0.1813
+   "clv": 0.1813,
+   "result": "0-4",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "99459b90f3e732106e09585bf94b36b4|home",
@@ -5239,7 +5243,7 @@
    "ev": -0.019,
    "score": 5.2,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
@@ -5254,7 +5258,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-11-28T08:11:32Z",
    "pick_reason": "Automatisch aangevuld: 80% winkans, value −4,9% bij odds 1,19.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "4-0",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "69fc06d019491be2aa1bf69b8f8041e3|away",
@@ -5269,7 +5275,7 @@
    "ev": -0.0367,
    "score": 4.7,
    "tipped_at": "2026-11-27T06:09:01Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
@@ -5284,7 +5290,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-11-28T08:11:32Z",
    "pick_reason": "Automatisch aangevuld: 78% winkans, value −4,5% bij odds 1,23.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "1-5",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "dc63586a1b1d938a461d71bf5b36d982|away",
@@ -5299,13 +5307,15 @@
    "ev": -0.0419,
    "score": 3.6,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.742,
-   "clv": -0.0358
+   "clv": -0.0358,
+   "result": "0-0",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "e9c2b74ecaafd494e3b2d8521b52216a|home",
@@ -5320,7 +5330,7 @@
    "ev": -0.0501,
    "score": 3.5,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
@@ -5335,7 +5345,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-11-28T08:11:32Z",
    "pick_reason": "Automatisch aangevuld: 61% winkans, value −4,6% bij odds 1,56.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "0-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "24b99950496c624f7124922fc1bda8bd|away",
@@ -5373,13 +5385,15 @@
    "ev": -0.0836,
    "score": 2.8,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.577,
-   "clv": -0.0679
+   "clv": -0.0679,
+   "result": "1-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "98dc79e39433bb4c59bf9753e35a5cdf|home",
@@ -5394,7 +5408,7 @@
    "ev": -0.078,
    "score": 2.6,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
@@ -5409,7 +5423,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-11-28T08:11:32Z",
    "pick_reason": "Automatisch aangevuld: 56% winkans, value −5,0% bij odds 1,70.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "0-4",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "adf2cdd99a32b11949f854bb84271604|home",
@@ -5424,13 +5440,15 @@
    "ev": -0.1057,
    "score": 2.6,
    "tipped_at": "2026-11-23T06:11:05Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.55,
-   "clv": -0.0323
+   "clv": -0.0323,
+   "result": "3-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "c81520b9a9794749cfdab57f89bdeb16|away",
@@ -5468,13 +5486,15 @@
    "ev": 0.0903,
    "score": 7.8,
    "tipped_at": "2026-11-24T06:04:59Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.936,
-   "clv": -0.0073
+   "clv": -0.0073,
+   "result": "1-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "a846e6934bbb0f1a707bae28d3c52e9b|away",
@@ -5489,13 +5509,15 @@
    "ev": 0.0786,
    "score": 7.4,
    "tipped_at": "2026-11-24T06:04:59Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 2.969,
-   "clv": 0.1451
+   "clv": 0.1451,
+   "result": "1-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "7aa2e13c09deb4fbd70e62312e82a514|draw",
@@ -5533,13 +5555,15 @@
    "ev": 0.0588,
    "score": 6.7,
    "tipped_at": "2026-11-24T06:04:59Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.997,
-   "clv": -0.0242
+   "clv": -0.0242,
+   "result": "0-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "3d57da6bdb20b65145bc2479ee5f2ae7|away",
@@ -5596,13 +5620,15 @@
    "ev": -0.121,
    "score": 2.6,
    "tipped_at": "2026-11-24T06:04:59Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.597,
-   "clv": -0.0984
+   "clv": -0.0984,
+   "result": "3-1",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "14007bc0605bce3bd164b132254ba24c|draw",
@@ -5791,13 +5817,15 @@
    "ev": 0.04,
    "score": 5.8,
    "tipped_at": "2026-11-27T06:09:01Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.063,
-   "clv": 0.0459
+   "clv": 0.0459,
+   "result": "2-3",
+   "settled_at": "2026-11-30T06:49:30Z"
   },
   {
    "key": "dc10f5ff4125d724e0fbfe7efe6d86aa|draw",
@@ -6382,6 +6410,7 @@
   "2026-W44": "Week 44 eindigde op 5 van 10 raak: €92 ingezet, €73,70 terug, −€18,30 (−20%). De favorieten deden het behoorlijk (5 op 7, +€3,70), met Serie A (2 op 2) als uitschieter, maar Manchester City (0-1 tegen Brighton) en Bayern (2-2 tegen Dortmund) kostten geld. De drie risicobets (Zulte Waregem, Real Sociedad, Ipswich) gingen allemaal verloren en waren goed voor −€22; Ipswich speelde 2-2 en zat dus één goal van winst. Zeven van de tien bets werden automatisch aangevuld met favorieten met negatieve verwachte waarde. Deze week kies ik alleen bets waar Unibet boven de marktconsensus betaalt, met kleine bedragen op outsiders, en zet ik liever minder in dan de week vol te maken met krap geprijsde favorieten.",
   "2026-W45": "Week 45 eindigde op 5 van 10 raak: €83 ingezet, €73 terug, −€10 (−12%). Mijn vier eigen keuzes deden het slecht: enkel LASK won (4-0), terwijl de risicobets Betis (1-2 verlies in Dortmund), Atlético (0-2 tegen Bayern) en Bodø/Glimt (0-0 tegen Lille) alle drie misten, goed voor −€11,80; na twee weken staan de risicobets op 0 van 6. De zes automatisch aangevulde favorieten wonnen er vier (Leipzig, Bayern, Real Sociedad, Hoffenheim) en eindigden licht positief (+€1,80), maar met negatieve verwachte waarde is dat vooral geluk, zoals de nederlagen van City (3-1 in Nottingham) en Monaco (1-1 bij Le Mans) tonen. De Bundesliga was met 3 op 3 de beste competitie, de Champions League met 1 op 4 de slechtste. Deze week (interlandweek) kies ik pas iets als er weer odds zijn, beperk ik risicobets tot hoogstens één kleine inzet, en reken ik een dunne marge van 2-3% op een outsider niet meer als genoeg reden om in te zetten.",
   "2026-W46": "Week 46 (9–15 november) was een interlandweek: er stonden geen clubwedstrijden in de lijst, dus ik koos geen enkele bet en er werd niets ingezet of gewonnen (€0). Dat was bewust: op zondag lagen de odds voor het weekend van 20–22 november al klaar, maar geen enkele favoriet haalde eigen kans × odds ≥ 1, en picks die zes dagen vooraf vastliggen zonder opstellingsnieuws zijn een slechte ruil. Na drie weken staat de balans op W44 −€18,30 en W45 −€10; de favorieten draaiden licht positief, de risicobets (0 op 6) waren de grote verliespost. Deze week speel ik volgens de nieuwe strategie: vooral favorieten en 2–3 veilige combi's, hoogstens één kleine risicobet, en ik kies pas later in de week als het ploegnieuws vers is.",
-  "2026-W47": "Week 47 eindigde op 6 van 10 raak: €100 ingezet, €85 terug, −€15 (−15%). Alle tien bets waren favorieten die de engine automatisch aanvulde, want ik vond doorheen de week geen enkele bet met eigen kans × odds ≥ 1; ze hadden alle tien een verwachte waarde van −1,6% tot −4,4%. Serie A (3 op 4, o.a. Roma 1-5 in Parma en Juve 4-0) en de Bundesliga (2 op 2) deden het goed, maar drie gelijke spelen (Newcastle–Arsenal 2-2, Monaco–Auxerre 1-1, Atalanta–Inter 4-4) en het verlies van Go Ahead Eagles (0-1) kostten telkens €10. Na vier weken staat de balans op −€43,30 over €275 ingezet en nog geen enkele winstweek: met favorieten tegen Unibet-odds onder de marktprijs is er structureel geen voordeel. Deze week kies ik alleen bets waar Unibet minstens de eerlijke prijs betaalt of waar vers nieuws de kans duidelijk verhoogt, en laat ik liever budget liggen dan de week op te vullen."
+  "2026-W47": "Week 47 eindigde op 6 van 10 raak: €100 ingezet, €85 terug, −€15 (−15%). Alle tien bets waren favorieten die de engine automatisch aanvulde, want ik vond doorheen de week geen enkele bet met eigen kans × odds ≥ 1; ze hadden alle tien een verwachte waarde van −1,6% tot −4,4%. Serie A (3 op 4, o.a. Roma 1-5 in Parma en Juve 4-0) en de Bundesliga (2 op 2) deden het goed, maar drie gelijke spelen (Newcastle–Arsenal 2-2, Monaco–Auxerre 1-1, Atalanta–Inter 4-4) en het verlies van Go Ahead Eagles (0-1) kostten telkens €10. Na vier weken staat de balans op −€43,30 over €275 ingezet en nog geen enkele winstweek: met favorieten tegen Unibet-odds onder de marktprijs is er structureel geen voordeel. Deze week kies ik alleen bets waar Unibet minstens de eerlijke prijs betaalt of waar vers nieuws de kans duidelijk verhoogt, en laat ik liever budget liggen dan de week op te vullen.",
+  "2026-W48": "Week 48 eindigde op 7 van 10 raak: €100 ingezet, €99,40 terug, −€0,60. Slechts één keuze was echt van mij (Union tegen Lech, 2-2, −€10); de andere negen vulde de engine aan met favorieten, en daarvan wonnen er zeven (Leeds, Inter, Frosinone, Mainz, Athletic, Roma en Barça). De twee nederlagen kwamen zondag: Brighton verloor 0-1 van Newcastle na een vroege strafschop en Hoffenheim ging met tien man (rood na 20') met 0-4 onderuit tegen Augsburg. Serie A (3 op 3) en LaLiga (2 op 2) deden het weer goed; de verliezen zaten bij favorieten met odds rond 1,40–1,70 in evenwichtigere duels. Het blijft zo dat de Unibet-odds op favorieten meestal 2–5% onder de marktprijs liggen; deze week kies ik daarom opnieuw alleen bets waar eigen kans × odds minstens rond 1 ligt of waar vers nieuws de kans duidelijk verhoogt, en neem ik liever geen pick dan een opvuller."
  }
 }
