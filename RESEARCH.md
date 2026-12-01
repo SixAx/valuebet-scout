@@ -81,6 +81,17 @@ dat een favoriet nog sterker maakt.
    vandaag: officiële of verwachte opstellingen, last-minute blessures, en of Unibet een odds-achterstand heeft.
    Voeg alerts toe met het uur erbij en zet `"urgent": true` als er iets belangrijks is; nieuwe keuzes voor de
    weekportefeuille mag je toevoegen zolang de week onder 10 blijft. Er gaat dan automatisch een melding uit.
+8d. **Maandag: zelfkalibratie (op vraag van de gebruiker, sinds 1/12).** Draai `python3 scripts/calibrate.py` en
+   lees de uitkomst samen met de sectie **Kalibratie** onderaan dit bestand. Werk die sectie bij: vervang de cijfers
+   door de nieuwe en pas de regels aan als de data dat rechtvaardigen. Spelregels:
+   - Een regel aanpassen alleen bij n ≥ 20 in die groep én een duidelijk verschil (> 8 procentpunt rendement).
+     Kleinere groepen noteer je als "te volgen", zonder regel.
+   - Regels mogen strenger worden (een groep vermijden, een lagere inzet, een hogere drempel) of na nieuwe data een
+     eerdere strengere regel terugdraaien. De harde grenzen hieronder (budget, €30 max, 1 risicobet van €5, legs ≥ 60%)
+     versoepel je nooit zelf.
+   - Vermeld elke wijziging in 1 zin in het `weekly_report`.
+   - Op maandag commit je dan ook `RESEARCH.md` (enkel de sectie Kalibratie gewijzigd). De engine-drempels
+     (`AUTOFILL_MIN_P`, `AUTOFILL_MIN_EV` in `scripts/engine.py`) pas je niet zelf aan; stel het voor in de summary.
 9. Schrijf beide bestanden. Controleer met `python3 scripts/engine.py apply` dat er geen fout is. Zet daarna
    `site/data/latest.json`, `site/data/history.json` en `cache/` terug met `git checkout -- site/data/latest.json
    site/data/history.json cache`, en commit en push alleen de twee bestanden.
@@ -131,3 +142,24 @@ dat een favoriet nog sterker maakt.
 ```
 
 `value` bij een combi-boost = extra fractie op de winst (0.10 = +10%).
+
+## Kalibratie
+
+Laatst bijgewerkt: 2026-12-01 (W44–W48, 40 eigen bets, 235 gevolgde bets). Wordt elke maandag bijgewerkt (stap 8d).
+
+**Cijfers**
+- Weekresultaat: −€19,9 / −€12,0 / −€15,0 / −€0,6 (W44, W45, W47, W48). De verliezen komen vooral van eigen
+  keuzes buiten de favorieten: 1 op 8 raak, −80%. Automatisch aangevulde favorieten: 22 op 32, ±0%.
+- Favorieten < 1,80 met value ≥ −3%: +4,5% (n=42). Value −3 tot −6%: −4,8% (n=74). Value < −6%: −7,4% (n=41).
+- Uitfavorieten +9,1% (n=54), thuisfavorieten −9,3% (n=103). Mogelijk toeval: te volgen.
+- Per competitie (alle favorieten): Serie A +16,5% (n=20), Champions League +12,2% (n=21). Te volgen (n < 20):
+  Europa League −33% (n=19), Eredivisie −21% (n=13), Premier League −15% (n=13), Primeira Liga −16% (n=10).
+
+**Regels die nu gelden**
+1. Value telt: kies een favoriet bij voorkeur met eigen kans × odds ≥ 0,97. Tussen 0,94 en 0,97 alleen met een
+   duidelijke plus uit het onderzoek, en dan hoogstens €10. Onder 0,94 nooit. De engine vult in het weekend enkel
+   nog aan met ≥ 60% kans en value ≥ −4%.
+2. Geen eigen keuzes buiten de favorieten, behalve de ene risicobet van €5 met vers nieuws (stap 8).
+3. Inzet volgt de sterkte: €15–30 alleen bij value ≥ −2% en een schoon onderzoek (vorm oké, geen afwezige
+   basisspelers bij de favoriet); anders €5–10.
+4. Te volgen, nog geen regel: Europa League-favorieten (bijna n=20) en thuis- tegenover uitfavorieten.

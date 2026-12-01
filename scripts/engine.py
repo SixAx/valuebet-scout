@@ -859,6 +859,11 @@ MAX_RISKY_PICKS = 1       # hoogstens 1 risicobet per week (na 0 op 6 in W44-W45
 MAX_RISKY_STAKE = 5.0     # en daarop hoogstens €5
 COMBI_PICK_MIN_LEG_P = 0.60  # combi's in de weekportefeuille: enkel favorieten met minstens 60% winkans
 COMBI_PICK_MAX_LEGS = 4
+# Automatisch aanvullen (kalibratie 1/12, scripts/calibrate.py): favorieten met value ≥ −3% gaven +4,5%
+# over 42 bets, die met minder value −5 tot −7%. Daarom enkel nog aanvullen met ≥ 60% kans en value ≥ −4%;
+# liever een week met minder dan 10 bets dan opvulling met een te zware Unibet-marge.
+AUTOFILL_MIN_P = 0.60
+AUTOFILL_MIN_EV = -0.04
 
 
 def local_now():
@@ -990,7 +995,8 @@ def add_picks(history, top, research, autofill, matches=()):
     if autofill and local_now().weekday() >= 5 and room(PICK_STAKE):
         end = (local_now().replace(hour=23, minute=59) + timedelta(days=6 - local_now().weekday())).astimezone(timezone.utc)
         # enkel favorieten: risicobets worden nooit automatisch aangevuld
-        cands = [b for b in top if parse_dt(b["kickoff"]) <= end and not b.get("promo") and b["category"] == "safe"]
+        cands = [b for b in top if parse_dt(b["kickoff"]) <= end and not b.get("promo") and b["category"] == "safe"
+                 and b["p"] >= AUTOFILL_MIN_P and b["ev"] >= AUTOFILL_MIN_EV]
         cands.sort(key=lambda b: (b["ev"] < 0, -(b["score"] / 100 + b["ev"])))
         for b in cands:
             if not room(PICK_STAKE):
