@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T19:58:40Z",
+ "generated_at": "2026-12-01T06:47:17Z",
  "fetched_at": "2026-11-30T16:50:32Z",
- "research_date": "2026-11-30",
+ "research_date": "2026-12-01",
  "odds_remaining": "177",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -73,12 +73,19 @@
    "p_elo": null,
    "fair_odds": 1.28,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Tipsterio verwacht 3-1 voor Milan en speelt over 2,5 goals.",
+     "source": "Tipsterio",
+     "url": "https://tipsterio.de/sportwetten-tipps/ac-mailand-vs-parma-calcio-wett-tipp-prognose-06-12-2026"
+    }
+   ],
    "why": [
     "AC Milan is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AC Milan wint ongeveer 78%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,26; een eerlijke odds voor die kans is 1,28. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,60 terug als het lukt (winst €2,60). In ongeveer 22% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Milan (Amorim) LWWWW (0-1 in Cagliari), Parma DWLLL (0-3 in Frosinone, 17e). Modrić twijfelachtig, Gabbia en Saelemaekers out; bij Parma Romero out en Britschgi geblesseerd."
    ]
   },
   {
@@ -146,7 +153,7 @@
     "Bayern Munich is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayern Munich wint ongeveer 80%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,21; een eerlijke odds voor die kans is 1,26. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,10 terug als het lukt (winst €2,10). In ongeveer 20% van de gevallen verlies je je inzet.",
-    "Nieuws: Bayern DLDWW (3 matchen zonder zege), Kimmich wellicht geschorst, Kane, Musiala, Olise, Neuer out en Laimer moet geopereerd worden. Paderborn WLDDL."
+    "Nieuws: Bayern DLDWW (3 zonder zege: 0-0 in Hamburg), Kimmich geschorst na rood, Kane, Musiala, Neuer, Laimer, Saibari out, Olise twijfelachtig; dinsdag eerst Pokal tegen Hertha. Paderborn WLDDL (8-1 tegen Schalke). Geen pick: te veel basisspelers weg bij te lage odds."
    ]
   },
   {
@@ -214,7 +221,7 @@
     "Como is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Como wint ongeveer 67%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,47; een eerlijke odds voor die kans is 1,49. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,70 terug als het lukt (winst €4,70). In ongeveer 33% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Monza LLLWL (0-4 in Rome), Como WWLWW (3-0 tegen Juventus). Como speelt woensdag beker tegen Cremonese; Kean out tot eind januari, Milla en Valle vielen uit tegen Juventus. Monza mist Ngonge en Folorunsho."
    ]
   },
   {
@@ -280,16 +287,16 @@
    "community": [
     {
      "outcome": "home",
-     "note": "Liverpool winnen zonder tegengoal: Sunderland scoorde maar 2 keer in zijn vorige 7 PL-matchen.",
-     "source": "Mr Fixit's Tips",
-     "url": "https://mrfixitstips.co.uk/previews/liverpool-vs-sunderland-prediction-and-betting-tips-2026-12-02/"
+     "note": "Covers kiest Liverpool-winst (75% kans volgens Kalshi).",
+     "source": "Covers",
+     "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-13-2026"
     }
    ],
    "why": [
     "Liverpool is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 73%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,34; een eerlijke odds voor die kans is 1,38. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €13,40 terug als het lukt (winst €3,40). In ongeveer 27% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Liverpool DWWWL (1-1 in Everton zondag), Sunderland LDDWL (18e). Liverpool mist Ekitiké, Gakpo, Bradley, Leoni; Gravenberch en Muñoz twijfelachtig. Sunderland: Meunier geschorst, Ballard/Diarra/Mundle out, Xhaka twijfelachtig."
+    "Nieuws: Vorm Liverpool (coach Iraola) DWWWL: 1-1 in Everton, 3-0 in Brugge, 4-0 tegen Man Utd; Sunderland LDDWL. Liverpool mist Ekitiké, Bradley, Leoni; Gakpo en Gravenberch twijfelachtig. Sunderland: Meunier geschorst, Xhaka, Brobbey, Diarra, Ballard, Mundle en Le Fée out."
    ]
   },
   {
@@ -357,7 +364,7 @@
     "RC Lens is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat RC Lens wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,43; een eerlijke odds voor die kans is 1,48. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,30 terug als het lukt (winst €4,30). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Lens LLDLW (5-2 in Angers), Le Havre 5 nederlagen op rij en laatste. Le Havre mist de geschorsten Koffi en Mwanga, Samatta (rood) wacht op straf. Geen pick: Lens verloor 3 van de laatste 5."
    ]
   },
   {
@@ -425,7 +432,7 @@
     "Napoli is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Napoli wint ongeveer 71%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,35, terwijl een eerlijke odds voor die kans 1,41 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,50 terug als het lukt (winst €3,50). In ongeveer 29% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Napoli (Allegri) LDWDD, Lecce LLDLL. Di Lorenzo en Badiashile terug, Lobotka, Buongiorno en Meret out. Lecce mist Kaba, Pierotti en Ilić."
    ]
   },
   {
@@ -695,16 +702,16 @@
    "community": [
     {
      "outcome": "away",
-     "note": "Real Madrid-zege aan 1,40 (model 66%, verwacht 1-2); de analyse is zwak onderbouwd.",
-     "source": "DailySportPick",
-     "url": "https://dailysportpick.com/analysis/real-sociedad-vs-real-madrid-prediction-2026-12-02/"
+     "note": "Sports Mole voorspelt 1-2 voor Real Madrid.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-sociedad-vs-real-madrid-prediction-team-news-lineups_610212.html"
     }
    ],
    "why": [
     "Real Madrid is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Madrid wint ongeveer 65%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,48; een eerlijke odds voor die kans is 1,53. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,5% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,80 terug als het lukt (winst €4,80). In ongeveer 35% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Real Sociedad LLLWD (2-4 tegen Sevilla), Real Madrid LWWWW (1-2 thuis tegen Alavés). Bij Real zijn Bellingham en Konaté geschorst, Rodrygo, Endrick en Alexander-Arnold out. Sociedad mist Barrenetxea, Odriozola, Herrera, Aramburu."
+    "Nieuws: Vorm Real Sociedad DWLLL (2-4 tegen Sevilla), Real Madrid (Mourinho) WWWWL (1-2 tegen Alavés). Bellingham geschorst; Konaté volgens Sports Mole en Bernabéu Digital toch speelgerechtigd (gele kaart geschrapt). Rodrygo en Endrick out, Alexander-Arnold twijfelachtig. Sociedad mist Odriozola, Barrenetxea, Herrera en de geschorste Aramburu."
    ]
   },
   {
@@ -767,12 +774,19 @@
    "p_elo": null,
    "fair_odds": 1.66,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Covers kiest Chelsea (61%), Sportsgambler ook Chelsea-winst met 2-0.",
+     "source": "Covers",
+     "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-13-2026"
+    }
+   ],
    "why": [
     "Chelsea is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Chelsea wint ongeveer 60%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,61; een eerlijke odds voor die kans is 1,66. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 40% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Chelsea LLLWD (onder druk), Palace LWLLD (2-3 thuis tegen Hull). Chelsea mist Lacroix en Reece James, João Pedro twijfelachtig."
+    "Nieuws: Vorm Chelsea (Xabi Alonso) LLLWL: 3 nederlagen op rij. Palace LWLLD, laatste in de Premier League. Chelsea mist James, Hato, João Pedro, Lacroix, Gittens; Palace mist Sarr en Riad, Mateta terug. Geen pick: Chelsea in slechte vorm."
    ]
   },
   {
@@ -976,7 +990,7 @@
     "Sporting Lisbon is de favoriet. Volgens 14 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Sporting Lisbon wint ongeveer 80%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,15, terwijl een eerlijke odds voor die kans 1,25 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €11,50 terug als het lukt (winst €1,50). In ongeveer 20% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Sporting (sinds 7/11 Paulo Fonseca) LWWD, Marítimo 4 competitienederlagen op rij, aanvoerder Correia en Guzzo geschorst."
    ]
   },
   {
@@ -1044,7 +1058,7 @@
     "Tottenham Hotspur is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Tottenham Hotspur wint ongeveer 55%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,74; een eerlijke odds voor die kans is 1,80. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,40 terug als het lukt (winst €7,40). In ongeveer 45% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Spurs (De Zerbi) WWLWW, Fulham LDDDW (4 zonder zege, 17e). Spurs missen Savio, Tel, Xavi Simons, Odobert; Fulham twijfel over Andersen en Smith Rowe."
    ]
   },
   {
@@ -1246,16 +1260,22 @@
    "community": [
     {
      "outcome": "home",
-     "note": "Model van Starting11 kiest 1X (Barça of gelijk) plus meer dan 1,5 goals.",
-     "source": "Starting11",
-     "url": "https://starting11.com/fixtures/barcelona-vs-atletico-madrid"
+     "note": "MightyTips kiest Barça −1,5 handicap op 1,99.",
+     "source": "MightyTips",
+     "url": "https://www.mightytips.com/football-predictions/barcelona-vs-atletico-madrid-prediction-02-12-2026/"
+    },
+    {
+     "outcome": "home",
+     "note": "MrFixitsTips raadt beide ploegen scoren + over 2,5 of Barça & over 2,5 aan.",
+     "source": "MrFixitsTips",
+     "url": "https://mrfixitstips.co.uk/previews/barcelona-vs-atletico-madrid-prediction-and-betting-tips-2026-12-02/"
     }
    ],
    "why": [
     "Barcelona is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,38, terwijl een eerlijke odds voor die kans 1,47 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,1% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,80 terug als het lukt (winst €3,80). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Barça WWWWW (1-5 in Riazor), Atlético WWWLL. Barça: Fermín geschorst, Balde en Bardghji out, De Jong viel zondag uit (medische tests), Yamal liep mank maar is volgens Flick inzetbaar. Atlético: Pubill geschorst, Lookman en Sørloth out."
+    "Nieuws: Vorm Barça WWWWW (5-1 in Riazor), Atlético LLWWW. Barça: Fermín geschorst (beroep loopt), De Jong ±5 weken out (kuitspier, Crónica Global 1/12), Bardghji out, Balde twijfelachtig; Yamal wellicht basis. Atlético: Pubill geschorst, Sørloth en Lookman out."
    ]
   },
   {
@@ -1323,7 +1343,7 @@
     "Feyenoord is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Feyenoord wint ongeveer 77%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,19, terwijl een eerlijke odds voor die kans 1,29 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €11,90 terug als het lukt (winst €1,90). In ongeveer 23% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Feyenoord 1 punt uit de laatste 5 (DLLLL), St. Juste en Wessels out; Willem II laatste zonder competitiezege. Geen pick: Feyenoord in slechte vorm."
    ]
   },
   {
@@ -1459,7 +1479,7 @@
     "AS Roma is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AS Roma wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,68, terwijl een eerlijke odds voor die kans 1,78 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,80 terug als het lukt (winst €6,80). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Bologna (Palladino) WWWDD in de Serie A, Roma 5 competitiezeges op rij; Malen wellicht fit na enkelkneuzing, Pellegrini out."
    ]
   },
   {
@@ -1658,12 +1678,19 @@
    "p_elo": null,
    "fair_odds": 1.71,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Sportsgambler kiest City-winst en verwacht 2-0.",
+     "source": "Sportsgambler",
+     "url": "https://sportsgambler.com/betting-tips/manchester-city-vs-leeds-prediction"
+    }
+   ],
    "why": [
     "Manchester City is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,61, terwijl een eerlijke odds voor die kans 1,71 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm City DDDLW (2-2 bij Arsenal), Leeds WWWLD. Semenyo bijna terug bij City; Leeds mist enkel Mateo Joseph."
+    "Nieuws: Vorm City (Maresca) DDDLW, Leeds WWWLD (4-1 in Chelsea). Leeds mist de geschorste Bogle en Joseph; bij City is Semenyo bijna terug."
    ]
   },
   {
@@ -1998,12 +2025,19 @@
    "p_elo": null,
    "fair_odds": 1.56,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "The Stats Zone kiest PSG-winst en beide ploegen scoren.",
+     "source": "The Stats Zone",
+     "url": "https://www.thestatszone.com/toulouse-vs-paris-saint-germain-preview-team-news-prediction-243510"
+    }
+   ],
    "why": [
     "Paris Saint Germain is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Paris Saint Germain wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,44, terwijl een eerlijke odds voor die kans 1,56 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,40 terug als het lukt (winst €4,40). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: PSG 9 competitiezeges op rij (2-0 tegen Lorient), maar Doué en Kvaratskhelia lang out, Nuno Mendes twijfelachtig. Toulouse WDWLD, Messali out."
    ]
   },
   {
@@ -2275,7 +2309,7 @@
     "Braga is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Braga wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,38, terwijl een eerlijke odds voor die kans 1,56 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 11,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,80 terug als het lukt (winst €3,80). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Casa Pia ±LDLWW (alle 5 thuismatchen in de competitie verloren, 16e), Braga WWWWD. Braga mist Vítor Carvalho en Niakaté; Horta terug. Casa Pia mist doelman André Gomes."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -2535,7 +2569,7 @@
     "Dit is een risicobet. De kans dat Brentford wint is volgens 22 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 24%: zo'n 1 op 4 keer.",
     "Unibet betaalt wel 4,40, terwijl een eerlijke odds 4,13 zou zijn. Daardoor is de x-factor +6,6%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €44,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Brentford WWLWL, Igor Thiago geschorst; Arsenal DDDWW, Rice twijfelachtig, Saka en Zubimendi terug op training."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -2599,7 +2633,7 @@
     "Dit is een risicobet. De kans dat Leeds United wint is volgens 22 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 19%: zo'n 1 op 5 keer.",
     "Unibet betaalt wel 5,50, terwijl een eerlijke odds 5,20 zou zijn. Daardoor is de x-factor +5,9%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €55,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Vorm City DDDLW (2-2 bij Arsenal), Leeds WWWLD. Semenyo bijna terug bij City; Leeds mist enkel Mateo Joseph."
+    "Nieuws: Vorm City (Maresca) DDDLW, Leeds WWWLD (4-1 in Chelsea). Leeds mist de geschorste Bogle en Joseph; bij City is Semenyo bijna terug."
    ]
   },
   {
@@ -3268,28 +3302,28 @@
  "promos": [],
  "alerts": [
   {
+   "tag": "BLESSURE",
+   "time": "07:45",
+   "title": "De Jong ±5 weken out bij Barça",
+   "body": "Kuitspierblessure opgelopen in Riazor; hij mist Atlético woensdag en wellicht de rest van 2026. Samen met de schorsing van Fermín verzwakt dat Barça's middenveld; de Barça-odds (1,38) bieden geen value.",
+   "url": "https://cronicaglobal.elespanol.com/culemania/primer-equipo/20261201/pesadilla-hansi-flick-enfermeria-barca-futbolistas-lesionados/1003742816658_0.html"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "07:45",
+   "title": "Konaté toch speelgerechtigd tegen Real Sociedad",
+   "body": "Een gele kaart tegen Villarreal werd geschrapt, dus Konaté is volgens recentere bronnen niet geschorst; Bellingham mist wel de match. Kleine plus voor Real Madrid, maar bevestig met de officiële selectie.",
+   "url": "https://www.bernabeudigital.com/noticias/konate-listo-partido-clave-real-sociedad-349208"
+  },
+  {
    "tag": "SCHORSING",
-   "time": "07:50",
-   "title": "Real Madrid zonder Bellingham en Konaté in San Sebastián",
-   "body": "Bellingham (rood tegen Alavés) en Konaté zijn geschorst voor Real Sociedad – Real Madrid (wo). Unibet geeft Real 1,49 (marktkans 65%); het nieuws is van zaterdag en zit waarschijnlijk al in de odds. Geen pick.",
-   "url": "https://sports.yahoo.com/soccer/articles/jose-mourinho-blasts-referee-soto-055151882.html"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "07:50",
-   "title": "De Jong onzeker voor Barça – Atlético",
-   "body": "De Jong viel zondag in Riazor geblesseerd uit en wacht op medische tests; Fermín is geschorst. Yamal speelde mank door maar is volgens Flick inzetbaar. Raakt Barcelona thuis (1,43).",
-   "url": "https://www.vavel.com/es/futbol/2026/11/29/fc-barcelona/1281294-rc-deportivo-la-coruna-fc-barcelona-resultado.html"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "07:50",
-   "title": "Bayern dunner: Kimmich wellicht geschorst, Laimer moet onder het mes",
-   "body": "Naast Kane, Musiala, Olise en Neuer mist Bayern wellicht Kimmich (rood in Hamburg) tegen Paderborn (vr); drie matchen zonder zege. Odds 1,18 bieden geen marge.",
-   "url": "https://www.t-online.de/sport/fussball/bundesliga/fc-bayern-muenchen/id_101551056/bundesliga-fc-bayern-patzt-auch-beim-hsv-sorge-um-konrad-laimer.html"
+   "time": "07:45",
+   "title": "Kimmich geschorst tegen Paderborn",
+   "body": "Rood in Hamburg; met Kane, Musiala, Neuer en Laimer out speelt Bayern zwaar verzwakt. Odds 1,21 zijn dan te laag.",
+   "url": "https://sports.yahoo.com/soccer/articles/bayern-held-kimmichs-misbehaviour-paderborn-174838231.html"
   }
  ],
- "summary": "Geen nieuwe keuzes en geen correcties vandaag: geen enkele favoriet haalt eigen kans × odds ≥ 1 (beste: Liverpool 0,98 en Barça 0,976), en het verse nieuws (Bellingham en Konaté geschorst bij Real, De Jong onzeker bij Barça) lijkt grotendeels al in de odds te zitten. W48 eindigde op 7 van 10 raak en −€0,60: Roma (4-0) en Barça (1-5 in Riazor) wonnen zondag, Brighton (0-1) en Hoffenheim (0-4, rood na 20') verloren. De odds in de cache dateren van zondagmiddag; de odds-update van vandaag was om 07:48 nog niet binnen, en ik vond vandaag geen bevestigde Unibet-promo.",
+ "summary": "Geen nieuwe keuzes en geen correcties vandaag: geen enkele favoriet haalt eigen kans × odds ≥ 1 (beste: Como 0,984, Milan 0,981, Liverpool 0,974), en de odds in de cache dateren nog van maandagmiddag omdat de odds-update van vandaag om 07:45 nog niet binnen was. Gisteren won Milan met 0-1 in Cagliari (Rabiot) en speelde Braga 1-1 in Casa Pia (gelijkmaker in de 94e minuut). Belangrijkste nieuws: De Jong is ±5 weken out bij Barça, Konaté is volgens recentere bronnen tóch speelgerechtigd bij Real Madrid, en ik vond vandaag geen bevestigde Unibet-promo.",
  "portfolio": {
   "weeks": [
    {
@@ -3522,7 +3556,7 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 233,
+  "n": 235,
   "rows": [
    {
     "label": "0–30%",
@@ -3544,9 +3578,9 @@
    },
    {
     "label": "55–65%",
-    "n": 84,
-    "pred": 0.589,
-    "hit": 0.631
+    "n": 86,
+    "pred": 0.5892,
+    "hit": 0.6279
    },
    {
     "label": "65–75%",
@@ -3561,10 +3595,10 @@
     "hit": 0.76
    }
   ],
-  "clv": -0.0152,
-  "pred_avg": 0.5154,
-  "hit_avg": 0.5236,
-  "brier": 0.2104
+  "clv": -0.0159,
+  "pred_avg": 0.5161,
+  "hit_avg": 0.5234,
+  "brier": 0.2113
  },
  "settings": {
   "min_value": 0.03,
