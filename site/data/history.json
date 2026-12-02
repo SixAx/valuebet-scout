@@ -6512,7 +6512,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.275,
-   "clv": -0.0117
+   "clv": -0.0117,
+   "pick_odds": 1.24,
+   "pick_p": 0.7844,
+   "pick_ev": -0.0273,
+   "claude_pick": true,
+   "pick_week": "2026-W49",
+   "pick_stake": 10,
+   "pick_at": "2026-12-02T06:38:59Z",
+   "pick_reason": "Milan won 4 van de laatste 5 (o.a. 0-1 in Cagliari) en heeft deze week geen bekermatch, terwijl Parma 17e staat met DWLLL en Romero en Britschgi mist. Eigen kans 78% × 1,24 = 0,973: net boven de grens, en favorieten onder 1,80 met value ≥ −3% waren tot nu winstgevend. Omdat Modrić, Pavlović en Bartesaghi twijfelachtig zijn en de value onder −2% ligt, hou ik het op €10.",
+   "pick_auto": false
   },
   {
    "key": "cd4d6b19f7f06ffc538fbbb6984fb4c4|home",
