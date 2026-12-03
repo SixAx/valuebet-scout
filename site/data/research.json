@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "summary": "Eén keuze vandaag: AC Milan thuis tegen Parma (€10, odds 1,24); Milan speelt deze week geen beker en won 4 van de laatste 5. Como in Monza (eigen kans × odds 0,986) is de beste favoriet van de week, maar Como speelt vanavond eerst beker tegen Cremonese: die keuze stel ik uit tot na die match. Geen nieuwe uitslagen af te rekenen, geen bevestigde Unibet België-promo gevonden; let op: de marktkans voor Utrecht in Ajax–Utrecht is vertekend door een foute Betfair-exchangeprijs (1,16), dat is geen echte value.",
+ "date": "2026-12-03",
+ "summary": "Eén keuze vandaag: Real Madrid in Bilbao (€10, odds 1,64): Madrid won 4-0 tegen Real Sociedad, Bellingham is terug, maar Konaté valt wellicht weg en de value ligt net onder −2%, dus een kleine inzet. Leeds (beste value van de lijst) valt af na de 2-0 bij City: twee nederlagen in de laatste vijf. Como werd woensdag met 0-2 door Cremonese uit de beker gewipt; geen bevestigde Unibet België-promo gevonden en geen open bets om af te rekenen.",
  "adjustments": {},
  "match_notes": {
   "9629fcc970336d106d144eaa25cec853": "Vorm Liverpool (coach Iraola) DWWWL: 1-1 in Everton, 3-0 in Brugge, 4-0 tegen Man Utd; Sunderland LDDWL. Liverpool mist Ekitiké, Bradley, Leoni; Gakpo en Gravenberch twijfelachtig. Sunderland: Meunier geschorst, Xhaka, Brobbey, Diarra, Ballard, Mundle en Le Fée out.",
@@ -11,108 +11,49 @@
   "0c1ccc010b185ada698661a21316696c": "Vorm Spurs (De Zerbi) WWLWW, Fulham LDDDW (4 zonder zege, 17e). Spurs missen Savio, Tel, Xavi Simons, Odobert; Fulham twijfel over Andersen en Smith Rowe.",
   "4535d59d6670cc8342d5e6b40ce76fb4": "Bayern DLDWW (3 zonder zege: 0-0 in Hamburg), Kimmich geschorst na rood, Kane, Musiala, Neuer, Laimer, Saibari out, Olise twijfelachtig; dinsdag eerst Pokal tegen Hertha. Paderborn WLDDL (8-1 tegen Schalke). Geen pick: te veel basisspelers weg bij te lage odds.",
   "2d7a5b011f0c4376e6b5ecf66eb23c38": "PSG 9 competitiezeges op rij (2-0 tegen Lorient), maar Doué en Kvaratskhelia lang out, Nuno Mendes twijfelachtig. Toulouse WDWLD, Messali out.",
-  "a57d8cacc423d2a63545b240790dcdba": "Vorm Monza LLLWL, Como WWLWW en 3 zeges op rij (o.a. 3-0 tegen Juventus, winst tegen Sampdoria). Como speelt woensdag 2/12 om 21u eerst beker tegen Cremonese (Fantamagazine). Como mist Kean (januari), Jesús Rodríguez (2e helft december), Milla en Kambwala; Valle speelbaar. Monza mist Maye en Folorunsho, Ngonge grote twijfel (Sky Sport 1/12). Keuze uitgesteld tot na de bekermatch.",
+  "a57d8cacc423d2a63545b240790dcdba": "Como verloor woensdag 0-2 thuis tegen Cremonese in de Coppa Italia met een gewijzigde ploeg (Nico Paz, Da Cunha, Perrone, Douvikas pas ±69' in), dus beperkte vermoeidheid. Vorm nu LWWLW. Como mist Kean, Jesús Rodríguez, Milla, Kambwala; Monza mist Maye en Folorunsho. Geen pick: eigen kans × odds 0,95.",
   "c392b1fa1b32963c5daf3a415a0dfc2a": "Vorm Milan (Amorim) LWWWW (0-1 in Cagliari), Parma DWLLL (17e). Milan speelt geen beker deze week (Milan-Monza pas 13/1). Twijfel: Modrić, Pavlović, Bartesaghi, Loftus-Cheek; out: Terracciano, en langdurig Gabbia, Saelemaekers, Chukwueze. Parma mist Romero en Britschgi, Drobnic twijfel (Sky Sport 1/12).",
-  "7d32e6e9bbd769e7d505467971c4d7ca": "Vorm Napoli (Allegri) LDWDD, Lecce LLDLL. Di Lorenzo, Badiashile en De Bruyne speelbaar; Lobotka, Meret, Buongiorno, Vergara out. Lecce mist de geschorste Danilo Veiga, Kaba, Pierotti, Ilić; Fatah grote twijfel (Sky Sport 1/12). Geen pick: Napoli's vorm is te wisselvallig voor 1,35.",
+  "7d32e6e9bbd769e7d505467971c4d7ca": "Napoli LDWDD; Di Lorenzo en Badiashile mogelijk terug, De Bruyne twijfel, Lobotka, Buongiorno, Meret, Vergara out (MondoNapoli 1/12). Lecce LLDLL. Geen pick: wisselvallige vorm en veel afwezigen, value 0,97.",
   "162927041eba2297840966c6f7955053": "Vorm Lens LLDLW (5-2 in Angers), Le Havre 5 nederlagen op rij en laatste. Le Havre mist de geschorsten Koffi en Mwanga, Samatta (rood) wacht op straf. Geen pick: Lens verloor 3 van de laatste 5.",
   "69aa141b233fae9be6e462098250a8ad": "Feyenoord 1 punt uit de laatste 5 (DLLLL), St. Juste en Wessels out; Willem II laatste zonder competitiezege. Geen pick: Feyenoord in slechte vorm.",
   "7a3763ed676aa657abff78f841bb851c": "Roma: Malen speelbaar, Pellegrini en Rensch out. Bologna: Enem en De Silvestri wellicht afwezig, El Azzouzi out (Sky Sport 1/12). Geen pick: value 0,95.",
   "56a02a03982a905c03953d377b5c6fca": "Sporting (sinds 7/11 Paulo Fonseca) LWWD, Marítimo 4 competitienederlagen op rij, aanvoerder Correia en Guzzo geschorst.",
   "11e1b8546651036ec5c70eb8e91bb622": "Inter mist Çalhanoğlu en Bastoni (2e helft december), J. Martínez twijfel; Frosinone mist Kvernadze en Birligea (Sky Sport 1/12). Geen pick: value 0,94.",
-  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": "Juventus mist de geschorste Kolo Muani (2 speeldagen), Yildiz, Locatelli, Thuram; Juve speelt donderdag eerst beker tegen Sassuolo. Udinese: Davis, Piotrowski, Palma twijfel (Sky Sport 1/12). Geen pick: value 0,92."
+  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": "Juventus mist de geschorste Kolo Muani (2 speeldagen), Yildiz, Locatelli, Thuram; Juve speelt donderdag eerst beker tegen Sassuolo. Udinese: Davis, Piotrowski, Palma twijfel (Sky Sport 1/12). Geen pick: value 0,92.",
+  "59e9722830fbf906910c1526eddf110c": "Vorm Real Madrid (Mourinho): 4-0 tegen Real Sociedad na de 1-2 tegen Alavés die een reeks van 10 zeges brak; slechts 1 nederlaag in de laatste 5, uit 6W 2V. Athletic WVGWW (o.a. 4-3 in Málaga, 2-0 tegen Numancia in de beker), 8e. Madrid: Bellingham terug na schorsing, Konaté (kuit) wellicht out, Asencio, Endrick, Rodrygo out. Athletic: Ruiz de Galarreta geschorst (beroep afgewezen), Guruzeta en Egiluz out, Vivian en Sannadi twijfel (FútbolFantasy). Madrid speelt kort daarna CL tegen Arsenal: lichte rotatiekans.",
+  "d9b748c2294aa4a1c25edef3545c3dc1": "Leeds verloor woensdag 2-0 bij City (laagste xG van het seizoen), na 3 zeges op rij; daarmee 2 nederlagen in de laatste 5. Gudmundsson (rug) 75% speelbaar, Joseph out (The False 9, 3/12). Geen pick: 2 nederlagen in de laatste 5 volgens de regel."
  },
  "community": {
-  "9629fcc970336d106d144eaa25cec853": [
-   {
-    "outcome": "home",
-    "note": "Covers kiest Liverpool-winst (75% kans volgens Kalshi).",
-    "source": "Covers",
-    "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-13-2026"
-   },
+  "59e9722830fbf906910c1526eddf110c": [
    {
     "outcome": "away",
-    "note": "Sportsgambler neemt Sunderland +1,5 Aziatische handicap en verwacht 2-1.",
-    "source": "Sportsgambler",
-    "url": "https://www.sportsgambler.com/betting-tips/football/liverpool-vs-sunderland-prediction-lineups-odds-2026-12-02/"
-   }
-  ],
-  "b8a455b28ca30fd95640228161c7c5c5": [
-   {
-    "outcome": "home",
-    "note": "MightyTips kiest Barça −1,5 handicap op 1,99.",
-    "source": "MightyTips",
-    "url": "https://www.mightytips.com/football-predictions/barcelona-vs-atletico-madrid-prediction-02-12-2026/"
-   },
-   {
-    "outcome": "home",
-    "note": "MrFixitsTips raadt beide ploegen scoren + over 2,5 of Barça & over 2,5 aan.",
-    "source": "MrFixitsTips",
-    "url": "https://mrfixitstips.co.uk/previews/barcelona-vs-atletico-madrid-prediction-and-betting-tips-2026-12-02/"
-   }
-  ],
-  "dc10f5ff4125d724e0fbfe7efe6d86aa": [
-   {
-    "outcome": "away",
-    "note": "Sports Mole voorspelt 1-2 voor Real Madrid.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-sociedad-vs-real-madrid-prediction-team-news-lineups_610212.html"
-   }
-  ],
-  "836ad618789e171f7357649ce8e62b49": [
-   {
-    "outcome": "home",
-    "note": "Covers kiest Chelsea (61%), Sportsgambler ook Chelsea-winst met 2-0.",
-    "source": "Covers",
-    "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-13-2026"
-   }
-  ],
-  "10abd18165c999264777913e42c9f96c": [
-   {
-    "outcome": "home",
-    "note": "Sportsgambler kiest City-winst en verwacht 2-0.",
-    "source": "Sportsgambler",
-    "url": "https://sportsgambler.com/betting-tips/manchester-city-vs-leeds-prediction"
-   }
-  ],
-  "c392b1fa1b32963c5daf3a415a0dfc2a": [
-   {
-    "outcome": "home",
-    "note": "Tipsterio verwacht 3-1 voor Milan en speelt over 2,5 goals.",
-    "source": "Tipsterio",
-    "url": "https://tipsterio.de/sportwetten-tipps/ac-mailand-vs-parma-calcio-wett-tipp-prognose-06-12-2026"
-   }
-  ],
-  "2d7a5b011f0c4376e6b5ecf66eb23c38": [
-   {
-    "outcome": "away",
-    "note": "The Stats Zone kiest PSG-winst en beide ploegen scoren.",
-    "source": "The Stats Zone",
-    "url": "https://www.thestatszone.com/toulouse-vs-paris-saint-germain-preview-team-news-prediction-243510"
-   }
-  ],
-  "a57d8cacc423d2a63545b240790dcdba": [
-   {
-    "outcome": "away",
-    "note": "Gidstats heeft een voorbeschouwing met tips voor Monza–Como (6/12-pagina); geen duidelijke consensus gevonden.",
-    "source": "Gidstats",
-    "url": "https://gidstats.com/football/serie-a/2026-12-06-1550224-monza-vs-como/"
+    "note": "Tipster Tony Sink kiest Real Madrid, op basis van hun 11-0-3 in de competitie tegenover 5-4-4 voor Athletic en het betere doelsaldo.",
+    "source": "Doc's Sports",
+    "url": "https://www.docsports.com/free-picks/soccer/2026/athletic-club-vs-real-madrid-prediction-12-6-2026-soccer-pick-tips-and-odds.html"
    }
   ]
  },
  "alerts": [
   {
    "tag": "NIEUWS",
-   "time": "07:50",
-   "title": "Como speelt vanavond beker tegen Cremonese",
-   "body": "Achtste finale Coppa Italia om 21u, drie dagen voor Monza–Como (za 15u). Como mist al Kean, Jesús Rodríguez, Milla en Kambwala; wacht met een Como-bet tot na de match.",
-   "url": "https://www.fantamagazine.com/probabili-formazioni/como-cremonese-di-coppa-italia-le-probabili-formazioni/"
+   "time": "07:55",
+   "title": "Como met 0-2 uit de beker door Cremonese",
+   "body": "Como speelde woensdag met een gewijzigde ploeg; de vaste krachten kwamen pas rond het uur in. Monza–Como (za 15u) blijft zonder value (0,95).",
+   "url": "https://futboltotal.futbol/partido/como-vs-cremonese-coppa-italia-2026-12-02"
   },
   {
-   "tag": "SCHORSING",
-   "time": "07:50",
-   "title": "Kolo Muani 2 speeldagen geschorst bij Juventus",
-   "body": "Hij mist Udinese en Monza; ook Yildiz, Locatelli en Thuram zijn out. Juve speelt donderdag eerst beker tegen Sassuolo; Juve-odds 1,38 bieden geen value.",
-   "url": "https://sport.sky.it/calcio/serie-a/2026/12/01/serie-a-indisponibili-infortunati-squalificati-giornata-14"
+   "tag": "BLESSURE",
+   "time": "07:55",
+   "title": "Bellingham terug, Konaté wellicht out bij Real Madrid",
+   "body": "Voor Athletic–Real Madrid (zo 16u15): Bellingham heeft zijn schorsing uitgezeten, Konaté (kuit) zal wellicht ontbreken; bij Athletic is Ruiz de Galarreta geschorst.",
+   "url": "https://www.futbolfantasy.com/laliga/noticias/156179-posibles-alineaciones-y-previa-fantasy-del-athletic-real-madrid"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "07:55",
+   "title": "Leeds verliest 2-0 bij City",
+   "body": "Leeds liet de laagste xG van het seizoen optekenen; Gudmundsson (rug) twijfelachtig voor Leeds–Ipswich. Daarmee 2 nederlagen in de laatste 5: geen pick op Leeds.",
+   "url": "https://thefalse9.com/2026/12/leeds-news-today-3-december-2026.html"
   }
  ],
  "results": {
@@ -127,9 +68,9 @@
  },
  "picks": [
   {
-   "key": "c392b1fa1b32963c5daf3a415a0dfc2a|home",
+   "key": "59e9722830fbf906910c1526eddf110c|away",
    "stake": 10,
-   "reason": "Milan won 4 van de laatste 5 (o.a. 0-1 in Cagliari) en heeft deze week geen bekermatch, terwijl Parma 17e staat met DWLLL en Romero en Britschgi mist. Eigen kans 78% × 1,24 = 0,973: net boven de grens, en favorieten onder 1,80 met value ≥ −3% waren tot nu winstgevend. Omdat Modrić, Pavlović en Bartesaghi twijfelachtig zijn en de value onder −2% ligt, hou ik het op €10."
+   "reason": "Real Madrid verloor maar 1 van de laatste 5 (4-0 tegen Real Sociedad), wint 6 van 8 uitmatchen en krijgt Bellingham terug, terwijl Athletic Ruiz de Galarreta mist. Eigen kans 59,5% × 1,64 = 0,976, boven de grens van 0,97; omdat Konaté wellicht ontbreekt, de value onder −2% ligt en Arsenal in de CL volgt, hou ik het op €10."
   }
  ],
  "urgent": false
