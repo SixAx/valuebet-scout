@@ -6726,7 +6726,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.681,
-   "clv": -0.0242
+   "clv": -0.0242,
+   "pick_odds": 1.64,
+   "pick_p": 0.595,
+   "pick_ev": -0.0242,
+   "claude_pick": true,
+   "pick_week": "2026-W49",
+   "pick_stake": 10,
+   "pick_at": "2026-12-03T06:38:31Z",
+   "pick_reason": "Real Madrid verloor maar 1 van de laatste 5 (4-0 tegen Real Sociedad), wint 6 van 8 uitmatchen en krijgt Bellingham terug, terwijl Athletic Ruiz de Galarreta mist. Eigen kans 59,5% × 1,64 = 0,976, boven de grens van 0,97; omdat Konaté wellicht ontbreekt, de value onder −2% ligt en Arsenal in de CL volgt, hou ik het op €10.",
+   "pick_auto": false
   },
   {
    "key": "7a3763ed676aa657abff78f841bb851c|away",
