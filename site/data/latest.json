@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T05:53:38Z",
+ "generated_at": "2026-12-04T06:39:09Z",
  "fetched_at": "2026-12-04T05:53:38Z",
- "research_date": null,
+ "research_date": "2026-12-04",
  "odds_remaining": "469",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -214,7 +214,7 @@
     "Barcelona is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 83%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,17; een eerlijke odds voor die kans is 1,21. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,1% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €11,70 terug als het lukt (winst €1,70). In ongeveer 17% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Barcelona WWWWW (2-1 tegen Atlético), leider. Celta WLLLL (0-1 in de beker tegen Arosa), 15e. Barça mist Yamal (hamstring, out tot na de kerstvakantie, bevestigd 3/12) en De Jong; dinsdag CL tegen Man City. Celta mist Hugo González, twijfel over Aspas, Borja Iglesias en Román."
    ]
   },
   {
@@ -556,7 +556,7 @@
     "Napoli is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Napoli wint ongeveer 72%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,34; een eerlijke odds voor die kans is 1,39. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €13,40 terug als het lukt (winst €3,40). In ongeveer 28% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Napoli DDWDL (0-0 tegen Sassuolo), 8e. Lecce LLDLL, 15e, Veiga geschorst. Napoli mist De Bruyne (wellicht), Lobotka, Meret, Buongiorno, Vergara; Di Lorenzo terug. Geen pick: meerdere basisspelers weg bij de favoriet."
    ]
   },
   {
@@ -825,13 +825,22 @@
    "p_elo": null,
    "fair_odds": 1.45,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Voorspelt een 2-0 thuiszege: Bournemouth scoort vlot thuis en Hull worstelt op verplaatsing.",
+     "source": "FootballPredictions.com",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/bournemouth-vs-hull-city-prediction-05-12-2026/"
+    }
+   ],
    "why": [
     "Bournemouth is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bournemouth wint ongeveer 69%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,40; een eerlijke odds voor die kans is 1,45. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
+    "Nieuws: Vorm Bournemouth WWWWD (0-0 tegen Brighton, 2-1 in Fulham, 2-1 tegen Celta), 5e. Hull DWWLD, 10e. Bij Bournemouth zijn Araujo, Juanlu en Toth out (Adam Smith rechtsachter). Hull mist McBurnie (geschorst), Norton-Cuffy, Targett, Morita, Matazo, Iroegbunam, Gelhardt; vijf twijfels: tot 14 afwezigen (Sports Mole 3/12)."
+   ],
+   "claude_pick": true,
+   "pick_reason": "Bournemouth is ongeslagen in vijf wedstrijden (WWWWD) en staat 5e, terwijl Hull tot 14 spelers mist, onder wie de geschorste spits McBurnie. Kans 69% tegen odds 1,40 (value −3,7%) zit onder de gewone drempel, maar de afwezigen bij Hull zijn een duidelijke plus; daarom alleen €10."
   },
   {
    "key": "2d7cee4a6e6a6632dd46f252c9e379f2|home",
@@ -966,7 +975,7 @@
     "Leeds United is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Leeds United wint ongeveer 65%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,48; een eerlijke odds voor die kans is 1,53. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,80 terug als het lukt (winst €4,80). In ongeveer 35% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Leeds LDWWL (0-2 in City, 0-0 tegen Coventry), Ipswich LDLLD. Leeds mist James en Joseph, Gudmundsson twijfelachtig, Bogle terug. Geen pick: twee nederlagen in de laatste vijf."
    ]
   },
   {
@@ -1102,7 +1111,7 @@
     "Borussia Dortmund is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Borussia Dortmund wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,66; een eerlijke odds voor die kans is 1,71. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,0% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,60 terug als het lukt (winst €6,60). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Schalke verloor vorige week met 8-1 in Paderborn en mist Ebimbe (dij). Dortmund leider. Kans Dortmund onder 60%: geen pick."
    ]
   },
   {
@@ -1238,7 +1247,7 @@
     "Manchester United is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester United wint ongeveer 63%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,54; een eerlijke odds voor die kans is 1,60. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,5% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,40 terug als het lukt (winst €5,40). In ongeveer 37% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Man United 19e, vorm LLDLD (drie nederlagen in vier, 0-4 tegen Brentford); Baleba, Sesko, Ugarte, Rashford out. Coventry WDWLW, 14e. Geen pick: slechte vorm favoriet."
    ]
   },
   {
@@ -1301,12 +1310,19 @@
    "p_elo": null,
    "fair_odds": 1.6,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Voorspelt 3-1 voor Leipzig (sterkste thuisploeg) tegen een Mainz dat vier van de laatste vijf verloor.",
+     "source": "Football Whispers",
+     "url": "https://footballwhispers.com/blog/rb-leipzig-vs-mainz-prediction-05-12-2026/"
+    }
+   ],
    "why": [
     "RB Leipzig is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat RB Leipzig wint ongeveer 63%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,54; een eerlijke odds voor die kans is 1,60. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,40 terug als het lukt (winst €5,40). In ongeveer 37% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Leipzig LWWDD (alle competities), 4e; Lukeba out. Mainz LLLLW, 12e; Potulski en Mwene out. Value −3,7% zonder duidelijke plus: geen pick."
    ]
   },
   {
@@ -1374,7 +1390,7 @@
     "Lille is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Lille wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,49; een eerlijke odds voor die kans is 1,55. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,90 terug als het lukt (winst €4,90). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Lille verloor de laatste twee competitiewedstrijden; Nianzou, Igamane en Santos out. Auxerre vijf speeldagen zonder zege, Tuanzebe geschorst en volgens Ouest-France tot acht afwezigen. Geen pick: twee nederlagen bij de favoriet."
    ]
   },
   {
@@ -4049,24 +4065,32 @@
   }
  ],
  "promos": [],
- "alerts": [],
- "summary": "",
+ "alerts": [
+  {
+   "tag": "BLESSURE",
+   "time": "08:35",
+   "title": "Barcelona zonder Yamal tot na Nieuwjaar",
+   "body": "Lamine Yamal (hamstring) mist Celta (za), City (CL, di) en Málaga; ook De Jong is out. Bekend sinds 3/12, dus wellicht al in de odds 1,17 verwerkt; geen pick.",
+   "url": "https://www.goal.com/en/news/barcelona-confirm-lamine-yamal-will-not-play-again-this-year-after-injury/blt79b4f47be04a7470"
+  }
+ ],
+ "summary": "Eén nieuwe keuze vandaag: Bournemouth thuis tegen Hull (€10, odds 1,40): Bournemouth is ongeslagen in vijf (WWWWD) en Hull mist tot 14 spelers, onder wie de geschorste McBurnie; de value ligt wel net onder −3%, dus een kleine inzet. Leeds, Napoli, Man United en Lille vallen af door slechte vorm of veel afwezigen; Barcelona mist Yamal (hamstring, out tot na Nieuwjaar) en De Jong, maar 1,17 is te laag. Geen bevestigde Unibet België-promo gevonden en geen open bets om af te rekenen.",
  "portfolio": {
   "weeks": [
    {
     "week": "2026-W49",
     "label": "30/11 – 6/12",
-    "n": 2,
+    "n": 3,
     "won": 0,
     "lost": 0,
-    "open": 2,
+    "open": 3,
     "void": 0,
     "staked": 0.0,
     "returned": 0.0,
     "pnl": 0.0,
     "report": "",
     "breakdown": null,
-    "committed": 20
+    "committed": 30
    },
    {
     "week": "2026-W48",

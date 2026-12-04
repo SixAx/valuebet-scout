@@ -6707,7 +6707,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.454,
-   "clv": -0.0371
+   "clv": -0.0371,
+   "pick_odds": 1.4,
+   "pick_p": 0.6878,
+   "pick_ev": -0.037,
+   "claude_pick": true,
+   "pick_week": "2026-W49",
+   "pick_stake": 10,
+   "pick_at": "2026-12-04T06:39:09Z",
+   "pick_reason": "Bournemouth is ongeslagen in vijf wedstrijden (WWWWD) en staat 5e, terwijl Hull tot 14 spelers mist, onder wie de geschorste spits McBurnie. Kans 69% tegen odds 1,40 (value −3,7%) zit onder de gewone drempel, maar de afwezigen bij Hull zijn een duidelijke plus; daarom alleen €10.",
+   "pick_auto": false
   },
   {
    "key": "59e9722830fbf906910c1526eddf110c|away",
