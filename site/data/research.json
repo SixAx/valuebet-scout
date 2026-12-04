@@ -1,59 +1,42 @@
 {
- "date": "2026-12-03",
- "summary": "Eén keuze vandaag: Real Madrid in Bilbao (€10, odds 1,64): Madrid won 4-0 tegen Real Sociedad, Bellingham is terug, maar Konaté valt wellicht weg en de value ligt net onder −2%, dus een kleine inzet. Leeds (beste value van de lijst) valt af na de 2-0 bij City: twee nederlagen in de laatste vijf. Como werd woensdag met 0-2 door Cremonese uit de beker gewipt; geen bevestigde Unibet België-promo gevonden en geen open bets om af te rekenen.",
+ "date": "2026-12-04",
+ "summary": "Eén nieuwe keuze vandaag: Bournemouth thuis tegen Hull (€10, odds 1,40): Bournemouth is ongeslagen in vijf (WWWWD) en Hull mist tot 14 spelers, onder wie de geschorste McBurnie; de value ligt wel net onder −3%, dus een kleine inzet. Leeds, Napoli, Man United en Lille vallen af door slechte vorm of veel afwezigen; Barcelona mist Yamal (hamstring, out tot na Nieuwjaar) en De Jong, maar 1,17 is te laag. Geen bevestigde Unibet België-promo gevonden en geen open bets om af te rekenen.",
  "adjustments": {},
  "match_notes": {
-  "9629fcc970336d106d144eaa25cec853": "Vorm Liverpool (coach Iraola) DWWWL: 1-1 in Everton, 3-0 in Brugge, 4-0 tegen Man Utd; Sunderland LDDWL. Liverpool mist Ekitiké, Bradley, Leoni; Gakpo en Gravenberch twijfelachtig. Sunderland: Meunier geschorst, Xhaka, Brobbey, Diarra, Ballard, Mundle en Le Fée out.",
-  "dc10f5ff4125d724e0fbfe7efe6d86aa": "Vorm Real Sociedad DWLLL (2-4 tegen Sevilla), Real Madrid (Mourinho) WWWWL (1-2 tegen Alavés). Bellingham geschorst; Konaté volgens Sports Mole en Bernabéu Digital toch speelgerechtigd (gele kaart geschrapt). Rodrygo en Endrick out, Alexander-Arnold twijfelachtig. Sociedad mist Odriozola, Barrenetxea, Herrera en de geschorste Aramburu.",
-  "b8a455b28ca30fd95640228161c7c5c5": "Vorm Barça WWWWW (5-1 in Riazor), Atlético LLWWW. Barça: Fermín geschorst (beroep loopt), De Jong ±5 weken out (kuitspier, Crónica Global 1/12), Bardghji out, Balde twijfelachtig; Yamal wellicht basis. Atlético: Pubill geschorst, Sørloth en Lookman out.",
-  "836ad618789e171f7357649ce8e62b49": "Vorm Chelsea (Xabi Alonso) LLLWL: 3 nederlagen op rij. Palace LWLLD, laatste in de Premier League. Chelsea mist James, Hato, João Pedro, Lacroix, Gittens; Palace mist Sarr en Riad, Mateta terug. Geen pick: Chelsea in slechte vorm.",
-  "10abd18165c999264777913e42c9f96c": "Vorm City (Maresca) DDDLW, Leeds WWWLD (4-1 in Chelsea). Leeds mist de geschorste Bogle en Joseph; bij City is Semenyo bijna terug.",
-  "0c1ccc010b185ada698661a21316696c": "Vorm Spurs (De Zerbi) WWLWW, Fulham LDDDW (4 zonder zege, 17e). Spurs missen Savio, Tel, Xavi Simons, Odobert; Fulham twijfel over Andersen en Smith Rowe.",
-  "4535d59d6670cc8342d5e6b40ce76fb4": "Bayern DLDWW (3 zonder zege: 0-0 in Hamburg), Kimmich geschorst na rood, Kane, Musiala, Neuer, Laimer, Saibari out, Olise twijfelachtig; dinsdag eerst Pokal tegen Hertha. Paderborn WLDDL (8-1 tegen Schalke). Geen pick: te veel basisspelers weg bij te lage odds.",
-  "2d7a5b011f0c4376e6b5ecf66eb23c38": "PSG 9 competitiezeges op rij (2-0 tegen Lorient), maar Doué en Kvaratskhelia lang out, Nuno Mendes twijfelachtig. Toulouse WDWLD, Messali out.",
-  "a57d8cacc423d2a63545b240790dcdba": "Como verloor woensdag 0-2 thuis tegen Cremonese in de Coppa Italia met een gewijzigde ploeg (Nico Paz, Da Cunha, Perrone, Douvikas pas ±69' in), dus beperkte vermoeidheid. Vorm nu LWWLW. Como mist Kean, Jesús Rodríguez, Milla, Kambwala; Monza mist Maye en Folorunsho. Geen pick: eigen kans × odds 0,95.",
-  "c392b1fa1b32963c5daf3a415a0dfc2a": "Vorm Milan (Amorim) LWWWW (0-1 in Cagliari), Parma DWLLL (17e). Milan speelt geen beker deze week (Milan-Monza pas 13/1). Twijfel: Modrić, Pavlović, Bartesaghi, Loftus-Cheek; out: Terracciano, en langdurig Gabbia, Saelemaekers, Chukwueze. Parma mist Romero en Britschgi, Drobnic twijfel (Sky Sport 1/12).",
-  "7d32e6e9bbd769e7d505467971c4d7ca": "Napoli LDWDD; Di Lorenzo en Badiashile mogelijk terug, De Bruyne twijfel, Lobotka, Buongiorno, Meret, Vergara out (MondoNapoli 1/12). Lecce LLDLL. Geen pick: wisselvallige vorm en veel afwezigen, value 0,97.",
-  "162927041eba2297840966c6f7955053": "Vorm Lens LLDLW (5-2 in Angers), Le Havre 5 nederlagen op rij en laatste. Le Havre mist de geschorsten Koffi en Mwanga, Samatta (rood) wacht op straf. Geen pick: Lens verloor 3 van de laatste 5.",
-  "69aa141b233fae9be6e462098250a8ad": "Feyenoord 1 punt uit de laatste 5 (DLLLL), St. Juste en Wessels out; Willem II laatste zonder competitiezege. Geen pick: Feyenoord in slechte vorm.",
-  "7a3763ed676aa657abff78f841bb851c": "Roma: Malen speelbaar, Pellegrini en Rensch out. Bologna: Enem en De Silvestri wellicht afwezig, El Azzouzi out (Sky Sport 1/12). Geen pick: value 0,95.",
-  "56a02a03982a905c03953d377b5c6fca": "Sporting (sinds 7/11 Paulo Fonseca) LWWD, Marítimo 4 competitienederlagen op rij, aanvoerder Correia en Guzzo geschorst.",
-  "11e1b8546651036ec5c70eb8e91bb622": "Inter mist Çalhanoğlu en Bastoni (2e helft december), J. Martínez twijfel; Frosinone mist Kvernadze en Birligea (Sky Sport 1/12). Geen pick: value 0,94.",
-  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": "Juventus mist de geschorste Kolo Muani (2 speeldagen), Yildiz, Locatelli, Thuram; Juve speelt donderdag eerst beker tegen Sassuolo. Udinese: Davis, Piotrowski, Palma twijfel (Sky Sport 1/12). Geen pick: value 0,92.",
-  "59e9722830fbf906910c1526eddf110c": "Vorm Real Madrid (Mourinho): 4-0 tegen Real Sociedad na de 1-2 tegen Alavés die een reeks van 10 zeges brak; slechts 1 nederlaag in de laatste 5, uit 6W 2V. Athletic WVGWW (o.a. 4-3 in Málaga, 2-0 tegen Numancia in de beker), 8e. Madrid: Bellingham terug na schorsing, Konaté (kuit) wellicht out, Asencio, Endrick, Rodrygo out. Athletic: Ruiz de Galarreta geschorst (beroep afgewezen), Guruzeta en Egiluz out, Vivian en Sannadi twijfel (FútbolFantasy). Madrid speelt kort daarna CL tegen Arsenal: lichte rotatiekans.",
-  "d9b748c2294aa4a1c25edef3545c3dc1": "Leeds verloor woensdag 2-0 bij City (laagste xG van het seizoen), na 3 zeges op rij; daarmee 2 nederlagen in de laatste 5. Gudmundsson (rug) 75% speelbaar, Joseph out (The False 9, 3/12). Geen pick: 2 nederlagen in de laatste 5 volgens de regel."
+  "88d35821624d281c227d9e8d6aa4e2b8": "Vorm Bournemouth WWWWD (0-0 tegen Brighton, 2-1 in Fulham, 2-1 tegen Celta), 5e. Hull DWWLD, 10e. Bij Bournemouth zijn Araujo, Juanlu en Toth out (Adam Smith rechtsachter). Hull mist McBurnie (geschorst), Norton-Cuffy, Targett, Morita, Matazo, Iroegbunam, Gelhardt; vijf twijfels: tot 14 afwezigen (Sports Mole 3/12).",
+  "a6378d2226c38068085412dcfe6ed2c9": "Vorm Barcelona WWWWW (2-1 tegen Atlético), leider. Celta WLLLL (0-1 in de beker tegen Arosa), 15e. Barça mist Yamal (hamstring, out tot na de kerstvakantie, bevestigd 3/12) en De Jong; dinsdag CL tegen Man City. Celta mist Hugo González, twijfel over Aspas, Borja Iglesias en Román.",
+  "d9b748c2294aa4a1c25edef3545c3dc1": "Vorm Leeds LDWWL (0-2 in City, 0-0 tegen Coventry), Ipswich LDLLD. Leeds mist James en Joseph, Gudmundsson twijfelachtig, Bogle terug. Geen pick: twee nederlagen in de laatste vijf.",
+  "7d32e6e9bbd769e7d505467971c4d7ca": "Vorm Napoli DDWDL (0-0 tegen Sassuolo), 8e. Lecce LLDLL, 15e, Veiga geschorst. Napoli mist De Bruyne (wellicht), Lobotka, Meret, Buongiorno, Vergara; Di Lorenzo terug. Geen pick: meerdere basisspelers weg bij de favoriet.",
+  "fead8c029f933d58e55e0bd36236e87e": "Man United 19e, vorm LLDLD (drie nederlagen in vier, 0-4 tegen Brentford); Baleba, Sesko, Ugarte, Rashford out. Coventry WDWLW, 14e. Geen pick: slechte vorm favoriet.",
+  "cd71180a378c01105112f52d2764b922": "Vorm Leipzig LWWDD (alle competities), 4e; Lukeba out. Mainz LLLLW, 12e; Potulski en Mwene out. Value −3,7% zonder duidelijke plus: geen pick.",
+  "0664eb46841c1e73a465bfca504b9b54": "Lille verloor de laatste twee competitiewedstrijden; Nianzou, Igamane en Santos out. Auxerre vijf speeldagen zonder zege, Tuanzebe geschorst en volgens Ouest-France tot acht afwezigen. Geen pick: twee nederlagen bij de favoriet.",
+  "cd4d6b19f7f06ffc538fbbb6984fb4c4": "Schalke verloor vorige week met 8-1 in Paderborn en mist Ebimbe (dij). Dortmund leider. Kans Dortmund onder 60%: geen pick."
  },
  "community": {
-  "59e9722830fbf906910c1526eddf110c": [
+  "88d35821624d281c227d9e8d6aa4e2b8": [
    {
-    "outcome": "away",
-    "note": "Tipster Tony Sink kiest Real Madrid, op basis van hun 11-0-3 in de competitie tegenover 5-4-4 voor Athletic en het betere doelsaldo.",
-    "source": "Doc's Sports",
-    "url": "https://www.docsports.com/free-picks/soccer/2026/athletic-club-vs-real-madrid-prediction-12-6-2026-soccer-pick-tips-and-odds.html"
+    "outcome": "home",
+    "note": "Voorspelt een 2-0 thuiszege: Bournemouth scoort vlot thuis en Hull worstelt op verplaatsing.",
+    "source": "FootballPredictions.com",
+    "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/bournemouth-vs-hull-city-prediction-05-12-2026/"
+   }
+  ],
+  "cd71180a378c01105112f52d2764b922": [
+   {
+    "outcome": "home",
+    "note": "Voorspelt 3-1 voor Leipzig (sterkste thuisploeg) tegen een Mainz dat vier van de laatste vijf verloor.",
+    "source": "Football Whispers",
+    "url": "https://footballwhispers.com/blog/rb-leipzig-vs-mainz-prediction-05-12-2026/"
    }
   ]
  },
  "alerts": [
   {
-   "tag": "NIEUWS",
-   "time": "07:55",
-   "title": "Como met 0-2 uit de beker door Cremonese",
-   "body": "Como speelde woensdag met een gewijzigde ploeg; de vaste krachten kwamen pas rond het uur in. Monza–Como (za 15u) blijft zonder value (0,95).",
-   "url": "https://futboltotal.futbol/partido/como-vs-cremonese-coppa-italia-2026-12-02"
-  },
-  {
    "tag": "BLESSURE",
-   "time": "07:55",
-   "title": "Bellingham terug, Konaté wellicht out bij Real Madrid",
-   "body": "Voor Athletic–Real Madrid (zo 16u15): Bellingham heeft zijn schorsing uitgezeten, Konaté (kuit) zal wellicht ontbreken; bij Athletic is Ruiz de Galarreta geschorst.",
-   "url": "https://www.futbolfantasy.com/laliga/noticias/156179-posibles-alineaciones-y-previa-fantasy-del-athletic-real-madrid"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "07:55",
-   "title": "Leeds verliest 2-0 bij City",
-   "body": "Leeds liet de laagste xG van het seizoen optekenen; Gudmundsson (rug) twijfelachtig voor Leeds–Ipswich. Daarmee 2 nederlagen in de laatste 5: geen pick op Leeds.",
-   "url": "https://thefalse9.com/2026/12/leeds-news-today-3-december-2026.html"
+   "time": "08:35",
+   "title": "Barcelona zonder Yamal tot na Nieuwjaar",
+   "body": "Lamine Yamal (hamstring) mist Celta (za), City (CL, di) en Málaga; ook De Jong is out. Bekend sinds 3/12, dus wellicht al in de odds 1,17 verwerkt; geen pick.",
+   "url": "https://www.goal.com/en/news/barcelona-confirm-lamine-yamal-will-not-play-again-this-year-after-injury/blt79b4f47be04a7470"
   }
  ],
  "results": {
@@ -68,9 +51,9 @@
  },
  "picks": [
   {
-   "key": "59e9722830fbf906910c1526eddf110c|away",
+   "key": "88d35821624d281c227d9e8d6aa4e2b8|home",
    "stake": 10,
-   "reason": "Real Madrid verloor maar 1 van de laatste 5 (4-0 tegen Real Sociedad), wint 6 van 8 uitmatchen en krijgt Bellingham terug, terwijl Athletic Ruiz de Galarreta mist. Eigen kans 59,5% × 1,64 = 0,976, boven de grens van 0,97; omdat Konaté wellicht ontbreekt, de value onder −2% ligt en Arsenal in de CL volgt, hou ik het op €10."
+   "reason": "Bournemouth is ongeslagen in vijf wedstrijden (WWWWD) en staat 5e, terwijl Hull tot 14 spelers mist, onder wie de geschorste spits McBurnie. Kans 69% tegen odds 1,40 (value −3,7%) zit onder de gewone drempel, maar de afwezigen bij Hull zijn een duidelijke plus; daarom alleen €10."
   }
  ],
  "urgent": false
