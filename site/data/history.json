@@ -5909,13 +5909,15 @@
    "ev": 0.0623,
    "score": 5.9,
    "tipped_at": "2026-11-28T06:04:16Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.199,
-   "clv": 0.0159
+   "clv": 0.0159,
+   "result": "1-1",
+   "settled_at": "2026-12-05T06:43:56Z"
   },
   {
    "key": "2d7a5b011f0c4376e6b5ecf66eb23c38|away",
@@ -5930,13 +5932,15 @@
    "ev": -0.0753,
    "score": 3.0,
    "tipped_at": "2026-11-28T06:04:16Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.504,
-   "clv": -0.0362
+   "clv": -0.0362,
+   "result": "0-2",
+   "settled_at": "2026-12-05T06:43:56Z"
   },
   {
    "key": "10abd18165c999264777913e42c9f96c|away",
@@ -6081,13 +6085,15 @@
    "ev": -0.057,
    "score": 4.4,
    "tipped_at": "2026-11-29T14:10:48Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.2,
-   "clv": -0.0171
+   "clv": -0.0171,
+   "result": "1-0",
+   "settled_at": "2026-12-05T06:43:56Z"
   },
   {
    "key": "69aa141b233fae9be6e462098250a8ad|away",
@@ -6657,13 +6663,15 @@
    "ev": -0.0789,
    "score": 3.9,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.213,
-   "clv": -0.0522
+   "clv": -0.0522,
+   "result": "3-2",
+   "settled_at": "2026-12-05T06:43:56Z"
   },
   {
    "key": "0c1ccc010b185ada698661a21316696c|home",
@@ -6761,13 +6769,15 @@
    "ev": -0.0541,
    "score": 3.3,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.802,
-   "clv": -0.0676
+   "clv": -0.0676,
+   "result": "1-0",
+   "settled_at": "2026-12-05T06:43:56Z"
   },
   {
    "key": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|home",
