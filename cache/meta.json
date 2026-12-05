@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-04T05:53:38Z",
- "odds_remaining": "469",
+ "fetched_at": "2026-12-05T14:16:44Z",
+ "odds_remaining": "459",
  "football_calls": 1,
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -9,5 +9,5 @@
   "API-Football (gratis plan) geeft geen toegang tot dit seizoen: blessures, vorm en uitslagen komen uit het ochtendonderzoek van Claude."
  ],
  "elo_fixtures": 0,
- "scores": 10
+ "scores": 0
 }
