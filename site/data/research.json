@@ -1,97 +1,48 @@
 {
- "date": "2026-12-05",
- "summary": "Geen nieuwe keuze vandaag: geen enkele weekendfavoriet met minstens 60% kans haalt eigen kans × odds ≥ 0,97, behalve Real Madrid, dat al in de portefeuille zit. Leipzig (0,963) is in vorm en Mainz verloor drie uitmatchen op rij, maar de value van −3,7% is te dun zonder vers nieuws. Bij Milan zijn Modrić en Pavlović terug en Real Madrid krijgt Bellingham terug (Konaté out). Vrijdag: Bayern won 1-0 van Paderborn, PSG 0-2 in Toulouse, Sporting 3-2 tegen Marítimo, Roma verloor 1-0 in Bologna en Telstar-Groningen werd 1-1. Geen bevestigde Unibet België-promo gevonden. Weekendronde (10u55): geen last-minute nieuws dat Unibet nog niet verwerkt lijkt te hebben. Napoli mist Lobotka, Buongiorno en Meret, Man United heeft twee zieke twijfelgevallen; geen nieuwe keuzes, de week blijft op 3 bets en €30.",
+ "date": "2026-12-06",
+ "summary": "Zaterdag liep slecht voor de portefeuille: Bournemouth verloor thuis 0-2 van Hull. Vandaag lopen nog Milan–Parma en Athletic–Real Madrid. Eén nieuwe keuze: Roma–Sporting (dinsdag, CL) voor €10. Roma's vorm is goed (L W D W W) en Sporting moet het zonder Nuno Santos en Ioannidis doen; de value van −1,3% is de beste bij de favorieten van ≥60%. Bayern–Slavia (0,970) slaan we over omdat Bayern volgens starting11 (5/12) onder meer Kane, Olise, Musiala en Neuer mist. Andere favorieten haalden 0,97 niet of vielen onder 60%. Let op: de odds in de cache komen van zaterdag 15u16; de update van vanochtend stond er nog niet. Geen bevestigde Unibet België-promo gevonden.",
  "adjustments": {},
  "match_notes": {
-  "cd71180a378c01105112f52d2764b922": "Leipzig 5e (22 ptn), ongeslagen in vijf en won alle vijf thuiswedstrijden; Ouédraogo (schouder) en Lukeba out. Mainz 10e (13 ptn), één zege in zes (2-1 tegen Union), drie uitnederlagen op rij; Katompa twijfelachtig. Value −3,7% (0,963): geen pick zonder vers nieuws.",
-  "c392b1fa1b32963c5daf3a415a0dfc2a": "Milan (Amorim): Modrić en Pavlović hersteld en in de verwachte basiself. Out: Saelemaekers, Gabbia, Chukwueze, Loftus-Cheek, P. Terracciano. Geen schorsingen.",
-  "59e9722830fbf906910c1526eddf110c": "Real Madrid 2e (36 ptn), 4-0 in Real Sociedad na 1-2 tegen Alavés; Bellingham terug na schorsing. Out: Konaté (kuit), Asencio, Endrick, Rodrygo. Athletic 9e: Ruiz de Galarreta geschorst, Vivian (kuit), Guruzeta, Egiluz en Sannadi out; won 4-3 van Málaga.",
-  "a57d8cacc423d2a63545b240790dcdba": "Monza verloor vorige speeldag van Roma, Como ging in de beker onderuit tegen Cremonese; bij Como is Milla out. Value 0,956 zonder duidelijke plus: geen pick.",
-  "162927041eba2297840966c6f7955053": "Lens 9e (17 ptn), vorm met o.a. 1-1 tegen Toulouse, 3-1 verlies in Leipzig (CL) en 5-2 winst in Angers. Value 0,948: geen pick.",
-  "a6378d2226c38068085412dcfe6ed2c9": "Barcelona zonder Yamal (hamstring) en De Jong; dinsdag CL tegen Man City, dus rotatie mogelijk. Odds 1,17 (0,969): geen pick.",
-  "88d35821624d281c227d9e8d6aa4e2b8": "Vorm Bournemouth WWWWD (0-0 tegen Brighton, 2-1 in Fulham, 2-1 tegen Celta), 5e. Hull DWWLD, 10e. Bij Bournemouth zijn Araujo, Juanlu en Toth out (Adam Smith rechtsachter). Hull mist McBurnie (geschorst), Norton-Cuffy, Targett, Morita, Matazo, Iroegbunam, Gelhardt; vijf twijfels: tot 14 afwezigen (Sports Mole 3/12).",
-  "7d32e6e9bbd769e7d505467971c4d7ca": "Napoli 8e (19 ptn), vorm WLDWD (thuis 2,00 ptn/match); out: Lobotka, Buongiorno, Meret, Alisson Santos, Vergara; De Bruyne twijfelachtig. Lecce 15e, vorm LLDLL, 2,4 tegengoals per uitmatch; Veiga geschorst, Ilić, Kaba, T. Oliveira, Pierotti out (FootballPredictions, bijgewerkt 2/12). Value 0,964 en meerdere basisspelers weg bij Napoli: geen pick.",
-  "fead8c029f933d58e55e0bd36236e87e": "Man United verloor woensdag 2-1 in Newcastle; out: Baleba, Šeško, Ugarte, Rashford; Mazraoui en Lacey twijfelachtig (ziek). Coventry won dinsdag 2-0 van Ipswich; Awoniyi, Eccles, Amenda, Woolfenden en Wright out (Sports Mole). Value 0,965 en favoriet verloor zijn laatste match: geen pick.",
-  "d9b748c2294aa4a1c25edef3545c3dc1": "Leeds 7e, Ipswich 17e. Leeds mist D. James en Mateo Joseph, Gudmundsson (rug) twijfelachtig; Ipswich zonder Palacios, Furlong twijfelachtig (Onside Arena). Value 0,966: geen pick.",
-  "a7ef7acc0225e0ff03816f515299f248": "Verwachte basiself Leverkusen met Schick, Maza, Diaby (bundesliga.com); geen blessurenieuws gevonden. Odds 1,26 (0,938): geen pick."
+  "c9c3058395e023c35505d79c505f7c23": "Vorm Roma (alle competities): 1-0 verlies in Bologna, 4-0 tegen Monza, 2-2 in PSG, 5-1 in Parma, 3-0 tegen Sassuolo (1 nederlaag in 5). Roma mist Pellegrini en Rensch; Malen twijfelachtig; Wesley mogelijk een spiercontractuur na Bologna. Sporting won vrijdag 3-2 tegen Marítimo, met 10 man na rood voor Quaresma (dat geldt voor de competitie). Bij Sporting zijn Nuno Santos en Ioannidis out.",
+  "87632464088d5ba058a6778feb2dc1a7": "Bayern won vrijdag 1-0 van Paderborn. Starting11 (bijgewerkt 5/12) meldt als afwezig: Kane, Olise, Musiala, Neuer, Davies, Gnabry, Upamecano, Laimer, Saibari, Urbig. Er ontbreken meerdere basisspelers, dus geen pick, ook al is de value 0,970.",
+  "88d35821624d281c227d9e8d6aa4e2b8": "Uitslag: Bournemouth 0-2 Hull (Gourna-Douath 29', Belloumi 67'). De pick van deze week is verloren.",
+  "cd71180a378c01105112f52d2764b922": "Uitslag: Leipzig 1-3 Mainz. Terecht geen pick.",
+  "7d32e6e9bbd769e7d505467971c4d7ca": "Uitslag: Napoli 0-1 Lecce. Terecht geen pick (veel afwezigen bij Napoli).",
+  "11e1b8546651036ec5c70eb8e91bb622": "Uitslag: Frosinone 4-4 Inter (4-1 bij de rust)."
  },
  "community": {
-  "88d35821624d281c227d9e8d6aa4e2b8": [
-   {
-    "outcome": "home",
-    "note": "Voorspelt een 2-0 thuiszege: Bournemouth scoort vlot thuis en Hull worstelt op verplaatsing.",
-    "source": "FootballPredictions.com",
-    "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/bournemouth-vs-hull-city-prediction-05-12-2026/"
-   }
-  ],
-  "cd71180a378c01105112f52d2764b922": [
-   {
-    "outcome": "home",
-    "note": "Voorspelt 3-1 voor Leipzig (sterkste thuisploeg) tegen een Mainz dat vier van de laatste vijf verloor.",
-    "source": "Football Whispers",
-    "url": "https://footballwhispers.com/blog/rb-leipzig-vs-mainz-prediction-05-12-2026/"
-   },
-   {
-    "outcome": "home",
-    "note": "Voorspelt 2-1 voor Leipzig, dat alle vijf thuiswedstrijden dit seizoen won.",
-    "source": "FootballPredictions.com",
-    "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/leipzig-vs-mainz-prediction-05-12-2026/"
-   }
+  "c9c3058395e023c35505d79c505f7c23": [
+   {"outcome": "home", "note": "Rue des Joueurs gokt op een thuiszege van Roma, dat beter in vorm is en 2-2 speelde in Parijs.", "source": "Rue des Joueurs", "url": "https://www.ruedesjoueurs.com/pronostic/roma-sporting-cp-6106275.html"}
   ]
  },
  "alerts": [
-  {
-   "tag": "NIEUWS",
-   "time": "08:05",
-   "title": "Milan krijgt Modrić en Pavlović terug voor Parma",
-   "body": "Beide basisspelers zijn hersteld en staan in de verwachte basiself voor zondag; goed nieuws voor onze pick Milan (€10, 1,24). Al in de odds verwerkt, dus geen correctie.",
-   "url": "https://www.milannews.it/news/milan-parma-domenica-sera-campo-probabile-formazione-rossoneri-recuperi-chiave-amorim-638289"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "08:35",
-   "title": "Barcelona zonder Yamal tot na Nieuwjaar",
-   "body": "Lamine Yamal (hamstring) mist Celta (za), City (CL, di) en Málaga; ook De Jong is out. Bekend sinds 3/12, dus wellicht al in de odds 1,17 verwerkt; geen pick.",
-   "url": "https://www.goal.com/en/news/barcelona-confirm-lamine-yamal-will-not-play-again-this-year-after-injury/blt79b4f47be04a7470"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "10:55",
-   "title": "Napoli zonder Lobotka, Buongiorno en Meret tegen Lecce",
-   "body": "Napoli (1,34) mist drie basisspelers en De Bruyne is twijfelachtig; Lecce staat wel 15e met vorm LLDLL. Al enkele dagen bekend, dus wellicht verwerkt in de odds; geen pick (value 0,964).",
-   "url": "https://footballpredictions.com/footballpredictions/serieapredictions/napoli-vs-lecce-prediction-05-12-2026/"
-  }
+  {"tag": "BLESSURE", "time": "07:58", "title": "Bayern mist een hele ploeg tegen Slavia", "body": "Volgens starting11 (5/12) zijn Kane, Olise, Musiala, Neuer, Davies en Gnabry afwezig voor de CL-match van dinsdag. De odds van 1,18 lijken daar weinig rekening mee te houden; wij nemen deze bet niet.", "url": "https://starting11.com/fixtures/bayern-munich-vs-slavia-praha"}
  ],
  "results": {
-  "992217cc628328f9d2cd16b8e670ddb1": {
-   "home": 1,
-   "away": 1
-  },
-  "2d7a5b011f0c4376e6b5ecf66eb23c38": {
-   "home": 0,
-   "away": 2
-  },
-  "4535d59d6670cc8342d5e6b40ce76fb4": {
-   "home": 1,
-   "away": 0
-  },
-  "56a02a03982a905c03953d377b5c6fca": {
-   "home": 3,
-   "away": 2
-  },
-  "7a3763ed676aa657abff78f841bb851c": {
-   "home": 1,
-   "away": 0
-  },
-  "3d57da6bdb20b65145bc2479ee5f2ae7": {
-   "home": 0,
-   "away": 1
-  },
-  "61b7d270b965f9804d2d2ed500f41214": {
-   "home": 1,
-   "away": 1
-  }
+  "fa3db722f03c13fb73e6042d689e9c23": {"home": 0, "away": 0},
+  "eec20b5e9fc4a8160b3e5833d4c7674f": {"home": 0, "away": 3},
+  "69aa141b233fae9be6e462098250a8ad": {"home": 1, "away": 0},
+  "ecfbbd9537f81d25746539e719d015a0": {"home": 1, "away": 2},
+  "cd71180a378c01105112f52d2764b922": {"home": 1, "away": 3},
+  "a7ef7acc0225e0ff03816f515299f248": {"home": 3, "away": 1},
+  "7d32e6e9bbd769e7d505467971c4d7ca": {"home": 0, "away": 1},
+  "a57d8cacc423d2a63545b240790dcdba": {"home": 2, "away": 0},
+  "11e1b8546651036ec5c70eb8e91bb622": {"home": 4, "away": 4},
+  "2d7cee4a6e6a6632dd46f252c9e379f2": {"home": 2, "away": 1},
+  "162927041eba2297840966c6f7955053": {"home": 0, "away": 1},
+  "ebe354c9e9e99226e30939d97baeca99": {"home": 0, "away": 0},
+  "0664eb46841c1e73a465bfca504b9b54": {"home": 1, "away": 1},
+  "378d4432ce400c83859123281c1189de": {"home": 3, "away": 1},
+  "a6378d2226c38068085412dcfe6ed2c9": {"home": 4, "away": 1},
+  "215201a5d9c8850949b82127fcb6f441": {"home": 2, "away": 2},
+  "d643fda3f3e74054baee44caef13047b": {"home": 3, "away": 2},
+  "d9b748c2294aa4a1c25edef3545c3dc1": {"home": 2, "away": 1},
+  "c1b32a69a95876364c09e6c6fbae8a18": {"home": 3, "away": 3},
+  "fead8c029f933d58e55e0bd36236e87e": {"home": 3, "away": 1},
+  "88d35821624d281c227d9e8d6aa4e2b8": {"home": 0, "away": 2}
  },
- "picks": [],
+ "picks": [
+  {"key": "c9c3058395e023c35505d79c505f7c23|home", "stake": 10, "reason": "Roma heeft 61% winkans bij odds 1,61 (value −1,3%), de beste verhouding bij de favorieten van deze week, en CL-favorieten deden het tot nu toe goed (+12%). Roma is in vorm (1 nederlaag in 5, 2-2 in Parijs) en Sporting mist Nuno Santos en Ioannidis. Toch maar €10, omdat Pellegrini out is en Wesley en Malen twijfelachtig zijn."}
+ ],
  "urgent": false
 }
