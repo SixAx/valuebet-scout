@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "summary": "Zaterdag liep slecht voor de portefeuille: Bournemouth verloor thuis 0-2 van Hull. Vandaag lopen nog Milan–Parma en Athletic–Real Madrid. Eén nieuwe keuze: Roma–Sporting (dinsdag, CL) voor €10. Roma's vorm is goed (L W D W W) en Sporting moet het zonder Nuno Santos en Ioannidis doen; de value van −1,3% is de beste bij de favorieten van ≥60%. Bayern–Slavia (0,970) slaan we over omdat Bayern volgens starting11 (5/12) onder meer Kane, Olise, Musiala en Neuer mist. Andere favorieten haalden 0,97 niet of vielen onder 60%. Let op: de odds in de cache komen van zaterdag 15u16; de update van vanochtend stond er nog niet. Geen bevestigde Unibet België-promo gevonden.",
+ "summary": "Zaterdag liep slecht voor de portefeuille: Bournemouth verloor thuis 0-2 van Hull. Vandaag lopen nog Milan–Parma en Athletic–Real Madrid. Eén nieuwe keuze: Roma–Sporting (dinsdag, CL) voor €10. Roma's vorm is goed (L W D W W) en Sporting moet het zonder Nuno Santos en Ioannidis doen; de value van −1,3% is de beste bij de favorieten van ≥60%. Bayern–Slavia (0,970) slaan we over omdat Bayern volgens starting11 (5/12) onder meer Kane, Olise, Musiala en Neuer mist. Andere favorieten haalden 0,97 niet of vielen onder 60%. Let op: de odds in de cache komen van zaterdag 15u16; de update van vanochtend stond er nog niet. Geen bevestigde Unibet België-promo gevonden. Weekendronde (10u48): goed nieuws voor Milan (Pavlović en Modrić terug); Real Madrid mist Konaté en Endrick maar heeft Bellingham terug. Geen odds-achterstand bij Unibet gevonden en geen nieuwe keuzes: geen favoriet van vandaag haalt 60% én 0,97.",
  "adjustments": {},
  "match_notes": {
   "c9c3058395e023c35505d79c505f7c23": "Vorm Roma (alle competities): 1-0 verlies in Bologna, 4-0 tegen Monza, 2-2 in PSG, 5-1 in Parma, 3-0 tegen Sassuolo (1 nederlaag in 5). Roma mist Pellegrini en Rensch; Malen twijfelachtig; Wesley mogelijk een spiercontractuur na Bologna. Sporting won vrijdag 3-2 tegen Marítimo, met 10 man na rood voor Quaresma (dat geldt voor de competitie). Bij Sporting zijn Nuno Santos en Ioannidis out.",
@@ -8,41 +8,136 @@
   "88d35821624d281c227d9e8d6aa4e2b8": "Uitslag: Bournemouth 0-2 Hull (Gourna-Douath 29', Belloumi 67'). De pick van deze week is verloren.",
   "cd71180a378c01105112f52d2764b922": "Uitslag: Leipzig 1-3 Mainz. Terecht geen pick.",
   "7d32e6e9bbd769e7d505467971c4d7ca": "Uitslag: Napoli 0-1 Lecce. Terecht geen pick (veel afwezigen bij Napoli).",
-  "11e1b8546651036ec5c70eb8e91bb622": "Uitslag: Frosinone 4-4 Inter (4-1 bij de rust)."
+  "11e1b8546651036ec5c70eb8e91bb622": "Uitslag: Frosinone 4-4 Inter (4-1 bij de rust).",
+  "c392b1fa1b32963c5daf3a415a0dfc2a": "Weekendronde: Pavlović is hersteld en krijgt volgens FantaMaster (4/12) weer een basisplaats; Modrić traint weer mee en is beschikbaar (favoriet tegen Jashari). Verwachte Milan-elf: Maignan; Gila, De Winter, Pavlović; Hutchinson, Musah, Modrić, Moreira; Rabiot, Pulisic; Gonçalo Ramos. Goed nieuws voor onze pick (de twijfels bij Modrić en Pavlović vallen weg). Unibet zakte al van 1,24–1,26 naar 1,21: geen achterstand.",
+  "59e9722830fbf906910c1526eddf110c": "Weekendronde: Real Madrid mist Konaté (soleus), Rodrygo, Asencio en volgens SI ook Endrick; Bellingham is terug na schorsing, Trent en Mendy zijn fit. Athletic mist Ruiz de Galarreta (geschorst), Guruzeta (kruisband) en Egiluz; Vivian en Sannadi twijfelachtig. Vorm: Athletic WWLDW (incl. beker), Real Madrid WLWWW. Odds zakten van 1,64 naar 1,55: geen achterstand.",
+  "cd4d6b19f7f06ffc538fbbb6984fb4c4": "Weekendronde: verwachte opstellingen (bundesliga.com) zonder gemelde afwezigen; Dortmund met Kobel, Schlotterbeck, Guirassy, Beier en Bellingham. Kans 58,7% blijft onder de 60%-grens: geen pick."
  },
  "community": {
   "c9c3058395e023c35505d79c505f7c23": [
-   {"outcome": "home", "note": "Rue des Joueurs gokt op een thuiszege van Roma, dat beter in vorm is en 2-2 speelde in Parijs.", "source": "Rue des Joueurs", "url": "https://www.ruedesjoueurs.com/pronostic/roma-sporting-cp-6106275.html"}
+   {
+    "outcome": "home",
+    "note": "Rue des Joueurs gokt op een thuiszege van Roma, dat beter in vorm is en 2-2 speelde in Parijs.",
+    "source": "Rue des Joueurs",
+    "url": "https://www.ruedesjoueurs.com/pronostic/roma-sporting-cp-6106275.html"
+   }
   ]
  },
  "alerts": [
-  {"tag": "BLESSURE", "time": "07:58", "title": "Bayern mist een hele ploeg tegen Slavia", "body": "Volgens starting11 (5/12) zijn Kane, Olise, Musiala, Neuer, Davies en Gnabry afwezig voor de CL-match van dinsdag. De odds van 1,18 lijken daar weinig rekening mee te houden; wij nemen deze bet niet.", "url": "https://starting11.com/fixtures/bayern-munich-vs-slavia-praha"}
+  {
+   "tag": "BLESSURE",
+   "time": "07:58",
+   "title": "Bayern mist een hele ploeg tegen Slavia",
+   "body": "Volgens starting11 (5/12) zijn Kane, Olise, Musiala, Neuer, Davies en Gnabry afwezig voor de CL-match van dinsdag. De odds van 1,18 lijken daar weinig rekening mee te houden; wij nemen deze bet niet.",
+   "url": "https://starting11.com/fixtures/bayern-munich-vs-slavia-praha"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:48",
+   "title": "Milan krijgt Pavlović en Modrić terug tegen Parma",
+   "body": "Volgens FantaMaster is Pavlović hersteld en terug in de basis, en traint Modrić weer mee. Dat haalt de twijfels weg bij onze pick Milan (€10, 20u45). De odds zakten al naar 1,21, dus Unibet heeft dit verwerkt.",
+   "url": "https://www.fantamaster.it/milan-parma-pavlovic-diawara-modric-jashari-goncalo-ramos-cisse-formazione-seriea/"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:48",
+   "title": "Real Madrid zonder Konaté en Endrick in Bilbao",
+   "body": "Konaté (soleus), Rodrygo, Asencio en Endrick ontbreken; Bellingham is terug. Bij Athletic is Ruiz de Galarreta geschorst en Guruzeta out. Raakt onze pick Real Madrid (€10, 16u15); de odds zakten al van 1,64 naar 1,55.",
+   "url": "https://www.si.com/es-us/pronostico-athletic-club-vs-real-madrid-probabilidades-estadisticas-bajas-y-prediccion-ia-6-12-2026"
+  }
  ],
  "results": {
-  "fa3db722f03c13fb73e6042d689e9c23": {"home": 0, "away": 0},
-  "eec20b5e9fc4a8160b3e5833d4c7674f": {"home": 0, "away": 3},
-  "69aa141b233fae9be6e462098250a8ad": {"home": 1, "away": 0},
-  "ecfbbd9537f81d25746539e719d015a0": {"home": 1, "away": 2},
-  "cd71180a378c01105112f52d2764b922": {"home": 1, "away": 3},
-  "a7ef7acc0225e0ff03816f515299f248": {"home": 3, "away": 1},
-  "7d32e6e9bbd769e7d505467971c4d7ca": {"home": 0, "away": 1},
-  "a57d8cacc423d2a63545b240790dcdba": {"home": 2, "away": 0},
-  "11e1b8546651036ec5c70eb8e91bb622": {"home": 4, "away": 4},
-  "2d7cee4a6e6a6632dd46f252c9e379f2": {"home": 2, "away": 1},
-  "162927041eba2297840966c6f7955053": {"home": 0, "away": 1},
-  "ebe354c9e9e99226e30939d97baeca99": {"home": 0, "away": 0},
-  "0664eb46841c1e73a465bfca504b9b54": {"home": 1, "away": 1},
-  "378d4432ce400c83859123281c1189de": {"home": 3, "away": 1},
-  "a6378d2226c38068085412dcfe6ed2c9": {"home": 4, "away": 1},
-  "215201a5d9c8850949b82127fcb6f441": {"home": 2, "away": 2},
-  "d643fda3f3e74054baee44caef13047b": {"home": 3, "away": 2},
-  "d9b748c2294aa4a1c25edef3545c3dc1": {"home": 2, "away": 1},
-  "c1b32a69a95876364c09e6c6fbae8a18": {"home": 3, "away": 3},
-  "fead8c029f933d58e55e0bd36236e87e": {"home": 3, "away": 1},
-  "88d35821624d281c227d9e8d6aa4e2b8": {"home": 0, "away": 2}
+  "fa3db722f03c13fb73e6042d689e9c23": {
+   "home": 0,
+   "away": 0
+  },
+  "eec20b5e9fc4a8160b3e5833d4c7674f": {
+   "home": 0,
+   "away": 3
+  },
+  "69aa141b233fae9be6e462098250a8ad": {
+   "home": 1,
+   "away": 0
+  },
+  "ecfbbd9537f81d25746539e719d015a0": {
+   "home": 1,
+   "away": 2
+  },
+  "cd71180a378c01105112f52d2764b922": {
+   "home": 1,
+   "away": 3
+  },
+  "a7ef7acc0225e0ff03816f515299f248": {
+   "home": 3,
+   "away": 1
+  },
+  "7d32e6e9bbd769e7d505467971c4d7ca": {
+   "home": 0,
+   "away": 1
+  },
+  "a57d8cacc423d2a63545b240790dcdba": {
+   "home": 2,
+   "away": 0
+  },
+  "11e1b8546651036ec5c70eb8e91bb622": {
+   "home": 4,
+   "away": 4
+  },
+  "2d7cee4a6e6a6632dd46f252c9e379f2": {
+   "home": 2,
+   "away": 1
+  },
+  "162927041eba2297840966c6f7955053": {
+   "home": 0,
+   "away": 1
+  },
+  "ebe354c9e9e99226e30939d97baeca99": {
+   "home": 0,
+   "away": 0
+  },
+  "0664eb46841c1e73a465bfca504b9b54": {
+   "home": 1,
+   "away": 1
+  },
+  "378d4432ce400c83859123281c1189de": {
+   "home": 3,
+   "away": 1
+  },
+  "a6378d2226c38068085412dcfe6ed2c9": {
+   "home": 4,
+   "away": 1
+  },
+  "215201a5d9c8850949b82127fcb6f441": {
+   "home": 2,
+   "away": 2
+  },
+  "d643fda3f3e74054baee44caef13047b": {
+   "home": 3,
+   "away": 2
+  },
+  "d9b748c2294aa4a1c25edef3545c3dc1": {
+   "home": 2,
+   "away": 1
+  },
+  "c1b32a69a95876364c09e6c6fbae8a18": {
+   "home": 3,
+   "away": 3
+  },
+  "fead8c029f933d58e55e0bd36236e87e": {
+   "home": 3,
+   "away": 1
+  },
+  "88d35821624d281c227d9e8d6aa4e2b8": {
+   "home": 0,
+   "away": 2
+  }
  },
  "picks": [
-  {"key": "c9c3058395e023c35505d79c505f7c23|home", "stake": 10, "reason": "Roma heeft 61% winkans bij odds 1,61 (value −1,3%), de beste verhouding bij de favorieten van deze week, en CL-favorieten deden het tot nu toe goed (+12%). Roma is in vorm (1 nederlaag in 5, 2-2 in Parijs) en Sporting mist Nuno Santos en Ioannidis. Toch maar €10, omdat Pellegrini out is en Wesley en Malen twijfelachtig zijn."}
+  {
+   "key": "c9c3058395e023c35505d79c505f7c23|home",
+   "stake": 10,
+   "reason": "Roma heeft 61% winkans bij odds 1,61 (value −1,3%), de beste verhouding bij de favorieten van deze week, en CL-favorieten deden het tot nu toe goed (+12%). Roma is in vorm (1 nederlaag in 5, 2-2 in Parijs) en Sporting mist Nuno Santos en Ioannidis. Toch maar €10, omdat Pellegrini out is en Wesley en Malen twijfelachtig zijn."
+  }
  ],
  "urgent": false
 }
