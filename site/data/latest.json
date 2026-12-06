@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:46:54Z",
+ "generated_at": "2026-12-06T09:49:08Z",
  "fetched_at": "2026-12-05T14:16:44Z",
  "research_date": "2026-12-06",
  "odds_remaining": "459",
@@ -767,7 +767,7 @@
     "AC Milan is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AC Milan wint ongeveer 78%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,21, terwijl een eerlijke odds voor die kans 1,28 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €12,10 terug als het lukt (winst €2,10). In ongeveer 22% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Weekendronde: Pavlović is hersteld en krijgt volgens FantaMaster (4/12) weer een basisplaats; Modrić traint weer mee en is beschikbaar (favoriet tegen Jashari). Verwachte Milan-elf: Maignan; Gila, De Winter, Pavlović; Hutchinson, Musah, Modrić, Moreira; Rabiot, Pulisic; Gonçalo Ramos. Goed nieuws voor onze pick (de twijfels bij Modrić en Pavlović vallen weg). Unibet zakte al van 1,24–1,26 naar 1,21: geen achterstand."
    ],
    "claude_pick": true,
    "pick_reason": "Milan won 4 van de laatste 5 (o.a. 0-1 in Cagliari) en heeft deze week geen bekermatch, terwijl Parma 17e staat met DWLLL en Romero en Britschgi mist. Eigen kans 78% × 1,24 = 0,973: net boven de grens, en favorieten onder 1,80 met value ≥ −3% waren tot nu winstgevend. Omdat Modrić, Pavlović en Bartesaghi twijfelachtig zijn en de value onder −2% ligt, hou ik het op €10."
@@ -1041,7 +1041,7 @@
     "Borussia Dortmund is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Borussia Dortmund wint ongeveer 59%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,66; een eerlijke odds voor die kans is 1,70. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,60 terug als het lukt (winst €6,60). In ongeveer 41% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Weekendronde: verwachte opstellingen (bundesliga.com) zonder gemelde afwezigen; Dortmund met Kobel, Schlotterbeck, Guirassy, Beier en Bellingham. Kans 58,7% blijft onder de 60%-grens: geen pick."
    ]
   },
   {
@@ -1517,7 +1517,7 @@
     "Real Madrid is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Madrid wint ongeveer 62%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,55; een eerlijke odds voor die kans is 1,61. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 4,0% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,50 terug als het lukt (winst €5,50). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Weekendronde: Real Madrid mist Konaté (soleus), Rodrygo, Asencio en volgens SI ook Endrick; Bellingham is terug na schorsing, Trent en Mendy zijn fit. Athletic mist Ruiz de Galarreta (geschorst), Guruzeta (kruisband) en Egiluz; Vivian en Sannadi twijfelachtig. Vorm: Athletic WWLDW (incl. beker), Real Madrid WLWWW. Odds zakten van 1,64 naar 1,55: geen achterstand."
    ],
    "claude_pick": true,
    "pick_reason": "Real Madrid verloor maar 1 van de laatste 5 (4-0 tegen Real Sociedad), wint 6 van 8 uitmatchen en krijgt Bellingham terug, terwijl Athletic Ruiz de Galarreta mist. Eigen kans 59,5% × 1,64 = 0,976, boven de grens van 0,97; omdat Konaté wellicht ontbreekt, de value onder −2% ligt en Arsenal in de CL volgt, hou ik het op €10."
@@ -3937,9 +3937,23 @@
    "title": "Bayern mist een hele ploeg tegen Slavia",
    "body": "Volgens starting11 (5/12) zijn Kane, Olise, Musiala, Neuer, Davies en Gnabry afwezig voor de CL-match van dinsdag. De odds van 1,18 lijken daar weinig rekening mee te houden; wij nemen deze bet niet.",
    "url": "https://starting11.com/fixtures/bayern-munich-vs-slavia-praha"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:48",
+   "title": "Milan krijgt Pavlović en Modrić terug tegen Parma",
+   "body": "Volgens FantaMaster is Pavlović hersteld en terug in de basis, en traint Modrić weer mee. Dat haalt de twijfels weg bij onze pick Milan (€10, 20u45). De odds zakten al naar 1,21, dus Unibet heeft dit verwerkt.",
+   "url": "https://www.fantamaster.it/milan-parma-pavlovic-diawara-modric-jashari-goncalo-ramos-cisse-formazione-seriea/"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:48",
+   "title": "Real Madrid zonder Konaté en Endrick in Bilbao",
+   "body": "Konaté (soleus), Rodrygo, Asencio en Endrick ontbreken; Bellingham is terug. Bij Athletic is Ruiz de Galarreta geschorst en Guruzeta out. Raakt onze pick Real Madrid (€10, 16u15); de odds zakten al van 1,64 naar 1,55.",
+   "url": "https://www.si.com/es-us/pronostico-athletic-club-vs-real-madrid-probabilidades-estadisticas-bajas-y-prediccion-ia-6-12-2026"
   }
  ],
- "summary": "Zaterdag liep slecht voor de portefeuille: Bournemouth verloor thuis 0-2 van Hull. Vandaag lopen nog Milan–Parma en Athletic–Real Madrid. Eén nieuwe keuze: Roma–Sporting (dinsdag, CL) voor €10. Roma's vorm is goed (L W D W W) en Sporting moet het zonder Nuno Santos en Ioannidis doen; de value van −1,3% is de beste bij de favorieten van ≥60%. Bayern–Slavia (0,970) slaan we over omdat Bayern volgens starting11 (5/12) onder meer Kane, Olise, Musiala en Neuer mist. Andere favorieten haalden 0,97 niet of vielen onder 60%. Let op: de odds in de cache komen van zaterdag 15u16; de update van vanochtend stond er nog niet. Geen bevestigde Unibet België-promo gevonden.",
+ "summary": "Zaterdag liep slecht voor de portefeuille: Bournemouth verloor thuis 0-2 van Hull. Vandaag lopen nog Milan–Parma en Athletic–Real Madrid. Eén nieuwe keuze: Roma–Sporting (dinsdag, CL) voor €10. Roma's vorm is goed (L W D W W) en Sporting moet het zonder Nuno Santos en Ioannidis doen; de value van −1,3% is de beste bij de favorieten van ≥60%. Bayern–Slavia (0,970) slaan we over omdat Bayern volgens starting11 (5/12) onder meer Kane, Olise, Musiala en Neuer mist. Andere favorieten haalden 0,97 niet of vielen onder 60%. Let op: de odds in de cache komen van zaterdag 15u16; de update van vanochtend stond er nog niet. Geen bevestigde Unibet België-promo gevonden. Weekendronde (10u48): goed nieuws voor Milan (Pavlović en Modrić terug); Real Madrid mist Konaté en Endrick maar heeft Bellingham terug. Geen odds-achterstand bij Unibet gevonden en geen nieuwe keuzes: geen favoriet van vandaag haalt 60% én 0,97.",
  "portfolio": {
   "weeks": [
    {
