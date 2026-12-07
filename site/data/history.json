@@ -6162,13 +6162,15 @@
    "ev": -0.0476,
    "score": 4.1,
    "tipped_at": "2026-11-29T14:10:48Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.388,
-   "clv": -0.0491
+   "clv": -0.0491,
+   "result": "4-0",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "a57d8cacc423d2a63545b240790dcdba|away",
@@ -6206,13 +6208,15 @@
    "ev": -0.0388,
    "score": 3.7,
    "tipped_at": "2026-11-29T14:10:48Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.689,
-   "clv": -0.0293
+   "clv": -0.0293,
+   "result": "3-2",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "2d7cee4a6e6a6632dd46f252c9e379f2|home",
@@ -6549,13 +6553,15 @@
    "ev": 0.0783,
    "score": 7.3,
    "tipped_at": "2026-12-04T05:53:38Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.115,
-   "clv": 0.0948
+   "clv": 0.0948,
+   "result": "3-2",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "c392b1fa1b32963c5daf3a415a0dfc2a|home",
@@ -6570,7 +6576,7 @@
    "ev": -0.0187,
    "score": 5.1,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
@@ -6585,7 +6591,9 @@
    "pick_stake": 10,
    "pick_at": "2026-12-02T06:38:59Z",
    "pick_reason": "Milan won 4 van de laatste 5 (o.a. 0-1 in Cagliari) en heeft deze week geen bekermatch, terwijl Parma 17e staat met DWLLL en Romero en Britschgi mist. Eigen kans 78% × 1,24 = 0,973: net boven de grens, en favorieten onder 1,80 met value ≥ −3% waren tot nu winstgevend. Omdat Modrić, Pavlović en Bartesaghi twijfelachtig zijn en de value onder −2% ligt, hou ik het op €10.",
-   "pick_auto": false
+   "pick_auto": false,
+   "result": "1-0",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "cd4d6b19f7f06ffc538fbbb6984fb4c4|home",
@@ -6600,13 +6608,15 @@
    "ev": 0.0301,
    "score": 5.0,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.394,
-   "clv": -0.073
+   "clv": -0.073,
+   "result": "0-1",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "24d5861f7f820bd4e070deaaa063fac9|home",
@@ -6621,13 +6631,15 @@
    "ev": -0.0251,
    "score": 4.1,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.577,
-   "clv": 0.0337
+   "clv": 0.0337,
+   "result": "5-6",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "d9b748c2294aa4a1c25edef3545c3dc1|home",
@@ -6789,7 +6801,7 @@
    "ev": -0.0436,
    "score": 3.6,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
@@ -6804,7 +6816,9 @@
    "pick_stake": 10,
    "pick_at": "2026-12-03T06:38:31Z",
    "pick_reason": "Real Madrid verloor maar 1 van de laatste 5 (4-0 tegen Real Sociedad), wint 6 van 8 uitmatchen en krijgt Bellingham terug, terwijl Athletic Ruiz de Galarreta mist. Eigen kans 59,5% × 1,64 = 0,976, boven de grens van 0,97; omdat Konaté wellicht ontbreekt, de value onder −2% ligt en Arsenal in de CL volgt, hou ik het op €10.",
-   "pick_auto": false
+   "pick_auto": false,
+   "result": "1-1",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "7a3763ed676aa657abff78f841bb851c|away",
@@ -6842,13 +6856,15 @@
    "ev": -0.071,
    "score": 3.2,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.569,
-   "clv": -0.1076
+   "clv": -0.1076,
+   "result": "4-0",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "cd4d6b19f7f06ffc538fbbb6984fb4c4|away",
@@ -6863,13 +6879,15 @@
    "ev": -0.0611,
    "score": 3.1,
    "tipped_at": "2026-11-30T16:50:32Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.708,
-   "clv": -0.0281
+   "clv": -0.0281,
+   "result": "0-1",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "afc6d69dfe736e86d3cab235f91c2c27|away",
@@ -7235,13 +7253,15 @@
    "ev": 0.0359,
    "score": 5.4,
    "tipped_at": "2026-12-04T05:53:38Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.497,
-   "clv": 0.1154
+   "clv": 0.1154,
+   "result": "5-2",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "1d860010d70f018a5ea87b50f00d44de|home",
@@ -7577,13 +7597,15 @@
    "ev": 0.0431,
    "score": 6.0,
    "tipped_at": "2026-12-05T14:16:44Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.697,
-   "clv": 0.0432
+   "clv": 0.0432,
+   "result": "0-1",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "791f49b8897864f4d083046534acf4c8|away",
@@ -7640,13 +7662,15 @@
    "ev": 0.0317,
    "score": 4.9,
    "tipped_at": "2026-12-05T14:16:44Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.127,
-   "clv": 0.0553
+   "clv": 0.0553,
+   "result": "0-3",
+   "settled_at": "2026-12-07T06:45:25Z"
   },
   {
    "key": "791f49b8897864f4d083046534acf4c8|home",
@@ -8116,6 +8140,7 @@
   "2026-W45": "Week 45 eindigde op 5 van 10 raak: €83 ingezet, €73 terug, −€10 (−12%). Mijn vier eigen keuzes deden het slecht: enkel LASK won (4-0), terwijl de risicobets Betis (1-2 verlies in Dortmund), Atlético (0-2 tegen Bayern) en Bodø/Glimt (0-0 tegen Lille) alle drie misten, goed voor −€11,80; na twee weken staan de risicobets op 0 van 6. De zes automatisch aangevulde favorieten wonnen er vier (Leipzig, Bayern, Real Sociedad, Hoffenheim) en eindigden licht positief (+€1,80), maar met negatieve verwachte waarde is dat vooral geluk, zoals de nederlagen van City (3-1 in Nottingham) en Monaco (1-1 bij Le Mans) tonen. De Bundesliga was met 3 op 3 de beste competitie, de Champions League met 1 op 4 de slechtste. Deze week (interlandweek) kies ik pas iets als er weer odds zijn, beperk ik risicobets tot hoogstens één kleine inzet, en reken ik een dunne marge van 2-3% op een outsider niet meer als genoeg reden om in te zetten.",
   "2026-W46": "Week 46 (9–15 november) was een interlandweek: er stonden geen clubwedstrijden in de lijst, dus ik koos geen enkele bet en er werd niets ingezet of gewonnen (€0). Dat was bewust: op zondag lagen de odds voor het weekend van 20–22 november al klaar, maar geen enkele favoriet haalde eigen kans × odds ≥ 1, en picks die zes dagen vooraf vastliggen zonder opstellingsnieuws zijn een slechte ruil. Na drie weken staat de balans op W44 −€18,30 en W45 −€10; de favorieten draaiden licht positief, de risicobets (0 op 6) waren de grote verliespost. Deze week speel ik volgens de nieuwe strategie: vooral favorieten en 2–3 veilige combi's, hoogstens één kleine risicobet, en ik kies pas later in de week als het ploegnieuws vers is.",
   "2026-W47": "Week 47 eindigde op 6 van 10 raak: €100 ingezet, €85 terug, −€15 (−15%). Alle tien bets waren favorieten die de engine automatisch aanvulde, want ik vond doorheen de week geen enkele bet met eigen kans × odds ≥ 1; ze hadden alle tien een verwachte waarde van −1,6% tot −4,4%. Serie A (3 op 4, o.a. Roma 1-5 in Parma en Juve 4-0) en de Bundesliga (2 op 2) deden het goed, maar drie gelijke spelen (Newcastle–Arsenal 2-2, Monaco–Auxerre 1-1, Atalanta–Inter 4-4) en het verlies van Go Ahead Eagles (0-1) kostten telkens €10. Na vier weken staat de balans op −€43,30 over €275 ingezet en nog geen enkele winstweek: met favorieten tegen Unibet-odds onder de marktprijs is er structureel geen voordeel. Deze week kies ik alleen bets waar Unibet minstens de eerlijke prijs betaalt of waar vers nieuws de kans duidelijk verhoogt, en laat ik liever budget liggen dan de week op te vullen.",
-  "2026-W48": "Week 48 eindigde op 7 van 10 raak: €100 ingezet, €99,40 terug, −€0,60. Slechts één keuze was echt van mij (Union tegen Lech, 2-2, −€10); de andere negen vulde de engine aan met favorieten, en daarvan wonnen er zeven (Leeds, Inter, Frosinone, Mainz, Athletic, Roma en Barça). De twee nederlagen kwamen zondag: Brighton verloor 0-1 van Newcastle na een vroege strafschop en Hoffenheim ging met tien man (rood na 20') met 0-4 onderuit tegen Augsburg. Serie A (3 op 3) en LaLiga (2 op 2) deden het weer goed; de verliezen zaten bij favorieten met odds rond 1,40–1,70 in evenwichtigere duels. Het blijft zo dat de Unibet-odds op favorieten meestal 2–5% onder de marktprijs liggen; deze week kies ik daarom opnieuw alleen bets waar eigen kans × odds minstens rond 1 ligt of waar vers nieuws de kans duidelijk verhoogt, en neem ik liever geen pick dan een opvuller."
+  "2026-W48": "Week 48 eindigde op 7 van 10 raak: €100 ingezet, €99,40 terug, −€0,60. Slechts één keuze was echt van mij (Union tegen Lech, 2-2, −€10); de andere negen vulde de engine aan met favorieten, en daarvan wonnen er zeven (Leeds, Inter, Frosinone, Mainz, Athletic, Roma en Barça). De twee nederlagen kwamen zondag: Brighton verloor 0-1 van Newcastle na een vroege strafschop en Hoffenheim ging met tien man (rood na 20') met 0-4 onderuit tegen Augsburg. Serie A (3 op 3) en LaLiga (2 op 2) deden het weer goed; de verliezen zaten bij favorieten met odds rond 1,40–1,70 in evenwichtigere duels. Het blijft zo dat de Unibet-odds op favorieten meestal 2–5% onder de marktprijs liggen; deze week kies ik daarom opnieuw alleen bets waar eigen kans × odds minstens rond 1 ligt of waar vers nieuws de kans duidelijk verhoogt, en neem ik liever geen pick dan een opvuller.",
+  "2026-W49": "Week 49 was zwak: van de drie afgeronde keuzes won er één (Milan 1-0 tegen Parma, +€2,40), Bournemouth verloor thuis 0-2 van Hull en Real Madrid speelde 1-1 in Bilbao: €30 ingezet, −€17,60, met Roma–Sporting (€10) nog open. De engine vulde in het weekend niets aan, omdat geen favoriet 60% én value ≥ −4% haalde; daardoor bleef het bij 4 bets en €40, wat ik verkies boven opvulling. Wat niet werkte: Bournemouth was een thuisfavoriet onder de gewone drempel (0,963) die ik via de uitzondering toch nam, en dat soort bets blijft over alle data verlieslatend. Kalibratie: thuisfavorieten staan op −9,2% (n=129) tegenover −0,8% voor uitfavorieten (n=64), dus nieuwe regel 4: voor thuisfavorieten geldt de uitzondering 0,94–0,97 niet meer. Deze week kies ik enkel favorieten met value ≥ −3% en een schoon onderzoek, met voorkeur voor uitfavorieten en CL/Bundesliga, en blijf ik weg van Europa League-favorieten tenzij alles klopt."
  }
 }
