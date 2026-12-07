@@ -145,15 +145,17 @@ dat een favoriet nog sterker maakt.
 
 ## Kalibratie
 
-Laatst bijgewerkt: 2026-12-01 (W44–W48, 40 eigen bets, 235 gevolgde bets). Wordt elke maandag bijgewerkt (stap 8d).
+Laatst bijgewerkt: 2026-12-07 (W44–W49, 43 afgeronde eigen bets, 292 gevolgde bets). Wordt elke maandag bijgewerkt (stap 8d).
 
 **Cijfers**
-- Weekresultaat: −€19,9 / −€12,0 / −€15,0 / −€0,6 (W44, W45, W47, W48). De verliezen komen vooral van eigen
-  keuzes buiten de favorieten: 1 op 8 raak, −80%. Automatisch aangevulde favorieten: 22 op 32, ±0%.
-- Favorieten < 1,80 met value ≥ −3%: +4,5% (n=42). Value −3 tot −6%: −4,8% (n=74). Value < −6%: −7,4% (n=41).
-- Uitfavorieten +9,1% (n=54), thuisfavorieten −9,3% (n=103). Mogelijk toeval: te volgen.
-- Per competitie (alle favorieten): Serie A +16,5% (n=20), Champions League +12,2% (n=21). Te volgen (n < 20):
-  Europa League −33% (n=19), Eredivisie −21% (n=13), Premier League −15% (n=13), Primeira Liga −16% (n=10).
+- Weekresultaat: −€19,9 / −€12,0 / −€15,0 / −€0,6 / −€17,6 (W44, W45, W47, W48, W49; in W49 staat Roma nog open).
+  Eigen keuzes: 2 op 11 raak, −72% (te weinig, maar al vijf weken negatief). Automatisch aangevulde favorieten:
+  22 op 32, ±0%.
+- Favorieten < 1,80 met value ≥ −3%: +3,2% (n=48). Value −3 tot −6%: −11,5% (n=91). Value < −6%: −6,4% (n=54).
+- Thuisfavorieten −9,2% (n=129), uitfavorieten −0,8% (n=64): verschil 8,4 procentpunt, beide groepen n ≥ 20.
+- Per competitie (alle favorieten): Champions League +12,2% (n=21), Bundesliga +8,4% (n=22), LaLiga +5,2% (n=22),
+  Serie A −0,2% (n=26), Premier League −11,2% (n=21). Te volgen (n < 20): Europa League −33% (n=19),
+  Eredivisie −23% (n=17), Ligue 1 −16% (n=15), Primeira Liga −15% (n=13), Jupiler Pro League −7% (n=17).
 
 **Regels die nu gelden**
 1. Value telt: kies een favoriet bij voorkeur met eigen kans × odds ≥ 0,97. Tussen 0,94 en 0,97 alleen met een
@@ -162,4 +164,7 @@ Laatst bijgewerkt: 2026-12-01 (W44–W48, 40 eigen bets, 235 gevolgde bets). Wor
 2. Geen eigen keuzes buiten de favorieten, behalve de ene risicobet van €5 met vers nieuws (stap 8).
 3. Inzet volgt de sterkte: €15–30 alleen bij value ≥ −2% en een schoon onderzoek (vorm oké, geen afwezige
    basisspelers bij de favoriet); anders €5–10.
-4. Te volgen, nog geen regel: Europa League-favorieten (bijna n=20) en thuis- tegenover uitfavorieten.
+4. Nieuw (7/12): thuisfavorieten enkel bij eigen kans × odds ≥ 0,97; de uitzondering 0,94–0,97 van regel 1 geldt
+   alleen nog voor uitfavorieten. Bij gelijke value gaat een uitfavoriet voor.
+5. Te volgen, nog geen regel: Europa League-favorieten (n=19, −33%), Premier League-favorieten (−11%, nog geen
+   8 punt onder het gemiddelde van ±−6%), en de eigen keuzes in het algemeen (n=11).
