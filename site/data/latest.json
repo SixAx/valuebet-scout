@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:37:13Z",
+ "generated_at": "2026-12-08T19:20:58Z",
  "fetched_at": "2026-12-08T16:37:13Z",
  "research_date": "2026-12-08",
  "odds_remaining": "427",
@@ -3829,22 +3829,13 @@
      "league": "Europa League"
     },
     {
-     "match": "Bayern Munich – Slavia Praha",
-     "pick": "Bayern Munich",
-     "odds": 1.18,
-     "key": "87632464088d5ba058a6778feb2dc1a7|home",
-     "p": 0.81,
-     "kickoff": "2026-12-08T20:00:00Z",
-     "league": "Champions League"
-    },
-    {
-     "match": "Villarreal – Sabah FK",
-     "pick": "Villarreal",
-     "odds": 1.18,
-     "key": "0e4ac9baa85b97d437b08b2f6a66e633|home",
-     "p": 0.804,
-     "kickoff": "2026-12-08T17:45:00Z",
-     "league": "Champions League"
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
+     "odds": 1.15,
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8287,
+     "kickoff": "2026-12-13T20:00:00Z",
+     "league": "LaLiga"
     },
     {
      "match": "Bournemouth – Viktoria Plzeň",
@@ -3854,21 +3845,30 @@
      "p": 0.7907,
      "kickoff": "2026-12-10T20:00:00Z",
      "league": "Europa League"
+    },
+    {
+     "match": "Inter Milan – Torino",
+     "pick": "Inter Milan",
+     "odds": 1.24,
+     "key": "a58eaac8980a07528ed33f8cca1c581b|home",
+     "p": 0.7731,
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Serie A"
     }
    ],
    "n": 6,
-   "odds": 2.7,
+   "odds": 2.76,
    "odds_boosted": null,
    "boost_name": null,
-   "p": 0.2974,
-   "ev": -0.1979,
+   "p": 0.2926,
+   "ev": -0.1919,
    "label": "Zekerste 6-combi",
    "kind": "safe",
    "why": [
-    "Deze combi wint als alle 6 selecties lukken. De kans daarop is ongeveer 30%: zo'n 3 op 10 keer.",
-    "De gecombineerde odds zijn 2,70. Een eerlijke odds voor deze kans zou 3,36 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 19,8% van je inzet.",
-    "Zwakste schakel: Bournemouth (79%). Met €10 krijg je €26,97 terug als alles lukt."
+    "Deze combi wint als alle 6 selecties lukken. De kans daarop is ongeveer 29%: zo'n 3 op 10 keer.",
+    "De gecombineerde odds zijn 2,76. Een eerlijke odds voor deze kans zou 3,42 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 19,2% van je inzet.",
+    "Zwakste schakel: Inter Milan (77%). Met €10 krijg je €27,62 terug als alles lukt."
    ]
   },
   {
