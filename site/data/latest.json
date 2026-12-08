@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T20:33:02Z",
+ "generated_at": "2026-12-08T06:38:36Z",
  "fetched_at": "2026-12-07T16:55:04Z",
- "research_date": "2026-12-07",
+ "research_date": "2026-12-08",
  "odds_remaining": "437",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -146,7 +146,7 @@
     "Bayern Munich is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayern Munich wint ongeveer 84%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,15; een eerlijke odds voor die kans is 1,19. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €11,50 terug als het lukt (winst €1,50). In ongeveer 16% van de gevallen verlies je je inzet.",
-    "Nieuws: Bayern won vrijdag 1-0 van Paderborn (1 nederlaag in 21). Volgens de Yahoo/Opta-preview (6/12) missen Neuer, Kane, Musiala, Davies en Gnabry de match; Slavia mist o.a. Provod, Diakité, Chaloupek en de geschorste Chorý. Meerdere basisspelers weg bij de favoriet: geen pick."
+    "Nieuws: Bayern zonder Neuer, Kane, Musiala, Davies en Gnabry (Opta-preview 6/12); meerdere basisspelers weg: geen pick."
    ]
   },
   {
@@ -418,7 +418,7 @@
     "Barcelona is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 82%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,15, terwijl een eerlijke odds voor die kans 1,22 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €11,50 terug als het lukt (winst €1,50). In ongeveer 18% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Málaga is laatste en verloor maandag 6-1 in Sevilla. Barcelona speelt vanavond tegen Man City (rotatierisico zaterdag). Value 0,945: later in de week opnieuw bekijken."
    ]
   },
   {
@@ -486,7 +486,7 @@
     "Juventus is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Juventus wint ongeveer 73%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,32; een eerlijke odds voor die kans is 1,37. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €13,20 terug als het lukt (winst €3,20). In ongeveer 27% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Juventus: verloor 3-0 in Como, won daarna 2-1 tegen Sassuolo (beker) en 4-0 tegen Udinese. Yildiz, Thuram, Locatelli en Grabara zaten tegen Udinese in de tribune, Cabal geblesseerd; Kolo Muani kreeg rood (schorsing enkel in de Serie A). Meerdere basisspelers twijfelachtig bij de favoriet: geen pick (value 0,966)."
    ]
   },
   {
@@ -758,7 +758,7 @@
     "AZ Alkmaar is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AZ Alkmaar wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,43; een eerlijke odds voor die kans is 1,48. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,1% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,30 terug als het lukt (winst €4,30). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm AZ (alle competities): W 4-3 Groningen, W 5-1 Sparta, W 4-2 Sparta Praag, D 1-1 PEC, L 1-2 tegen PSV (goal in 98e minuut, 5/12). Volgens tipsterio missen Kees Smit, Resink, L. Schouten, Patati en Hornkamp; Dijkstra en Meerdink twijfelachtig. Sturm won zaterdag 1-0 tegen Austria Wien na acht matchen zonder zege; trainer Ingolitsch is ontslagen, interim Witamwas. Meerdere basisspelers weg bij AZ: geen pick (value 0,973)."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -960,16 +960,22 @@
    "community": [
     {
      "outcome": "home",
-     "note": "Football Whispers tipt Roma wint en meer dan 2,5 goals (voorspelling 3-2): Roma wint 6 van 7 thuismatchen in de competitie.",
-     "source": "Football Whispers",
-     "url": "https://footballwhispers.com/blog/roma-vs-sporting-cp-prediction-8-12-2026/"
+     "note": "Sportsgambler tipt Roma −1,25 (Aziatische handicap): ze verwachten een Roma-zege met twee doelpunten verschil.",
+     "source": "Sportsgambler",
+     "url": "https://www.sportsgambler.com/betting-tips/football/roma-vs-sporting-prediction-lineups-odds-2026-12-08/"
+    },
+    {
+     "outcome": "home",
+     "note": "Sports Mole voorspelt 3-2 voor Roma, met Malen in vorm en Sporting zonder zege in Italië.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html"
     }
    ],
    "why": [
     "AS Roma is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AS Roma wint ongeveer 65%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,50; een eerlijke odds voor die kans is 1,55. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,2% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,00 terug als het lukt (winst €5,00). In ongeveer 35% van de gevallen verlies je je inzet.",
-    "Nieuws: Roma verloor vrijdag 1-0 in Bologna, na vijf competitiezeges op rij. Wesley (adductor), Rensch en Pellegrini zijn out; Malen viel in tegen Bologna en zou starten. Al gekozen vorige week aan 1,61."
+    "Nieuws: Roma: CL-vorm D-L-W-L-D, 25e in de CL-stand, verloor vrijdag 1-0 in Bologna. Pellegrini en Rensch out, Wesley waarschijnlijk niet fit, Koné en Hermoso terug; Malen (5 goals in 4 CL-matchen) had een lichte hielblessure. Sporting: CL-vorm W-W-L-W-D, Ioannidis out. Sporting won nooit in Italië (0 op 20). Al gekozen vorige week aan 1,61 (Sports Mole, 6/12)."
    ],
    "claude_pick": true,
    "pick_reason": "Roma heeft 61% winkans bij odds 1,61 (value −1,3%), de beste verhouding bij de favorieten van deze week, en CL-favorieten deden het tot nu toe goed (+12%). Roma is in vorm (1 nederlaag in 5, 2-2 in Parijs) en Sporting mist Nuno Santos en Ioannidis. Toch maar €10, omdat Pellegrini out is en Wesley en Malen twijfelachtig zijn."
@@ -1034,12 +1040,25 @@
    "p_elo": null,
    "fair_odds": 1.56,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Racing Post tipt een 2-1-zege van Liverpool (15/2): vier zeges in vijf CL-matchen, maar een vermoeiend schema.",
+     "source": "Racing Post",
+     "url": "https://www.racingpost.com/sport/football-tips/champions-league/liverpool-vs-porto-predictions-team-news-odds-betting-tips-bet-builder-aH3DK6g8FoBk/"
+    },
+    {
+     "outcome": "home",
+     "note": "Sports Mole voorspelt 3-2 voor Liverpool.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
+    }
+   ],
    "why": [
     "Liverpool is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,51; een eerlijke odds voor die kans is 1,56. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,10 terug als het lukt (winst €5,10). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Liverpool: L 0-3 Chelsea, W 2-1 Sunderland, D 1-1 Everton, W 3-0 Club Brugge, W 4-0 Man United. Gakpo, Gravenberch, Ekitike, Leoni en Bradley out, Frimpong twijfelachtig. Porto: D, W, W, D, W; Vasco Sousa out, Smalling niet in de CL-selectie. Meerdere basisspelers weg bij de thuisfavoriet en value 0,967 < 0,97: geen pick (Sports Mole, 7/12)."
    ]
   },
   {
@@ -1243,7 +1262,7 @@
     "Olympiakos Piraeus is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Olympiakos Piraeus wint ongeveer 60%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,61; een eerlijke odds voor die kans is 1,66. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,0% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 40% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Olympiakos: D 1-1 PAOK, W 6-2 Iraklis, L 2-4 Milan, W 2-0 Aris, W 3-0 Panathinaikos (beker); de topper tegen AEK van 5/12 staat nu op 23/12. Vorm en nieuws van Celje nog niet gevonden: beslissing over deze bet (value 0,985) uitgesteld tot het onderzoek van woensdag of donderdag."
+    "Nieuws: Celje is ongeslagen in zes wedstrijden: W 2-1 Bravo, W 5-1 Radomlje, D 1-1 Koper, D 0-0 in Ferencváros (EL), W 2-0 Grosuplje, W 3-1 Beltinci (beker). Olympiakos: D 1-1 PAOK, W 6-2 Iraklis, L 2-4 Milan, W 2-0 Aris, W 3-0 Panathinaikos. Value 0,970 is grensgeval en de tegenstander is in vorm: geen pick."
    ]
   },
   {
@@ -3925,24 +3944,37 @@
    ]
   }
  ],
- "promos": [],
+ "promos": [
+  {
+   "name": "Odds-boost Napoli–Club Brugge: beide ploegen scoren",
+   "type": "other",
+   "note": "Beide ploegen scoren in Napoli–Club Brugge (8/12) geboost naar 2,00, normaal 1,40. Geen 1X2-markt.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
+  },
+  {
+   "name": "Voetbaltoernooien december",
+   "type": "other",
+   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen (details op de promopagina).",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
+  }
+ ],
  "alerts": [
   {
-   "tag": "BLESSURE",
+   "tag": "PROMO",
    "time": "07:50",
-   "title": "Bayern zonder Kane, Neuer en Musiala tegen Slavia",
-   "body": "De Opta-preview van zondagavond bevestigt dat Neuer, Kane, Musiala, Davies en Gnabry ontbreken voor dinsdag. De odds van 1,18 lijken nauwelijks bewogen; wij laten deze bet liggen.",
-   "url": "https://sports.yahoo.com/soccer/articles/preview-bayern-m-nchen-vs-220000298.html"
+   "title": "Odds-boost Napoli–Club Brugge: beide ploegen scoren 2,00 (was 1,40)",
+   "body": "Unibet België boost 'beide ploegen scoren' in Napoli–Club Brugge van vanavond naar 2,00. Bij de gewone odds 1,40 is de kans ±68%, dus de boost heeft duidelijke value. Check de maximale inzet in de app; het is geen 1X2-markt en telt dus niet mee in de portefeuille. Club Brugge verloor wel drie keer op rij en Napoli mist o.a. Meret, Buongiorno en Lobotka.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
   },
   {
    "tag": "BLESSURE",
    "time": "07:50",
-   "title": "Roma ook zonder Wesley tegen Sporting",
-   "body": "Wesley heeft een scheur in de adductor en mist dinsdag, naast Rensch en Pellegrini. Roma verloor vrijdag ook in Bologna. Onze pick op Roma (aan 1,61) blijft staan; hij is al vastgelegd.",
-   "url": "https://www.365scores.com/it/news/champions-league/roma-sporting-gasperini-senza-wesley-cerca-la-svolta-in-champions/"
+   "title": "Liverpool zonder Gakpo, Gravenberch en Ekitike tegen Porto",
+   "body": "Liverpool (1,51) mist woensdag meerdere basisspelers; Frimpong is twijfelachtig. Geen pick op deze thuisfavoriet.",
+   "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
   }
  ],
- "summary": "Zondag won Milan 1-0 tegen Parma (onze pick, €10 aan 1,24), maar Real Madrid speelde 1-1 in Bilbao, dus week 49 staat op −€17,60 met Roma nog open. Vandaag geen nieuwe keuzes: Bayern–Slavia (Kane, Neuer, Musiala weg) en AZ–Sturm (Smit, Patati, Hornkamp weg) vallen af door afwezige basisspelers, en geen enkele andere favoriet van ≥60% haalt 0,97. Celje–Olympiakos (0,985) bekijk ik woensdag of donderdag opnieuw zodra er nieuws over Celje is. Let op: de odds in de cache komen van zondag 15u21; de update van vanochtend liep nog niet. Geen bevestigde Unibet België-promo gevonden.",
+ "summary": "Maandagavond won Sevilla 6-1 van Málaga en Fiorentina 3-1 van Cagliari, dus beide open favorieten zijn raak. Vandaag geen nieuwe keuzes voor week 50: Liverpool (Gakpo, Gravenberch, Ekitike weg) en Juventus (Yildiz, Thuram, Locatelli niet fit) vallen af door afwezige basisspelers, Celje is ongeslagen in zes wedstrijden waardoor Olympiakos (0,97) geen schoon onderzoek heeft, en geen andere favoriet van ≥60% haalt 0,97. Unibet toont een odds-boost op 'beide ploegen scoren' in Napoli–Club Brugge (2,00 in plaats van 1,40). Let op: de odds in de cache komen van maandag 17u55; de update van vanochtend liep nog niet, en ClubElo gaf een time-out.",
  "portfolio": {
   "weeks": [
    {
@@ -4215,13 +4247,13 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 292,
+  "n": 295,
   "rows": [
    {
     "label": "0–30%",
-    "n": 84,
-    "pred": 0.2219,
-    "hit": 0.2619
+    "n": 85,
+    "pred": 0.2216,
+    "hit": 0.2588
    },
    {
     "label": "30–45%",
@@ -4237,15 +4269,15 @@
    },
    {
     "label": "55–65%",
-    "n": 103,
-    "pred": 0.5901,
-    "hit": 0.6019
+    "n": 104,
+    "pred": 0.5899,
+    "hit": 0.6058
    },
    {
     "label": "65–75%",
-    "n": 60,
-    "pred": 0.6939,
-    "hit": 0.65
+    "n": 61,
+    "pred": 0.6933,
+    "hit": 0.6557
    },
    {
     "label": "75–85%",
@@ -4254,10 +4286,10 @@
     "hit": 0.7667
    }
   ],
-  "clv": -0.0147,
-  "pred_avg": 0.5134,
-  "hit_avg": 0.5103,
-  "brier": 0.2148
+  "clv": -0.0149,
+  "pred_avg": 0.513,
+  "hit_avg": 0.5119,
+  "brier": 0.2137
  },
  "settings": {
   "min_value": 0.03,
