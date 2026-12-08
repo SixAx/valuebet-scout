@@ -1,167 +1,72 @@
 {
- "date": "2026-12-07",
- "summary": "Zondag won Milan 1-0 tegen Parma (onze pick, €10 aan 1,24), maar Real Madrid speelde 1-1 in Bilbao, dus week 49 staat op −€17,60 met Roma nog open. Vandaag geen nieuwe keuzes: Bayern–Slavia (Kane, Neuer, Musiala weg) en AZ–Sturm (Smit, Patati, Hornkamp weg) vallen af door afwezige basisspelers, en geen enkele andere favoriet van ≥60% haalt 0,97. Celje–Olympiakos (0,985) bekijk ik woensdag of donderdag opnieuw zodra er nieuws over Celje is. Let op: de odds in de cache komen van zondag 15u21; de update van vanochtend liep nog niet. Geen bevestigde Unibet België-promo gevonden.",
+ "date": "2026-12-08",
+ "summary": "Maandagavond won Sevilla 6-1 van Málaga en Fiorentina 3-1 van Cagliari, dus beide open favorieten zijn raak. Vandaag geen nieuwe keuzes voor week 50: Liverpool (Gakpo, Gravenberch, Ekitike weg) en Juventus (Yildiz, Thuram, Locatelli niet fit) vallen af door afwezige basisspelers, Celje is ongeslagen in zes wedstrijden waardoor Olympiakos (0,97) geen schoon onderzoek heeft, en geen andere favoriet van ≥60% haalt 0,97. Unibet toont een odds-boost op 'beide ploegen scoren' in Napoli–Club Brugge (2,00 in plaats van 1,40). Let op: de odds in de cache komen van maandag 17u55; de update van vanochtend liep nog niet, en ClubElo gaf een time-out.",
  "adjustments": {},
  "match_notes": {
-  "87632464088d5ba058a6778feb2dc1a7": "Bayern won vrijdag 1-0 van Paderborn (1 nederlaag in 21). Volgens de Yahoo/Opta-preview (6/12) missen Neuer, Kane, Musiala, Davies en Gnabry de match; Slavia mist o.a. Provod, Diakité, Chaloupek en de geschorste Chorý. Meerdere basisspelers weg bij de favoriet: geen pick.",
-  "c9c3058395e023c35505d79c505f7c23": "Roma verloor vrijdag 1-0 in Bologna, na vijf competitiezeges op rij. Wesley (adductor), Rensch en Pellegrini zijn out; Malen viel in tegen Bologna en zou starten. Al gekozen vorige week aan 1,61.",
-  "29b7977e60b22e9a6f53559a55d5c4e9": "Vorm AZ (alle competities): W 4-3 Groningen, W 5-1 Sparta, W 4-2 Sparta Praag, D 1-1 PEC, L 1-2 tegen PSV (goal in 98e minuut, 5/12). Volgens tipsterio missen Kees Smit, Resink, L. Schouten, Patati en Hornkamp; Dijkstra en Meerdink twijfelachtig. Sturm won zaterdag 1-0 tegen Austria Wien na acht matchen zonder zege; trainer Ingolitsch is ontslagen, interim Witamwas. Meerdere basisspelers weg bij AZ: geen pick (value 0,973).",
-  "d53edd76832cb10e01dc73412241d3f4": "Vorm Olympiakos: D 1-1 PAOK, W 6-2 Iraklis, L 2-4 Milan, W 2-0 Aris, W 3-0 Panathinaikos (beker); de topper tegen AEK van 5/12 staat nu op 23/12. Vorm en nieuws van Celje nog niet gevonden: beslissing over deze bet (value 0,985) uitgesteld tot het onderzoek van woensdag of donderdag."
+  "c9c3058395e023c35505d79c505f7c23": "Roma: CL-vorm D-L-W-L-D, 25e in de CL-stand, verloor vrijdag 1-0 in Bologna. Pellegrini en Rensch out, Wesley waarschijnlijk niet fit, Koné en Hermoso terug; Malen (5 goals in 4 CL-matchen) had een lichte hielblessure. Sporting: CL-vorm W-W-L-W-D, Ioannidis out. Sporting won nooit in Italië (0 op 20). Al gekozen vorige week aan 1,61 (Sports Mole, 6/12).",
+  "d4ac366d8f949adc772695474ea5487e": "Vorm Liverpool: L 0-3 Chelsea, W 2-1 Sunderland, D 1-1 Everton, W 3-0 Club Brugge, W 4-0 Man United. Gakpo, Gravenberch, Ekitike, Leoni en Bradley out, Frimpong twijfelachtig. Porto: D, W, W, D, W; Vasco Sousa out, Smalling niet in de CL-selectie. Meerdere basisspelers weg bij de thuisfavoriet en value 0,967 < 0,97: geen pick (Sports Mole, 7/12).",
+  "0a39ca511dc2a00eddcfdbdef9235655": "Juventus: verloor 3-0 in Como, won daarna 2-1 tegen Sassuolo (beker) en 4-0 tegen Udinese. Yildiz, Thuram, Locatelli en Grabara zaten tegen Udinese in de tribune, Cabal geblesseerd; Kolo Muani kreeg rood (schorsing enkel in de Serie A). Meerdere basisspelers twijfelachtig bij de favoriet: geen pick (value 0,966).",
+  "d53edd76832cb10e01dc73412241d3f4": "Celje is ongeslagen in zes wedstrijden: W 2-1 Bravo, W 5-1 Radomlje, D 1-1 Koper, D 0-0 in Ferencváros (EL), W 2-0 Grosuplje, W 3-1 Beltinci (beker). Olympiakos: D 1-1 PAOK, W 6-2 Iraklis, L 2-4 Milan, W 2-0 Aris, W 3-0 Panathinaikos. Value 0,970 is grensgeval en de tegenstander is in vorm: geen pick.",
+  "87632464088d5ba058a6778feb2dc1a7": "Bayern zonder Neuer, Kane, Musiala, Davies en Gnabry (Opta-preview 6/12); meerdere basisspelers weg: geen pick.",
+  "a0779dbc294bff027431b9ab20c1ef45": "Málaga is laatste en verloor maandag 6-1 in Sevilla. Barcelona speelt vanavond tegen Man City (rotatierisico zaterdag). Value 0,945: later in de week opnieuw bekijken.",
+  "be2b45def43d95fa2344420b4290e22c": "Napoli: 4 punten na 5 CL-speeldagen, verloor zaterdag 0-1 tegen Lecce; Meret, Buongiorno, Lobotka, Vergara, Neres en Alisson Santos out, De Bruyne start wellicht. Club Brugge verloor drie keer op rij en werd door Beveren uit de beker gewipt; geen afwezigen gemeld (Voetbalprimeur, 7/12)."
  },
  "community": {
   "c9c3058395e023c35505d79c505f7c23": [
    {
     "outcome": "home",
-    "note": "Football Whispers tipt Roma wint en meer dan 2,5 goals (voorspelling 3-2): Roma wint 6 van 7 thuismatchen in de competitie.",
-    "source": "Football Whispers",
-    "url": "https://footballwhispers.com/blog/roma-vs-sporting-cp-prediction-8-12-2026/"
+    "note": "Sportsgambler tipt Roma −1,25 (Aziatische handicap): ze verwachten een Roma-zege met twee doelpunten verschil.",
+    "source": "Sportsgambler",
+    "url": "https://www.sportsgambler.com/betting-tips/football/roma-vs-sporting-prediction-lineups-odds-2026-12-08/"
+   },
+   {
+    "outcome": "home",
+    "note": "Sports Mole voorspelt 3-2 voor Roma, met Malen in vorm en Sporting zonder zege in Italië.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html"
+   }
+  ],
+  "d4ac366d8f949adc772695474ea5487e": [
+   {
+    "outcome": "home",
+    "note": "Racing Post tipt een 2-1-zege van Liverpool (15/2): vier zeges in vijf CL-matchen, maar een vermoeiend schema.",
+    "source": "Racing Post",
+    "url": "https://www.racingpost.com/sport/football-tips/champions-league/liverpool-vs-porto-predictions-team-news-odds-betting-tips-bet-builder-aH3DK6g8FoBk/"
+   },
+   {
+    "outcome": "home",
+    "note": "Sports Mole voorspelt 3-2 voor Liverpool.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
    }
   ]
  },
  "alerts": [
   {
-   "tag": "BLESSURE",
+   "tag": "PROMO",
    "time": "07:50",
-   "title": "Bayern zonder Kane, Neuer en Musiala tegen Slavia",
-   "body": "De Opta-preview van zondagavond bevestigt dat Neuer, Kane, Musiala, Davies en Gnabry ontbreken voor dinsdag. De odds van 1,18 lijken nauwelijks bewogen; wij laten deze bet liggen.",
-   "url": "https://sports.yahoo.com/soccer/articles/preview-bayern-m-nchen-vs-220000298.html"
+   "title": "Odds-boost Napoli–Club Brugge: beide ploegen scoren 2,00 (was 1,40)",
+   "body": "Unibet België boost 'beide ploegen scoren' in Napoli–Club Brugge van vanavond naar 2,00. Bij de gewone odds 1,40 is de kans ±68%, dus de boost heeft duidelijke value. Check de maximale inzet in de app; het is geen 1X2-markt en telt dus niet mee in de portefeuille. Club Brugge verloor wel drie keer op rij en Napoli mist o.a. Meret, Buongiorno en Lobotka.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
   },
   {
    "tag": "BLESSURE",
    "time": "07:50",
-   "title": "Roma ook zonder Wesley tegen Sporting",
-   "body": "Wesley heeft een scheur in de adductor en mist dinsdag, naast Rensch en Pellegrini. Roma verloor vrijdag ook in Bologna. Onze pick op Roma (aan 1,61) blijft staan; hij is al vastgelegd.",
-   "url": "https://www.365scores.com/it/news/champions-league/roma-sporting-gasperini-senza-wesley-cerca-la-svolta-in-champions/"
+   "title": "Liverpool zonder Gakpo, Gravenberch en Ekitike tegen Porto",
+   "body": "Liverpool (1,51) mist woensdag meerdere basisspelers; Frimpong is twijfelachtig. Geen pick op deze thuisfavoriet.",
+   "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
   }
  ],
  "results": {
-  "fa3db722f03c13fb73e6042d689e9c23": {
-   "home": 0,
-   "away": 0
+  "dce7c3c907eb304c1884dc9f87ecda2f": {
+   "home": 6,
+   "away": 1
   },
-  "eec20b5e9fc4a8160b3e5833d4c7674f": {
-   "home": 0,
-   "away": 3
-  },
-  "69aa141b233fae9be6e462098250a8ad": {
-   "home": 1,
-   "away": 0
-  },
-  "ecfbbd9537f81d25746539e719d015a0": {
-   "home": 1,
-   "away": 2
-  },
-  "cd71180a378c01105112f52d2764b922": {
-   "home": 1,
-   "away": 3
-  },
-  "a7ef7acc0225e0ff03816f515299f248": {
+  "e14f8c52d44db0f33abb0c108145fb09": {
    "home": 3,
    "away": 1
-  },
-  "7d32e6e9bbd769e7d505467971c4d7ca": {
-   "home": 0,
-   "away": 1
-  },
-  "a57d8cacc423d2a63545b240790dcdba": {
-   "home": 2,
-   "away": 0
-  },
-  "11e1b8546651036ec5c70eb8e91bb622": {
-   "home": 4,
-   "away": 4
-  },
-  "2d7cee4a6e6a6632dd46f252c9e379f2": {
-   "home": 2,
-   "away": 1
-  },
-  "162927041eba2297840966c6f7955053": {
-   "home": 0,
-   "away": 1
-  },
-  "ebe354c9e9e99226e30939d97baeca99": {
-   "home": 0,
-   "away": 0
-  },
-  "0664eb46841c1e73a465bfca504b9b54": {
-   "home": 1,
-   "away": 1
-  },
-  "378d4432ce400c83859123281c1189de": {
-   "home": 3,
-   "away": 1
-  },
-  "a6378d2226c38068085412dcfe6ed2c9": {
-   "home": 4,
-   "away": 1
-  },
-  "215201a5d9c8850949b82127fcb6f441": {
-   "home": 2,
-   "away": 2
-  },
-  "d643fda3f3e74054baee44caef13047b": {
-   "home": 3,
-   "away": 2
-  },
-  "d9b748c2294aa4a1c25edef3545c3dc1": {
-   "home": 2,
-   "away": 1
-  },
-  "c1b32a69a95876364c09e6c6fbae8a18": {
-   "home": 3,
-   "away": 3
-  },
-  "fead8c029f933d58e55e0bd36236e87e": {
-   "home": 3,
-   "away": 1
-  },
-  "88d35821624d281c227d9e8d6aa4e2b8": {
-   "home": 0,
-   "away": 2
-  },
-  "ab69b4103cc49d598c7608d48c77ce26": {
-   "home": 4,
-   "away": 0
-  },
-  "e16ca74d26d0cc7836959df77eb59649": {
-   "home": 3,
-   "away": 2
-  },
-  "c392b1fa1b32963c5daf3a415a0dfc2a": {
-   "home": 1,
-   "away": 0
-  },
-  "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
-   "home": 0,
-   "away": 1
-  },
-  "24d5861f7f820bd4e070deaaa063fac9": {
-   "home": 5,
-   "away": 6
-  },
-  "59e9722830fbf906910c1526eddf110c": {
-   "home": 1,
-   "away": 1
-  },
-  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": {
-   "home": 4,
-   "away": 0
-  },
-  "a1b1684ab8d51cc6692d6337106459ce": {
-   "home": 5,
-   "away": 2
-  },
-  "e6ead961d2200d2a81bb31c2e3e4b09b": {
-   "home": 0,
-   "away": 1
-  },
-  "93deed2cc6f80d75270abbb13437c51c": {
-   "home": 0,
-   "away": 3
   }
  },
  "picks": [],
- "weekly_report": "Week 49 was zwak: van de drie afgeronde keuzes won er één (Milan 1-0 tegen Parma, +€2,40), Bournemouth verloor thuis 0-2 van Hull en Real Madrid speelde 1-1 in Bilbao: €30 ingezet, −€17,60, met Roma–Sporting (€10) nog open. De engine vulde in het weekend niets aan, omdat geen favoriet 60% én value ≥ −4% haalde; daardoor bleef het bij 4 bets en €40, wat ik verkies boven opvulling. Wat niet werkte: Bournemouth was een thuisfavoriet onder de gewone drempel (0,963) die ik via de uitzondering toch nam, en dat soort bets blijft over alle data verlieslatend. Kalibratie: thuisfavorieten staan op −9,2% (n=129) tegenover −0,8% voor uitfavorieten (n=64), dus nieuwe regel 4: voor thuisfavorieten geldt de uitzondering 0,94–0,97 niet meer. Deze week kies ik enkel favorieten met value ≥ −3% en een schoon onderzoek, met voorkeur voor uitfavorieten en CL/Bundesliga, en blijf ik weg van Europa League-favorieten tenzij alles klopt.",
- "report_week": "2026-W49",
  "urgent": false
 }
