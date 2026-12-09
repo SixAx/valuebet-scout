@@ -1,16 +1,22 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "promos": [
-  {
-   "name": "Odds-boost Napoli–Club Brugge: beide ploegen scoren",
-   "type": "other",
-   "note": "Beide ploegen scoren in Napoli–Club Brugge (8/12) geboost naar 2,00, normaal 1,40. Geen 1X2-markt.",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
-  },
   {
    "name": "Voetbaltoernooien december",
    "type": "other",
    "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen (details op de promopagina).",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
+  },
+  {
+   "name": "Adventskalender 2026",
+   "type": "other",
+   "note": "Elke dag tot Kerstmis een beloning; geen details over wedstrijden of odds gevonden.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
+  },
+  {
+   "name": "Combo Booster",
+   "type": "other",
+   "note": "Unibet linkt naar een Combo Booster-promo, maar het percentage en de voorwaarden waren niet te lezen; niet meegerekend.",
    "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
   }
  ]
