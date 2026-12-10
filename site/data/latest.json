@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T20:48:16Z",
+ "generated_at": "2026-12-10T23:46:40Z",
  "fetched_at": "2026-12-10T20:48:16Z",
- "research_date": "2026-12-10",
+ "research_date": null,
  "odds_remaining": "407",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -2632,44 +2632,9 @@
    ]
   }
  ],
- "promos": [
-  {
-   "name": "Voetbaltoernooien december",
-   "type": "other",
-   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen (gezien op de Unibet-site op 9/12; details op de promopagina).",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
-  },
-  {
-   "name": "Adventskalender 2026",
-   "type": "other",
-   "note": "Elke dag tot Kerstmis een beloning (gezien op 9/12); geen details over wedstrijden of odds.",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
-  }
- ],
- "alerts": [
-  {
-   "tag": "BLESSURE",
-   "time": "08:05",
-   "title": "Besiktas zonder Vlahovic, Agbadou en Murillo",
-   "body": "Topschutter Vlahovic (adductoren) mist het duel in Leverkusen, net als Agbadou (enkelbreuk) en Murillo. Leverkusen mist zelf Andrich en Terrier. Raakt Leverkusen thuis (1,54).",
-   "url": "https://www.sportsmole.co.uk/football/bayer-leverkusen/europa-league/preview/b-leverkusen-vs-besiktas-prediction-team-news-lineups_610785.html"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "08:05",
-   "title": "Olympiakos mist zes spelers in Celje",
-   "body": "Bailey, Chiquinho, Hezze, Puerta, El Kaabi en Yazici zijn out. Reden om Olympiakos (1,57) over te slaan.",
-   "url": "https://www.sportsmole.co.uk/football/celje/europa-league/preview/celje-vs-olympiacos-prediction-team-news-lineups_610759.html"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "08:05",
-   "title": "Liverpool verliest 1-2 van Porto",
-   "body": "Geen open eigen keuze geraakt; Liverpool speelt zaterdag thuis tegen Leeds.",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/gm6/spiele-und-ergebnisse"
-  }
- ],
- "summary": "Woensdag in de Champions League: Liverpool verloor thuis 1-2 van Porto, Stuttgart 0-1 van Lille, Arsenal 2-4 van Real Madrid; Shakhtar won 0-3 in Bratislava en Betis–Como eindigde 0-0. Eerste keuze van week 50: Leverkusen thuis tegen een Besiktas zonder Vlahovic (€10, kleiner bedrag omdat Andrich en Terrier ontbreken); Olympiakos (zes geblesseerden) en de andere EL-favorieten slaan we over. Let op: de odds komen nog van woensdagavond (de ochtendupdate liep nog niet) en ClubElo gaf opnieuw een time-out.",
+ "promos": [],
+ "alerts": [],
+ "summary": "",
  "portfolio": {
   "weeks": [
    {
