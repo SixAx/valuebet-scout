@@ -7072,13 +7072,15 @@
    "ev": 0.048,
    "score": 6.1,
    "tipped_at": "2026-12-03T04:53:58Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.311,
-   "clv": -0.0208
+   "clv": -0.0208,
+   "result": "0-3",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "c37eddcccf96c6e365db48d92361243e|home",
@@ -7162,13 +7164,15 @@
    "ev": -0.0432,
    "score": 3.8,
    "tipped_at": "2026-12-03T04:53:58Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.766,
-   "clv": -0.1508
+   "clv": -0.1508,
+   "result": "1-2",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "2de9daab886f1298c62e23c7439b5a81|home",
@@ -7183,13 +7187,15 @@
    "ev": -0.0468,
    "score": 3.4,
    "tipped_at": "2026-12-03T04:53:58Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 2.175,
-   "clv": -0.2047
+   "clv": -0.2047,
+   "result": "0-1",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "02ef18ded1d7ed2c53c83802f1b260a4|away",
@@ -7204,13 +7210,15 @@
    "ev": -0.049,
    "score": 3.4,
    "tipped_at": "2026-12-03T04:53:58Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.717,
-   "clv": -0.0272
+   "clv": -0.0272,
+   "result": "0-3",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "378d4432ce400c83859123281c1189de|away",
@@ -7382,13 +7390,15 @@
    "ev": 0.0322,
    "score": 5.0,
    "tipped_at": "2026-12-04T05:53:38Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.021,
-   "clv": 0.144
+   "clv": 0.144,
+   "result": "0-1",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "0a39ca511dc2a00eddcfdbdef9235655|away",
@@ -7535,7 +7545,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.567,
-   "clv": -0.0044
+   "clv": -0.0044,
+   "pick_odds": 1.54,
+   "pick_p": 0.6382,
+   "pick_ev": -0.0172,
+   "claude_pick": true,
+   "pick_week": "2026-W50",
+   "pick_stake": 10,
+   "pick_at": "2026-12-10T06:43:10Z",
+   "pick_reason": "Leverkusen won vier van de laatste vijf, heeft de beste verdediging van de EL-ligafase en mikt op de top acht; Besiktas mist topschutter Vlahovic en twee verdedigers. Eigen kans 64% × odds 1,54 = 0,98, net boven de drempel van 0,97 voor thuisfavorieten. Slechts €10 omdat Andrich en Terrier ontbreken en EL-favorieten tot nu slecht scoorden.",
+   "pick_auto": false
   },
   {
    "key": "29b7977e60b22e9a6f53559a55d5c4e9|home",
@@ -7831,13 +7850,15 @@
    "ev": 0.0304,
    "score": 4.9,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.284,
-   "clv": -0.1481
+   "clv": -0.1481,
+   "result": "1-1",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "a0779dbc294bff027431b9ab20c1ef45|away",
@@ -8230,13 +8251,15 @@
    "ev": 0.0347,
    "score": 5.4,
    "tipped_at": "2026-12-07T16:55:04Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.97,
-   "clv": 0.0328
+   "clv": 0.0328,
+   "result": "0-0",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "41c7087b2fc732932a7f4fb1fbe9c949|draw",
@@ -8568,13 +8591,15 @@
    "ev": 0.0353,
    "score": 5.5,
    "tipped_at": "2026-12-09T18:53:36Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.429,
-   "clv": 0.0352
+   "clv": 0.0352,
+   "result": "0-1",
+   "settled_at": "2026-12-10T06:43:10Z"
   },
   {
    "key": "2e5ea90c709ce99730ba75eede871274|away",
