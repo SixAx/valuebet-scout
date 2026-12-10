@@ -1,98 +1,62 @@
 {
- "date": "2026-12-09",
- "summary": "Dinsdag in de Champions League: Roma speelde 0-0 tegen Sporting, dus de enige open eigen keuze (W49, Roma aan 1,61) is verloren; Bayern ging thuis met 3-5 onderuit tegen Slavia Praag. Vandaag geen nieuwe keuzes voor week 50: Real Sociedad (1,20) verloor vijf keer op rij, Juventus en Benfica missen meerdere basisspelers, AZ mist Kees Smit en vier anderen, en Liverpool mist nog steeds Gakpo, Gravenberch en Ekitike. Let op: de odds in de cache komen van dinsdag 17u37 (de ochtendupdate liep nog niet) en ClubElo gaf opnieuw een time-out.",
+ "date": "2026-12-10",
+ "summary": "Woensdag in de Champions League: Liverpool verloor thuis 1-2 van Porto, Stuttgart 0-1 van Lille, Arsenal 2-4 van Real Madrid; Shakhtar won 0-3 in Bratislava en Betis–Como eindigde 0-0. Eerste keuze van week 50: Leverkusen thuis tegen een Besiktas zonder Vlahovic (€10, kleiner bedrag omdat Andrich en Terrier ontbreken); Olympiakos (zes geblesseerden) en de andere EL-favorieten slaan we over. Let op: de odds komen nog van woensdagavond (de ochtendupdate liep nog niet) en ClubElo gaf opnieuw een time-out.",
  "adjustments": {},
  "match_notes": {
-  "d4ac366d8f949adc772695474ea5487e": "Vorm Liverpool: L 0-3 Chelsea, W 2-1 Sunderland, D 1-1 Everton, W 3-0 Club Brugge, W 4-0 Man United. Gakpo, Gravenberch, Ekitike, Leoni en Bradley out, Frimpong twijfelachtig. Porto: D, W, W, D, W; Vasco Sousa out, Smalling niet in de CL-selectie. Meerdere basisspelers weg bij de thuisfavoriet en value 0,967 < 0,97: geen pick (Sports Mole, 7/12).",
   "e0e928315b7daa85f25d40219a120598": "Real Sociedad verloor vijf keer op rij: 1-3 in Villarreal, 0-4 tegen Real Madrid, 2-4 tegen Sevilla, 3-2 in Santander en 2-1 in Crystal Palace. Jon Martín geschorst; Odriozola, Yangel Herrera en Barrenetxea geblesseerd. Torreense: L 1-2 Celtic, L 1-3 Benfica, W 3-2 Ararat, L 1-4 Ferencváros, L 1-2 Sunderland; Jatta en Baradji out. Favoriet in slechte vorm (5 nederlagen): geen pick ondanks value 0,985 (Sports Mole, 8/12).",
   "29b7977e60b22e9a6f53559a55d5c4e9": "AZ: L 1-2 PSV, D 1-1 PEC Zwolle, W 4-2 in Sparta Praag, W 5-1 in Sparta Rotterdam, W 4-3 Groningen. Out: Kees Smit (lies), Hornkamp, Resink (kruisband), Schouten, Patati; Oufkir twijfelachtig. Sturm Graz verloor vijf keer op rij (o.a. 1-3 in Hoffenheim, 2-3 tegen Celje); Grgic en Khudyakov out. Te veel afwezigen bij de favoriet en defensief wankel (3 tegengoals tegen Groningen): geen pick (Sports Mole, 8/12).",
   "1d860010d70f018a5ea87b50f00d44de": "Benfica: W 3-2 Estrela, W 3-1 Torreense, L 0-4 Plzeň, W 4-0 Famalicão, W 4-0 Nacional. Barreiro (dij) en Barrenechea (knie) out, Jhon Durán en Lenglet twijfelachtig. OFI: vooral 0-0-gelijkspelen in eigen land, 1-3 tegen Anderlecht in de EL. Meerdere basisspelers weg en value 0,972 bij odds 1,15: geen pick (Sports Mole, 8/12).",
   "0a39ca511dc2a00eddcfdbdef9235655": "Juventus: Yildiz, Thuram, Locatelli, Grabara en Cabal out, Woltemade twijfelachtig; Kolo Muani terug. Vorm volgens Sports Mole: verlies in Como (3-0) en een 4-0-verlies tegen Venezia, zeges tegen Omonia, Sassuolo en Udinese. Hapoel: 1 punt uit de laatste 5 EL-matchen, doelman Marciano out. Meerdere basisspelers weg bij de favoriet: geen pick (Sports Mole, 8/12).",
-  "d53edd76832cb10e01dc73412241d3f4": "Celje is ongeslagen in zes wedstrijden: W 2-1 Bravo, W 5-1 Radomlje, D 1-1 Koper, D 0-0 in Ferencváros (EL), W 2-0 Grosuplje, W 3-1 Beltinci (beker). Olympiakos: D 1-1 PAOK, W 6-2 Iraklis, L 2-4 Milan, W 2-0 Aris, W 3-0 Panathinaikos. Value 0,970 is grensgeval en de tegenstander is in vorm: geen pick.",
-  "87632464088d5ba058a6778feb2dc1a7": "Uitslag dinsdag: Bayern 3-5 Slavia Praag (rust 1-3).",
-  "c9c3058395e023c35505d79c505f7c23": "Uitslag dinsdag: Roma 0-0 Sporting. Eigen keuze W49 verloren."
+  "125a811d4892638eccd0ef01051664c9": "Vorm Leverkusen: W 4-0 Paderborn, W 2-0 in Dinamo Zagreb, W 2-1 in Dortmund, L 4-5 Leipzig, W 3-1 Gladbach; 3e in de Bundesliga, 4e in de EL met pas 1 tegengoal. Andrich (kuit, tot januari) en Terrier (hamstring) out, Diaby twijfelachtig. Besiktas: W 3-0, W 4-2 Konya, W 2-1 Hapoel, D 1-1 Galatasaray, W 6-2 Samsunspor, maar zonder topschutter Vlahovic, Agbadou en Murillo (Sports Mole 9/12, buli-tipphilfe).",
+  "d53edd76832cb10e01dc73412241d3f4": "Olympiakos mist Bailey, Chiquinho, Hezze, Puerta, El Kaabi en Yazici; recente competitievorm met vier gelijkspelen (1-1 PAOK, 0-0 Iraklis, 0-0 AEK) en 2-4 tegen Milan. Celje heeft geen competitie meer tot eind januari en focust op de EL; Tutyskinas geschorst. Meerdere basisspelers weg bij de favoriet: geen pick (Sports Mole 8/12).",
+  "d4ac366d8f949adc772695474ea5487e": "Uitslag woensdag: Liverpool 1-2 Porto (rust 0-0). Liverpool speelt zaterdag thuis tegen Leeds.",
+  "2de9daab886f1298c62e23c7439b5a81": "Uitslag woensdag: Stuttgart 0-1 Lille. Stuttgart speelt zaterdag thuis tegen Union Berlin."
  },
  "community": {
-  "d4ac366d8f949adc772695474ea5487e": [
+  "125a811d4892638eccd0ef01051664c9": [
    {
     "outcome": "home",
-    "note": "Racing Post tipt een 2-1-zege van Liverpool (15/2): vier zeges in vijf CL-matchen, maar een vermoeiend schema.",
-    "source": "Racing Post",
-    "url": "https://www.racingpost.com/sport/football-tips/champions-league/liverpool-vs-porto-predictions-team-news-odds-betting-tips-bet-builder-aH3DK6g8FoBk/"
+    "note": "Leverkusen wint en over 2,5 goals (voorspelling 3-1): sterker thuis, Besiktas kreeg negen tegengoals in de EL.",
+    "source": "buli-tipphilfe.de",
+    "url": "https://www.buli-tipphilfe.de/sportwetten-tipps/leverkusen-besiktas-wett-tipp-prognose-europa-league-2026-27"
    },
    {
     "outcome": "home",
-    "note": "Sports Mole voorspelt 3-2 voor Liverpool.",
+    "note": "Voorspelling 3-1 voor Leverkusen door de beste EL-verdediging tegen een lekke Besiktas-defensie.",
     "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
+    "url": "https://www.sportsmole.co.uk/football/bayer-leverkusen/europa-league/preview/b-leverkusen-vs-besiktas-prediction-team-news-lineups_610785.html"
    }
   ],
-  "e0e928315b7daa85f25d40219a120598": [
+  "d53edd76832cb10e01dc73412241d3f4": [
    {
-    "outcome": "home",
-    "note": "Sports Mole voorspelt 2-1 voor Real Sociedad: thuisvoordeel moet de nodige drie punten opleveren, ondanks vijf nederlagen op rij.",
+    "outcome": "draw",
+    "note": "Voorspelling 1-1: Celje kan volledig focussen op de EL, Olympiakos mist zes spelers.",
     "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/real-sociedad/europa-league/preview/real-sociedad-vs-torreense-prediction-team-news-lineups_610757.html"
-   }
-  ],
-  "29b7977e60b22e9a6f53559a55d5c4e9": [
-   {
-    "outcome": "home",
-    "note": "Sports Mole voorspelt 3-1 voor AZ, met Meerdink als gevaarlijkste man.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/az/europa-league/preview/az-vs-sturm-graz-prediction-team-news-lineups_610803.html"
-   },
-   {
-    "outcome": "home",
-    "note": "Squawka: 'AZ will make home edge count against Sturm'.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/en/news/previews/az-alkmaar-vs-sturm-graz-predictions-betting-tips-10-12-26/"
-   }
-  ],
-  "1d860010d70f018a5ea87b50f00d44de": [
-   {
-    "outcome": "home",
-    "note": "Sports Mole voorspelt 3-0 voor Benfica, met Pavlidis (24 goals in 23 matchen) in de spits.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/benfica/europa-league/preview/benfica-vs-ofi-crete-prediction-team-news-lineups_610780.html"
-   }
-  ],
-  "0a39ca511dc2a00eddcfdbdef9235655": [
-   {
-    "outcome": "away",
-    "note": "Sports Mole voorspelt 0-2 voor Juventus.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/hapoel-beer-sheva/europa-league/preview/h-beer-sheva-vs-juventus-prediction-team-news-lineups_610779.html"
-   },
-   {
-    "outcome": "away",
-    "note": "Squawka verwacht dat Juventus zijn ongeslagen reeks in de EL verlengt.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/en/news/previews/hapoel-be-er-sheva-vs-juventus-predictions-betting-tips-10-12-26/"
+    "url": "https://www.sportsmole.co.uk/football/celje/europa-league/preview/celje-vs-olympiacos-prediction-team-news-lineups_610759.html"
    }
   ]
  },
  "alerts": [
   {
-   "tag": "NIEUWS",
-   "time": "07:50",
-   "title": "Real Sociedad: vijf nederlagen op rij",
-   "body": "Real Sociedad staat aan 1,20 tegen Torreense (do), maar verloor zijn laatste vijf wedstrijden en mist de geschorste Jon Martín plus Odriozola, Herrera en Barrenetxea. Geen bet voor ons.",
-   "url": "https://www.sportsmole.co.uk/football/real-sociedad/europa-league/preview/real-sociedad-vs-torreense-prediction-team-news-lineups_610757.html"
+   "tag": "BLESSURE",
+   "time": "08:05",
+   "title": "Besiktas zonder Vlahovic, Agbadou en Murillo",
+   "body": "Topschutter Vlahovic (adductoren) mist het duel in Leverkusen, net als Agbadou (enkelbreuk) en Murillo. Leverkusen mist zelf Andrich en Terrier. Raakt Leverkusen thuis (1,54).",
+   "url": "https://www.sportsmole.co.uk/football/bayer-leverkusen/europa-league/preview/b-leverkusen-vs-besiktas-prediction-team-news-lineups_610785.html"
   },
   {
    "tag": "BLESSURE",
-   "time": "07:50",
-   "title": "Juventus zonder Yildiz, Thuram en Locatelli",
-   "body": "Ook Grabara en Cabal zijn out en Woltemade twijfelt voor de uitmatch bij Hapoel Be'er Sheva (do, 1,32).",
-   "url": "https://www.sportsmole.co.uk/football/hapoel-beer-sheva/europa-league/preview/h-beer-sheva-vs-juventus-prediction-team-news-lineups_610779.html"
+   "time": "08:05",
+   "title": "Olympiakos mist zes spelers in Celje",
+   "body": "Bailey, Chiquinho, Hezze, Puerta, El Kaabi en Yazici zijn out. Reden om Olympiakos (1,57) over te slaan.",
+   "url": "https://www.sportsmole.co.uk/football/celje/europa-league/preview/celje-vs-olympiacos-prediction-team-news-lineups_610759.html"
   },
   {
    "tag": "NIEUWS",
-   "time": "07:50",
-   "title": "Bayern verliest 3-5 van Slavia",
-   "body": "Bayern (1,18) ging dinsdag thuis onderuit tegen Slavia Praag, zonder Neuer, Kane, Musiala, Davies en Gnabry. Bayern speelt zondag in Hoffenheim.",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/gm6/spiele-und-ergebnisse"
+   "time": "08:05",
+   "title": "Liverpool verliest 1-2 van Porto",
+   "body": "Geen open eigen keuze geraakt; Liverpool speelt zaterdag thuis tegen Leeds.",
+   "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/gm6/spiele-und-ergebnisse"
   }
  ],
  "results": {
@@ -131,8 +95,50 @@
   "be2b45def43d95fa2344420b4290e22c": {
    "home": 2,
    "away": 1
+  },
+  "02ef18ded1d7ed2c53c83802f1b260a4": {
+   "home": 0,
+   "away": 3
+  },
+  "8742d72bd33f03a724809542a766f7d4": {
+   "home": 0,
+   "away": 0
+  },
+  "035ff956c73ea2a9700fef5aaa880268": {
+   "home": 2,
+   "away": 1
+  },
+  "2de9daab886f1298c62e23c7439b5a81": {
+   "home": 0,
+   "away": 1
+  },
+  "90941f0ac4b961cf3e119d5dce65ccfa": {
+   "home": 2,
+   "away": 4
+  },
+  "30e99708798a975dc6d3c7ae8f72062f": {
+   "home": 1,
+   "away": 1
+  },
+  "d4ac366d8f949adc772695474ea5487e": {
+   "home": 1,
+   "away": 2
+  },
+  "a0b196dc9126e2ff5b24e07f0b7cbad1": {
+   "home": 4,
+   "away": 0
+  },
+  "1acb765b628f5ee04071df556d5fe842": {
+   "home": 2,
+   "away": 2
   }
  },
- "picks": [],
+ "picks": [
+  {
+   "key": "125a811d4892638eccd0ef01051664c9|home",
+   "stake": 10,
+   "reason": "Leverkusen won vier van de laatste vijf, heeft de beste verdediging van de EL-ligafase en mikt op de top acht; Besiktas mist topschutter Vlahovic en twee verdedigers. Eigen kans 64% × odds 1,54 = 0,98, net boven de drempel van 0,97 voor thuisfavorieten. Slechts €10 omdat Andrich en Terrier ontbreken en EL-favorieten tot nu slecht scoorden."
+  }
+ ],
  "urgent": false
 }
