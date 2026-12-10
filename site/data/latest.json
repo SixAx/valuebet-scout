@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-10T06:43:10Z",
- "fetched_at": "2026-12-09T18:53:36Z",
+ "generated_at": "2026-12-10T20:48:16Z",
+ "fetched_at": "2026-12-10T20:48:16Z",
  "research_date": "2026-12-10",
- "odds_remaining": "417",
+ "odds_remaining": "407",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
  ],
  "notes": [
   "API-Football (gratis plan) geeft geen toegang tot dit seizoen: blessures, vorm en uitslagen komen uit het ochtendonderzoek van Claude."
  ],
- "n_matches": 99,
+ "n_matches": 74,
  "elo_fixtures": 0,
  "n_elo": 0,
  "bets": [
   {
-   "key": "e0e928315b7daa85f25d40219a120598|home",
-   "match_id": "e0e928315b7daa85f25d40219a120598",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T20:00:00Z",
-   "match": "Real Sociedad – Torreense",
+   "key": "b0e098cb07f4916a905fbc0863b15492|home",
+   "match_id": "b0e098cb07f4916a905fbc0863b15492",
+   "league": "LaLiga",
+   "kickoff": "2026-12-13T20:00:00Z",
+   "match": "Real Madrid – CA Osasuna",
    "outcome": "home",
-   "pick": "Real Sociedad",
-   "odds": 1.17,
-   "best_odds": 1.16,
-   "p": 0.8379,
-   "p_market": 0.8379,
-   "ev": -0.0196,
-   "ev_market": -0.0196,
-   "score": 5.5,
+   "pick": "Real Madrid",
+   "odds": 1.15,
+   "best_odds": 1.18,
+   "p": 0.8381,
+   "p_market": 0.8381,
+   "ev": -0.0362,
+   "ev_market": -0.0362,
+   "score": 5.2,
    "category": "safe",
    "parts": [
     [
@@ -40,7 +40,7 @@
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     5.0
+     3.7
     ],
     [
      "Bevestigd door ClubElo",
@@ -53,9 +53,9 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,17",
+     "label": "Unibet-odds 1,15",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "85,5%"
+     "val": "87,0%"
     },
     {
      "label": "Marktconsensus",
@@ -75,214 +75,10 @@
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Real Sociedad is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Sociedad wint ongeveer 84%: zo'n 8 op 10 keer.",
-    "Unibet betaalt 1,17; een eerlijke odds voor die kans is 1,19. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,0% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €11,70 terug als het lukt (winst €1,70). In ongeveer 16% van de gevallen verlies je je inzet.",
-    "Nieuws: Real Sociedad verloor vijf keer op rij: 1-3 in Villarreal, 0-4 tegen Real Madrid, 2-4 tegen Sevilla, 3-2 in Santander en 2-1 in Crystal Palace. Jon Martín geschorst; Odriozola, Yangel Herrera en Barrenetxea geblesseerd. Torreense: L 1-2 Celtic, L 1-3 Benfica, W 3-2 Ararat, L 1-4 Ferencváros, L 1-2 Sunderland; Jatta en Baradji out. Favoriet in slechte vorm (5 nederlagen): geen pick ondanks value 0,985 (Sports Mole, 8/12)."
-   ]
-  },
-  {
-   "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-   "match_id": "a0779dbc294bff027431b9ab20c1ef45",
-   "league": "LaLiga",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "match": "Málaga – Barcelona",
-   "outcome": "away",
-   "pick": "Barcelona",
-   "odds": 1.15,
-   "best_odds": 1.17,
-   "p": 0.8441,
-   "p_market": 0.8441,
-   "ev": -0.0292,
-   "ev_market": -0.0292,
-   "score": 5.4,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     9.8
-    ],
-    [
-     "Odds (opbrengst)",
-     0
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     4.2
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,15",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "87,0%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "84,4%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "84,4%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.18,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Barcelona is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 84%: zo'n 8 op 10 keer.",
-    "Unibet betaalt 1,15; een eerlijke odds voor die kans is 1,18. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
+    "Real Madrid is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Madrid wint ongeveer 84%: zo'n 8 op 10 keer.",
+    "Unibet betaalt 1,15; een eerlijke odds voor die kans is 1,19. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €11,50 terug als het lukt (winst €1,50). In ongeveer 16% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "b0e098cb07f4916a905fbc0863b15492|home",
-   "match_id": "b0e098cb07f4916a905fbc0863b15492",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T20:00:00Z",
-   "match": "Real Madrid – CA Osasuna",
-   "outcome": "home",
-   "pick": "Real Madrid",
-   "odds": 1.15,
-   "best_odds": 1.19,
-   "p": 0.8287,
-   "p_market": 0.8287,
-   "ev": -0.0469,
-   "ev_market": -0.0469,
-   "score": 4.9,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     9.4
-    ],
-    [
-     "Odds (opbrengst)",
-     0
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     2.8
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,15",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "87,0%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "82,9%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "82,9%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.21,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Real Madrid is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Madrid wint ongeveer 83%: zo'n 8 op 10 keer.",
-    "Let op: Unibet betaalt 1,15, terwijl een eerlijke odds voor die kans 1,21 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €11,50 terug als het lukt (winst €1,50). In ongeveer 17% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "0a39ca511dc2a00eddcfdbdef9235655|away",
-   "match_id": "0a39ca511dc2a00eddcfdbdef9235655",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "Hapoel Be'er Sheva – Juventus",
-   "outcome": "away",
-   "pick": "Juventus",
-   "odds": 1.28,
-   "best_odds": 1.3,
-   "p": 0.7523,
-   "p_market": 0.7523,
-   "ev": -0.0371,
-   "ev_market": -0.0371,
-   "score": 4.5,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     7.2
-    ],
-    [
-     "Odds (opbrengst)",
-     1.0
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.6
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,28",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "78,1%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "75,2%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "75,2%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.33,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Juventus is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Juventus wint ongeveer 75%: zo'n 8 op 10 keer.",
-    "Unibet betaalt 1,28; een eerlijke odds voor die kans is 1,33. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €12,80 terug als het lukt (winst €2,80). In ongeveer 25% van de gevallen verlies je je inzet.",
-    "Nieuws: Juventus: Yildiz, Thuram, Locatelli, Grabara en Cabal out, Woltemade twijfelachtig; Kolo Muani terug. Vorm volgens Sports Mole: verlies in Como (3-0) en een 4-0-verlies tegen Venezia, zeges tegen Omonia, Sassuolo en Udinese. Hapoel: 1 punt uit de laatste 5 EL-matchen, doelman Marciano out. Meerdere basisspelers weg bij de favoriet: geen pick (Sports Mole, 8/12)."
    ]
   },
   {
@@ -294,11 +90,11 @@
    "outcome": "home",
    "pick": "Inter Milan",
    "odds": 1.24,
-   "best_odds": 1.26,
-   "p": 0.7728,
-   "p_market": 0.7728,
-   "ev": -0.0417,
-   "ev_market": -0.0417,
+   "best_odds": 1.27,
+   "p": 0.7734,
+   "p_market": 0.7734,
+   "ev": -0.041,
+   "ev_market": -0.041,
    "score": 4.5,
    "category": "safe",
    "parts": [
@@ -331,7 +127,7 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
      "val": "77,3%"
     },
     {
@@ -347,160 +143,9 @@
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Inter Milan is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Inter Milan wint ongeveer 77%: zo'n 8 op 10 keer.",
-    "Let op: Unibet betaalt 1,24, terwijl een eerlijke odds voor die kans 1,29 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Inter Milan is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Inter Milan wint ongeveer 77%: zo'n 8 op 10 keer.",
+    "Let op: Unibet betaalt 1,24, terwijl een eerlijke odds voor die kans 1,29 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,1% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €12,40 terug als het lukt (winst €2,40). In ongeveer 23% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "125a811d4892638eccd0ef01051664c9|home",
-   "match_id": "125a811d4892638eccd0ef01051664c9",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T20:00:00Z",
-   "match": "Bayer Leverkusen – Besiktas JK",
-   "outcome": "home",
-   "pick": "Bayer Leverkusen",
-   "odds": 1.54,
-   "best_odds": 1.52,
-   "p": 0.6382,
-   "p_market": 0.6382,
-   "ev": -0.0172,
-   "ev_market": -0.0172,
-   "score": 4.4,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     3.9
-    ],
-    [
-     "Odds (opbrengst)",
-     4.3
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     5.2
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,54",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "64,9%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "63,8%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "63,8%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.57,
-   "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "home",
-     "note": "Leverkusen wint en over 2,5 goals (voorspelling 3-1): sterker thuis, Besiktas kreeg negen tegengoals in de EL.",
-     "source": "buli-tipphilfe.de",
-     "url": "https://www.buli-tipphilfe.de/sportwetten-tipps/leverkusen-besiktas-wett-tipp-prognose-europa-league-2026-27"
-    },
-    {
-     "outcome": "home",
-     "note": "Voorspelling 3-1 voor Leverkusen door de beste EL-verdediging tegen een lekke Besiktas-defensie.",
-     "source": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/bayer-leverkusen/europa-league/preview/b-leverkusen-vs-besiktas-prediction-team-news-lineups_610785.html"
-    }
-   ],
-   "why": [
-    "Bayer Leverkusen is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayer Leverkusen wint ongeveer 64%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,54; een eerlijke odds voor die kans is 1,57. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €15,40 terug als het lukt (winst €5,40). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Leverkusen: W 4-0 Paderborn, W 2-0 in Dinamo Zagreb, W 2-1 in Dortmund, L 4-5 Leipzig, W 3-1 Gladbach; 3e in de Bundesliga, 4e in de EL met pas 1 tegengoal. Andrich (kuit, tot januari) en Terrier (hamstring) out, Diaby twijfelachtig. Besiktas: W 3-0, W 4-2 Konya, W 2-1 Hapoel, D 1-1 Galatasaray, W 6-2 Samsunspor, maar zonder topschutter Vlahovic, Agbadou en Murillo (Sports Mole 9/12, buli-tipphilfe)."
-   ],
-   "claude_pick": true,
-   "pick_reason": "Leverkusen won vier van de laatste vijf, heeft de beste verdediging van de EL-ligafase en mikt op de top acht; Besiktas mist topschutter Vlahovic en twee verdedigers. Eigen kans 64% × odds 1,54 = 0,98, net boven de drempel van 0,97 voor thuisfavorieten. Slechts €10 omdat Andrich en Terrier ontbreken en EL-favorieten tot nu slecht scoorden."
-  },
-  {
-   "key": "52a005e23716872fc40b6471bdfcc80f|home",
-   "match_id": "52a005e23716872fc40b6471bdfcc80f",
-   "league": "LaLiga",
-   "kickoff": "2026-12-12T20:00:00Z",
-   "match": "Real Betis – Real Racing Club de Santander",
-   "outcome": "home",
-   "pick": "Real Betis",
-   "odds": 1.4,
-   "best_odds": 1.44,
-   "p": 0.6912,
-   "p_market": 0.6912,
-   "ev": -0.0323,
-   "ev_market": -0.0323,
-   "score": 4.3,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     5.5
-    ],
-    [
-     "Odds (opbrengst)",
-     2.5
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     4.0
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,40",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "71,4%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "69,1%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "69,1%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.45,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Real Betis is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Betis wint ongeveer 69%: zo'n 7 op 10 keer.",
-    "Unibet betaalt 1,40; een eerlijke odds voor die kans is 1,45. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,2% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 31% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -513,17 +158,17 @@
    "outcome": "home",
    "pick": "Atlético Madrid",
    "odds": 1.33,
-   "best_odds": 1.35,
-   "p": 0.7229,
-   "p_market": 0.7229,
-   "ev": -0.0386,
-   "ev_market": -0.0386,
+   "best_odds": 1.36,
+   "p": 0.7216,
+   "p_market": 0.7216,
+   "ev": -0.0402,
+   "ev_market": -0.0402,
    "score": 4.3,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     6.4
+     6.3
     ],
     [
      "Odds (opbrengst)",
@@ -531,7 +176,7 @@
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     3.5
+     3.3
     ],
     [
      "Bevestigd door ClubElo",
@@ -550,93 +195,25 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "72,3%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "72,3%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.38,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Atlético Madrid is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Atlético Madrid wint ongeveer 72%: zo'n 7 op 10 keer.",
-    "Unibet betaalt 1,33; een eerlijke odds voor die kans is 1,38. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €13,30 terug als het lukt (winst €3,30). In ongeveer 28% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "d62405187df08a62c8248b1e99618f92|home",
-   "match_id": "d62405187df08a62c8248b1e99618f92",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T20:00:00Z",
-   "match": "Bournemouth – Viktoria Plzeň",
-   "outcome": "home",
-   "pick": "Bournemouth",
-   "odds": 1.24,
-   "best_odds": 1.27,
-   "p": 0.7664,
-   "p_market": 0.7664,
-   "ev": -0.0497,
-   "ev_market": -0.0497,
-   "score": 4.3,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     7.6
-    ],
-    [
-     "Odds (opbrengst)",
-     0.5
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     2.5
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,24",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "80,6%"
-    },
-    {
-     "label": "Marktconsensus",
      "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "76,6%"
+     "val": "72,2%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "76,6%",
+     "val": "72,2%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.3,
+   "fair_odds": 1.39,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Bournemouth is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bournemouth wint ongeveer 77%: zo'n 8 op 10 keer.",
-    "Let op: Unibet betaalt 1,24, terwijl een eerlijke odds voor die kans 1,30 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €12,40 terug als het lukt (winst €2,40). In ongeveer 23% van de gevallen verlies je je inzet.",
+    "Atlético Madrid is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Atlético Madrid wint ongeveer 72%: zo'n 7 op 10 keer.",
+    "Let op: Unibet betaalt 1,33, terwijl een eerlijke odds voor die kans 1,39 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €13,30 terug als het lukt (winst €3,30). In ongeveer 28% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -649,12 +226,12 @@
    "outcome": "home",
    "pick": "Club Brugge",
    "odds": 1.2,
-   "best_odds": 1.22,
-   "p": 0.7868,
-   "p_market": 0.7868,
-   "ev": -0.0558,
-   "ev_market": -0.0558,
-   "score": 4.3,
+   "best_odds": 1.21,
+   "p": 0.7853,
+   "p_market": 0.7853,
+   "ev": -0.0576,
+   "ev_market": -0.0576,
+   "score": 4.2,
    "category": "safe",
    "parts": [
     [
@@ -667,7 +244,7 @@
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     2.0
+     1.9
     ],
     [
      "Bevestigd door ClubElo",
@@ -687,12 +264,12 @@
     {
      "label": "Marktconsensus",
      "note": "16 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "78,7%"
+     "val": "78,5%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "78,7%",
+     "val": "78,5%",
      "final": true
     }
    ],
@@ -703,145 +280,9 @@
    "community": [],
    "why": [
     "Club Brugge is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Club Brugge wint ongeveer 79%: zo'n 8 op 10 keer.",
-    "Let op: Unibet betaalt 1,20, terwijl een eerlijke odds voor die kans 1,27 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Let op: Unibet betaalt 1,20, terwijl een eerlijke odds voor die kans 1,27 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €12,00 terug als het lukt (winst €2,00). In ongeveer 21% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "d53edd76832cb10e01dc73412241d3f4|away",
-   "match_id": "d53edd76832cb10e01dc73412241d3f4",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "NK Celje – Olympiakos Piraeus",
-   "outcome": "away",
-   "pick": "Olympiakos Piraeus",
-   "odds": 1.57,
-   "best_odds": 1.56,
-   "p": 0.622,
-   "p_market": 0.622,
-   "ev": -0.0235,
-   "ev_market": -0.0235,
-   "score": 4.2,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     3.5
-    ],
-    [
-     "Odds (opbrengst)",
-     4.6
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     4.7
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,57",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "63,7%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "62,2%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "62,2%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.61,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Olympiakos Piraeus is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Olympiakos Piraeus wint ongeveer 62%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,57; een eerlijke odds voor die kans is 1,61. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nieuws: Olympiakos mist Bailey, Chiquinho, Hezze, Puerta, El Kaabi en Yazici; recente competitievorm met vier gelijkspelen (1-1 PAOK, 0-0 Iraklis, 0-0 AEK) en 2-4 tegen Milan. Celje heeft geen competitie meer tot eind januari en focust op de EL; Tutyskinas geschorst. Meerdere basisspelers weg bij de favoriet: geen pick (Sports Mole 8/12)."
-   ]
-  },
-  {
-   "key": "29b7977e60b22e9a6f53559a55d5c4e9|home",
-   "match_id": "29b7977e60b22e9a6f53559a55d5c4e9",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "AZ Alkmaar – SK Sturm Graz",
-   "outcome": "home",
-   "pick": "AZ Alkmaar",
-   "odds": 1.42,
-   "best_odds": 1.43,
-   "p": 0.6802,
-   "p_market": 0.6802,
-   "ev": -0.0341,
-   "ev_market": -0.0341,
-   "score": 4.2,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     5.1
-    ],
-    [
-     "Odds (opbrengst)",
-     2.7
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.8
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,42",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "70,4%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "68,0%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "68,0%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.47,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "AZ Alkmaar is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AZ Alkmaar wint ongeveer 68%: zo'n 7 op 10 keer.",
-    "Unibet betaalt 1,42; een eerlijke odds voor die kans is 1,47. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €14,20 terug als het lukt (winst €4,20). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nieuws: AZ: L 1-2 PSV, D 1-1 PEC Zwolle, W 4-2 in Sparta Praag, W 5-1 in Sparta Rotterdam, W 4-3 Groningen. Out: Kees Smit (lies), Hornkamp, Resink (kruisband), Schouten, Patati; Oufkir twijfelachtig. Sturm Graz verloor vijf keer op rij (o.a. 1-3 in Hoffenheim, 2-3 tegen Celje); Grgic en Khudyakov out. Te veel afwezigen bij de favoriet en defensief wankel (3 tegengoals tegen Groningen): geen pick (Sports Mole, 8/12)."
    ]
   },
   {
@@ -854,10 +295,10 @@
    "pick": "FC Utrecht",
    "odds": 1.75,
    "best_odds": 1.7,
-   "p": 0.5579,
-   "p_market": 0.5579,
-   "ev": -0.0236,
-   "ev_market": -0.0236,
+   "p": 0.5583,
+   "p_market": 0.5583,
+   "ev": -0.023,
+   "ev_market": -0.023,
    "score": 4.0,
    "category": "safe",
    "parts": [
@@ -871,7 +312,7 @@
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     4.7
+     4.8
     ],
     [
      "Bevestigd door ClubElo",
@@ -907,39 +348,39 @@
    "community": [],
    "why": [
     "FC Utrecht is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat FC Utrecht wint ongeveer 56%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,75; een eerlijke odds voor die kans is 1,79. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
+    "Unibet betaalt 1,75; een eerlijke odds voor die kans is 1,79. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,50 terug als het lukt (winst €7,50). In ongeveer 44% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "8c0641fec0c62f210b271f1014121057|home",
-   "match_id": "8c0641fec0c62f210b271f1014121057",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-12T17:45:00Z",
-   "match": "Heerenveen – Go Ahead Eagles",
-   "outcome": "home",
-   "pick": "Heerenveen",
-   "odds": 1.75,
-   "best_odds": 1.71,
-   "p": 0.5577,
-   "p_market": 0.5577,
-   "ev": -0.0241,
-   "ev_market": -0.0241,
+   "key": "f6f4ca507cfce97686f1805091e6e4d2|away",
+   "match_id": "f6f4ca507cfce97686f1805091e6e4d2",
+   "league": "Serie A",
+   "kickoff": "2026-12-13T17:00:00Z",
+   "match": "Parma – Fiorentina",
+   "outcome": "away",
+   "pick": "Fiorentina",
+   "odds": 1.61,
+   "best_odds": 1.65,
+   "p": 0.6024,
+   "p_market": 0.6024,
+   "ev": -0.0302,
+   "ev_market": -0.0302,
    "score": 4.0,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     1.6
+     2.9
     ],
     [
      "Odds (opbrengst)",
-     6.9
+     5.1
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     4.7
+     4.2
     ],
     [
      "Bevestigd door ClubElo",
@@ -952,9 +393,349 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,75",
+     "label": "Unibet-odds 1,61",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "57,1%"
+     "val": "62,1%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "60,2%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "60,2%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.66,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Fiorentina is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Fiorentina wint ongeveer 60%: zo'n 6 op 10 keer.",
+    "Unibet betaalt 1,61; een eerlijke odds voor die kans is 1,66. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,0% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
+    "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 40% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "d8cb57580af2597eaa8fff65dce6c22f|home",
+   "match_id": "d8cb57580af2597eaa8fff65dce6c22f",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "match": "Borussia Dortmund – Augsburg",
+   "outcome": "home",
+   "pick": "Borussia Dortmund",
+   "odds": 1.56,
+   "best_odds": 1.6,
+   "p": 0.62,
+   "p_market": 0.62,
+   "ev": -0.0329,
+   "ev_market": -0.0329,
+   "score": 4.0,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     3.4
+    ],
+    [
+     "Odds (opbrengst)",
+     4.5
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     3.9
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,56",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "64,1%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "19 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "62,0%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "62,0%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.61,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Borussia Dortmund is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Borussia Dortmund wint ongeveer 62%: zo'n 6 op 10 keer.",
+    "Unibet betaalt 1,56; een eerlijke odds voor die kans is 1,61. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
+    "Met €10 krijg je €15,60 terug als het lukt (winst €5,60). In ongeveer 38% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "2c8e89da011b4cea07b855999e1af51d|home",
+   "match_id": "2c8e89da011b4cea07b855999e1af51d",
+   "league": "Premier League",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "match": "Arsenal – Bournemouth",
+   "outcome": "home",
+   "pick": "Arsenal",
+   "odds": 1.63,
+   "best_odds": 1.69,
+   "p": 0.5906,
+   "p_market": 0.5906,
+   "ev": -0.0374,
+   "ev_market": -0.0374,
+   "score": 3.8,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     2.6
+    ],
+    [
+     "Odds (opbrengst)",
+     5.4
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     3.6
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,63",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "61,3%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "59,1%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "59,1%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.69,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Arsenal is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 59%: zo'n 6 op 10 keer.",
+    "Unibet betaalt 1,63; een eerlijke odds voor die kans is 1,69. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
+    "Met €10 krijg je €16,30 terug als het lukt (winst €6,30). In ongeveer 41% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "b3903b03cf419718be3c7cdb35cc803d|home",
+   "match_id": "b3903b03cf419718be3c7cdb35cc803d",
+   "league": "LaLiga",
+   "kickoff": "2026-12-13T17:30:00Z",
+   "match": "Real Sociedad – Getafe",
+   "outcome": "home",
+   "pick": "Real Sociedad",
+   "odds": 1.57,
+   "best_odds": 1.65,
+   "p": 0.6123,
+   "p_market": 0.6123,
+   "ev": -0.0387,
+   "ev_market": -0.0387,
+   "score": 3.8,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     3.2
+    ],
+    [
+     "Odds (opbrengst)",
+     4.6
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     3.4
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,57",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "63,7%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "61,2%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "61,2%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.63,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Real Sociedad is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Sociedad wint ongeveer 61%: zo'n 6 op 10 keer.",
+    "Unibet betaalt 1,57; een eerlijke odds voor die kans is 1,63. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
+    "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 39% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "52a005e23716872fc40b6471bdfcc80f|home",
+   "match_id": "52a005e23716872fc40b6471bdfcc80f",
+   "league": "LaLiga",
+   "kickoff": "2026-12-12T20:00:00Z",
+   "match": "Real Betis – Real Racing Club de Santander",
+   "outcome": "home",
+   "pick": "Real Betis",
+   "odds": 1.4,
+   "best_odds": 1.46,
+   "p": 0.6791,
+   "p_market": 0.6791,
+   "ev": -0.0492,
+   "ev_market": -0.0492,
+   "score": 3.8,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     5.1
+    ],
+    [
+     "Odds (opbrengst)",
+     2.5
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     2.6
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,40",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "71,4%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "67,9%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "67,9%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.47,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Real Betis is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Betis wint ongeveer 68%: zo'n 7 op 10 keer.",
+    "Let op: Unibet betaalt 1,40, terwijl een eerlijke odds voor die kans 1,47 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 32% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "8c0641fec0c62f210b271f1014121057|home",
+   "match_id": "8c0641fec0c62f210b271f1014121057",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-12T17:45:00Z",
+   "match": "Heerenveen – Go Ahead Eagles",
+   "outcome": "home",
+   "pick": "Heerenveen",
+   "odds": 1.72,
+   "best_odds": 1.71,
+   "p": 0.5581,
+   "p_market": 0.5581,
+   "ev": -0.0401,
+   "ev_market": -0.0401,
+   "score": 3.6,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     1.7
+    ],
+    [
+     "Odds (opbrengst)",
+     6.5
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     3.3
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,72",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "58,1%"
     },
     {
      "label": "Marktconsensus",
@@ -975,552 +756,8 @@
    "community": [],
    "why": [
     "Heerenveen is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Heerenveen wint ongeveer 56%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,75; een eerlijke odds voor die kans is 1,79. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €17,50 terug als het lukt (winst €7,50). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "f6f4ca507cfce97686f1805091e6e4d2|away",
-   "match_id": "f6f4ca507cfce97686f1805091e6e4d2",
-   "league": "Serie A",
-   "kickoff": "2026-12-13T17:00:00Z",
-   "match": "Parma – Fiorentina",
-   "outcome": "away",
-   "pick": "Fiorentina",
-   "odds": 1.61,
-   "best_odds": 1.65,
-   "p": 0.5999,
-   "p_market": 0.5999,
-   "ev": -0.0342,
-   "ev_market": -0.0342,
-   "score": 3.9,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     2.9
-    ],
-    [
-     "Odds (opbrengst)",
-     5.1
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.8
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,61",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "62,1%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "22 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "60,0%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "60,0%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.67,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Fiorentina is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Fiorentina wint ongeveer 60%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,61; een eerlijke odds voor die kans is 1,67. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 40% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "edbdd61fe8779811320eb3fccbaa7c04|away",
-   "match_id": "edbdd61fe8779811320eb3fccbaa7c04",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "FC Ararat-Armenia – NEC Nijmegen",
-   "outcome": "away",
-   "pick": "NEC Nijmegen",
-   "odds": 1.41,
-   "best_odds": 1.44,
-   "p": 0.6756,
-   "p_market": 0.6756,
-   "ev": -0.0474,
-   "ev_market": -0.0474,
-   "score": 3.9,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     5.0
-    ],
-    [
-     "Odds (opbrengst)",
-     2.6
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     2.7
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,41",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "70,9%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "67,6%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "67,6%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.48,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "NEC Nijmegen is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat NEC Nijmegen wint ongeveer 68%: zo'n 7 op 10 keer.",
-    "Let op: Unibet betaalt 1,41, terwijl een eerlijke odds voor die kans 1,48 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €14,10 terug als het lukt (winst €4,10). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "6e75fd0183488ce2a880e4f6d750f38a|home",
-   "match_id": "6e75fd0183488ce2a880e4f6d750f38a",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T20:00:00Z",
-   "match": "PFC Levski Sofia – Lillestrom",
-   "outcome": "home",
-   "pick": "PFC Levski Sofia",
-   "odds": 1.75,
-   "best_odds": 1.77,
-   "p": 0.5526,
-   "p_market": 0.5526,
-   "ev": -0.0329,
-   "ev_market": -0.0329,
-   "score": 3.8,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     1.5
-    ],
-    [
-     "Odds (opbrengst)",
-     6.9
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.9
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,75",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "57,1%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "55,3%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "55,3%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.81,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "PFC Levski Sofia is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat PFC Levski Sofia wint ongeveer 55%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,75; een eerlijke odds voor die kans is 1,81. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €17,50 terug als het lukt (winst €7,50). In ongeveer 45% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "d4ac366d8f949adc772695474ea5487e|home",
-   "match_id": "d4ac366d8f949adc772695474ea5487e",
-   "league": "Champions League",
-   "kickoff": "2026-12-09T20:00:00Z",
-   "match": "Liverpool – Porto",
-   "outcome": "home",
-   "pick": "Liverpool",
-   "odds": 1.7,
-   "best_odds": 1.76,
-   "p": 0.5661,
-   "p_market": 0.5661,
-   "ev": -0.0377,
-   "ev_market": -0.0377,
-   "score": 3.7,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     1.9
-    ],
-    [
-     "Odds (opbrengst)",
-     6.2
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.5
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,70",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "58,8%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "56,6%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "56,6%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.77,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Liverpool is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 57%: zo'n 6 op 10 keer.",
-    "Unibet betaalt 1,70; een eerlijke odds voor die kans is 1,77. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,8% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
-    "Met €10 krijg je €17,00 terug als het lukt (winst €7,00). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nieuws: Uitslag woensdag: Liverpool 1-2 Porto (rust 0-0). Liverpool speelt zaterdag thuis tegen Leeds."
-   ]
-  },
-  {
-   "key": "b3903b03cf419718be3c7cdb35cc803d|home",
-   "match_id": "b3903b03cf419718be3c7cdb35cc803d",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T17:30:00Z",
-   "match": "Real Sociedad – Getafe",
-   "outcome": "home",
-   "pick": "Real Sociedad",
-   "odds": 1.57,
-   "best_odds": 1.65,
-   "p": 0.6102,
-   "p_market": 0.6102,
-   "ev": -0.042,
-   "ev_market": -0.042,
-   "score": 3.7,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     3.1
-    ],
-    [
-     "Odds (opbrengst)",
-     4.6
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.2
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,57",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "63,7%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "61,0%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "61,0%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.64,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Real Sociedad is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Sociedad wint ongeveer 61%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,57, terwijl een eerlijke odds voor die kans 1,64 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 39% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "4ca33aecfb8b326b3972b8d72f3ee179|home",
-   "match_id": "4ca33aecfb8b326b3972b8d72f3ee179",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "match": "Brighton and Hove Albion – Everton",
-   "outcome": "home",
-   "pick": "Brighton and Hove Albion",
-   "odds": 1.67,
-   "best_odds": 1.73,
-   "p": 0.5747,
-   "p_market": 0.5747,
-   "ev": -0.0403,
-   "ev_market": -0.0403,
-   "score": 3.6,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     2.1
-    ],
-    [
-     "Odds (opbrengst)",
-     5.9
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     3.3
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,67",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "59,9%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "22 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "57,5%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "57,5%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.74,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Brighton and Hove Albion is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brighton and Hove Albion wint ongeveer 57%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,67, terwijl een eerlijke odds voor die kans 1,74 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €16,70 terug als het lukt (winst €6,70). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "2c8e89da011b4cea07b855999e1af51d|home",
-   "match_id": "2c8e89da011b4cea07b855999e1af51d",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "match": "Arsenal – Bournemouth",
-   "outcome": "home",
-   "pick": "Arsenal",
-   "odds": 1.6,
-   "best_odds": 1.66,
-   "p": 0.597,
-   "p_market": 0.597,
-   "ev": -0.0448,
-   "ev_market": -0.0448,
-   "score": 3.6,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     2.8
-    ],
-    [
-     "Odds (opbrengst)",
-     5.0
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     2.9
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,60",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "62,5%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "22 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "59,7%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "59,7%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.68,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 60%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,60, terwijl een eerlijke odds voor die kans 1,68 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €16,00 terug als het lukt (winst €6,00). In ongeveer 40% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "8355d2b362515c39c6512b7ae68a9ee1|home",
-   "match_id": "8355d2b362515c39c6512b7ae68a9ee1",
-   "league": "Ligue 1",
-   "kickoff": "2026-12-12T16:15:00Z",
-   "match": "Paris Saint Germain – Paris FC",
-   "outcome": "home",
-   "pick": "Paris Saint Germain",
-   "odds": 1.42,
-   "best_odds": 1.48,
-   "p": 0.6658,
-   "p_market": 0.6658,
-   "ev": -0.0546,
-   "ev_market": -0.0546,
-   "score": 3.6,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     4.7
-    ],
-    [
-     "Odds (opbrengst)",
-     2.7
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     2.1
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,42",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "70,4%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "19 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "66,6%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "66,6%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.5,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Paris Saint Germain is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Paris Saint Germain wint ongeveer 67%: zo'n 7 op 10 keer.",
-    "Let op: Unibet betaalt 1,42, terwijl een eerlijke odds voor die kans 1,50 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €14,20 terug als het lukt (winst €4,20). In ongeveer 33% van de gevallen verlies je je inzet.",
+    "Let op: Unibet betaalt 1,72, terwijl een eerlijke odds voor die kans 1,79 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €17,20 terug als het lukt (winst €7,20). In ongeveer 44% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -1534,10 +771,10 @@
    "pick": "Juventus",
    "odds": 1.4,
    "best_odds": 1.48,
-   "p": 0.6738,
-   "p_market": 0.6738,
-   "ev": -0.0567,
-   "ev_market": -0.0567,
+   "p": 0.6739,
+   "p_market": 0.6739,
+   "ev": -0.0566,
+   "ev_market": -0.0566,
    "score": 3.6,
    "category": "safe",
    "parts": [
@@ -1551,7 +788,7 @@
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     1.9
+     2.0
     ],
     [
      "Bevestigd door ClubElo",
@@ -1570,7 +807,7 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
+     "note": "19 bookmakers, marge eruit, incl. Pinnacle",
      "val": "67,4%"
     },
     {
@@ -1586,244 +823,40 @@
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Juventus is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Juventus wint ongeveer 67%: zo'n 7 op 10 keer.",
+    "Juventus is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Juventus wint ongeveer 67%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,40, terwijl een eerlijke odds voor die kans 1,48 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 33% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "6f104e29ae14ebba34d3b1059afbb51b|home",
-   "match_id": "6f104e29ae14ebba34d3b1059afbb51b",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "match": "Manchester City – Chelsea",
+   "key": "8355d2b362515c39c6512b7ae68a9ee1|home",
+   "match_id": "8355d2b362515c39c6512b7ae68a9ee1",
+   "league": "Ligue 1",
+   "kickoff": "2026-12-12T16:15:00Z",
+   "match": "Paris Saint Germain – Paris FC",
    "outcome": "home",
-   "pick": "Manchester City",
-   "odds": 1.57,
-   "best_odds": 1.65,
-   "p": 0.6055,
-   "p_market": 0.6055,
-   "ev": -0.0494,
-   "ev_market": -0.0494,
-   "score": 3.5,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     3.0
-    ],
-    [
-     "Odds (opbrengst)",
-     4.6
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     2.6
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,57",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "63,7%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "22 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "60,5%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "60,5%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.65,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Manchester City is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 61%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,57, terwijl een eerlijke odds voor die kans 1,65 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 39% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "86f732609723b7b8d7aceda97a57073f|home",
-   "match_id": "86f732609723b7b8d7aceda97a57073f",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-12T14:30:00Z",
-   "match": "VfB Stuttgart – Union Berlin",
-   "outcome": "home",
-   "pick": "VfB Stuttgart",
-   "odds": 1.34,
-   "best_odds": 1.41,
-   "p": 0.6947,
-   "p_market": 0.6947,
-   "ev": -0.0691,
-   "ev_market": -0.0691,
-   "score": 3.4,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     5.6
-    ],
-    [
-     "Odds (opbrengst)",
-     1.8
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     0.9
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,34",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "74,6%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "69,5%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "69,5%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.44,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "VfB Stuttgart is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat VfB Stuttgart wint ongeveer 69%: zo'n 7 op 10 keer.",
-    "Let op: Unibet betaalt 1,34, terwijl een eerlijke odds voor die kans 1,44 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €13,40 terug als het lukt (winst €3,40). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "5f1e91629baa58dae637cf7083427401|away",
-   "match_id": "5f1e91629baa58dae637cf7083427401",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "match": "TSG Hoffenheim – Bayern Munich",
-   "outcome": "away",
-   "pick": "Bayern Munich",
-   "odds": 1.62,
-   "best_odds": 1.68,
-   "p": 0.5821,
-   "p_market": 0.5821,
+   "pick": "Paris Saint Germain",
+   "odds": 1.41,
+   "best_odds": 1.48,
+   "p": 0.6688,
+   "p_market": 0.6688,
    "ev": -0.057,
    "ev_market": -0.057,
-   "score": 3.3,
+   "score": 3.6,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     2.3
+     4.8
     ],
     [
      "Odds (opbrengst)",
-     5.3
+     2.6
     ],
     [
      "Prijs t.o.v. eerlijke odds",
      1.9
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,62",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "61,7%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "58,2%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "58,2%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.72,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Bayern Munich is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayern Munich wint ongeveer 58%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,62, terwijl een eerlijke odds voor die kans 1,72 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €16,20 terug als het lukt (winst €6,20). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "ff430a02af6a0844b8c5c71d4aef6e46|away",
-   "match_id": "ff430a02af6a0844b8c5c71d4aef6e46",
-   "league": "Jupiler Pro League",
-   "kickoff": "2026-12-13T17:30:00Z",
-   "match": "KV Mechelen – Union Saint-Gilloise",
-   "outcome": "away",
-   "pick": "Union Saint-Gilloise",
-   "odds": 1.41,
-   "best_odds": 1.43,
-   "p": 0.6598,
-   "p_market": 0.6598,
-   "ev": -0.0697,
-   "ev_market": -0.0697,
-   "score": 3.2,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     4.6
-    ],
-    [
-     "Odds (opbrengst)",
-     2.6
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     0.9
     ],
     [
      "Bevestigd door ClubElo",
@@ -1842,25 +875,93 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "15 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "66,0%"
+     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "66,9%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "66,0%",
+     "val": "66,9%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.52,
+   "fair_odds": 1.5,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Union Saint-Gilloise is de favoriet. Volgens 15 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Union Saint-Gilloise wint ongeveer 66%: zo'n 7 op 10 keer.",
-    "Let op: Unibet betaalt 1,41, terwijl een eerlijke odds voor die kans 1,52 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €14,10 terug als het lukt (winst €4,10). In ongeveer 34% van de gevallen verlies je je inzet.",
+    "Paris Saint Germain is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Paris Saint Germain wint ongeveer 67%: zo'n 7 op 10 keer.",
+    "Let op: Unibet betaalt 1,41, terwijl een eerlijke odds voor die kans 1,50 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €14,10 terug als het lukt (winst €4,10). In ongeveer 33% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "86f732609723b7b8d7aceda97a57073f|home",
+   "match_id": "86f732609723b7b8d7aceda97a57073f",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-12T14:30:00Z",
+   "match": "VfB Stuttgart – Union Berlin",
+   "outcome": "home",
+   "pick": "VfB Stuttgart",
+   "odds": 1.36,
+   "best_odds": 1.45,
+   "p": 0.6841,
+   "p_market": 0.6841,
+   "ev": -0.0696,
+   "ev_market": -0.0696,
+   "score": 3.4,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     5.3
+    ],
+    [
+     "Odds (opbrengst)",
+     2.0
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     0.9
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,36",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "73,5%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "19 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "68,4%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "68,4%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.46,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "VfB Stuttgart is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat VfB Stuttgart wint ongeveer 68%: zo'n 7 op 10 keer.",
+    "Let op: Unibet betaalt 1,36, terwijl een eerlijke odds voor die kans 1,46 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €13,60 terug als het lukt (winst €3,60). In ongeveer 32% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -1872,26 +973,26 @@
    "match": "Ajax – SC Cambuur",
    "outcome": "home",
    "pick": "Ajax",
-   "odds": 1.28,
-   "best_odds": 1.34,
-   "p": 0.7146,
-   "p_market": 0.7146,
-   "ev": -0.0853,
-   "ev_market": -0.0853,
-   "score": 3.2,
+   "odds": 1.33,
+   "best_odds": 1.37,
+   "p": 0.699,
+   "p_market": 0.699,
+   "ev": -0.0703,
+   "ev_market": -0.0703,
+   "score": 3.4,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     6.1
+     5.7
     ],
     [
      "Odds (opbrengst)",
-     1.0
+     1.6
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     0
+     0.8
     ],
     [
      "Bevestigd door ClubElo",
@@ -1904,62 +1005,62 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,28",
+     "label": "Unibet-odds 1,33",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "78,1%"
+     "val": "75,2%"
     },
     {
      "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "71,5%"
+     "note": "16 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "69,9%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "71,5%",
+     "val": "69,9%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.4,
+   "fair_odds": 1.43,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Ajax is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Ajax wint ongeveer 71%: zo'n 7 op 10 keer.",
-    "Let op: Unibet betaalt 1,28, terwijl een eerlijke odds voor die kans 1,40 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €12,80 terug als het lukt (winst €2,80). In ongeveer 29% van de gevallen verlies je je inzet.",
+    "Ajax is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Ajax wint ongeveer 70%: zo'n 7 op 10 keer.",
+    "Let op: Unibet betaalt 1,33, terwijl een eerlijke odds voor die kans 1,43 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €13,30 terug als het lukt (winst €3,30). In ongeveer 30% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "7a3ee787c3b9e721e3198a75f1c73f6c|away",
-   "match_id": "7a3ee787c3b9e721e3198a75f1c73f6c",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "Jagiellonia Białystok – Crystal Palace",
-   "outcome": "away",
-   "pick": "Crystal Palace",
-   "odds": 1.66,
-   "best_odds": 1.77,
-   "p": 0.5651,
-   "p_market": 0.5651,
-   "ev": -0.0619,
-   "ev_market": -0.0619,
-   "score": 3.1,
+   "key": "6f104e29ae14ebba34d3b1059afbb51b|home",
+   "match_id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "league": "Premier League",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "match": "Manchester City – Chelsea",
+   "outcome": "home",
+   "pick": "Manchester City",
+   "odds": 1.56,
+   "best_odds": 1.67,
+   "p": 0.6029,
+   "p_market": 0.6029,
+   "ev": -0.0595,
+   "ev_market": -0.0595,
+   "score": 3.3,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     1.9
+     2.9
     ],
     [
      "Odds (opbrengst)",
-     5.8
+     4.5
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     1.5
+     1.7
     ],
     [
      "Bevestigd door ClubElo",
@@ -1972,31 +1073,99 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,66",
+     "label": "Unibet-odds 1,56",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "60,2%"
+     "val": "64,1%"
     },
     {
      "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "56,5%"
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "60,3%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "56,5%",
+     "val": "60,3%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.77,
+   "fair_odds": 1.66,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Crystal Palace is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Crystal Palace wint ongeveer 57%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,66, terwijl een eerlijke odds voor die kans 1,77 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €16,60 terug als het lukt (winst €6,60). In ongeveer 43% van de gevallen verlies je je inzet.",
+    "Manchester City is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 60%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,56, terwijl een eerlijke odds voor die kans 1,66 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €15,60 terug als het lukt (winst €5,60). In ongeveer 40% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "ff430a02af6a0844b8c5c71d4aef6e46|away",
+   "match_id": "ff430a02af6a0844b8c5c71d4aef6e46",
+   "league": "Jupiler Pro League",
+   "kickoff": "2026-12-13T17:30:00Z",
+   "match": "KV Mechelen – Union Saint-Gilloise",
+   "outcome": "away",
+   "pick": "Union Saint-Gilloise",
+   "odds": 1.41,
+   "best_odds": 1.43,
+   "p": 0.6622,
+   "p_market": 0.6622,
+   "ev": -0.0664,
+   "ev_market": -0.0664,
+   "score": 3.3,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     4.6
+    ],
+    [
+     "Odds (opbrengst)",
+     2.6
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     1.1
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,41",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "70,9%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "14 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "66,2%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "66,2%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.51,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Union Saint-Gilloise is de favoriet. Volgens 14 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Union Saint-Gilloise wint ongeveer 66%: zo'n 7 op 10 keer.",
+    "Let op: Unibet betaalt 1,41, terwijl een eerlijke odds voor die kans 1,51 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €14,10 terug als het lukt (winst €4,10). In ongeveer 34% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -2009,17 +1178,17 @@
    "outcome": "home",
    "pick": "Villarreal",
    "odds": 1.63,
-   "best_odds": 1.73,
-   "p": 0.5743,
-   "p_market": 0.5743,
-   "ev": -0.0639,
-   "ev_market": -0.0639,
+   "best_odds": 1.72,
+   "p": 0.5765,
+   "p_market": 0.5765,
+   "ev": -0.0604,
+   "ev_market": -0.0604,
    "score": 3.1,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     2.1
+     2.2
     ],
     [
      "Odds (opbrengst)",
@@ -2027,7 +1196,7 @@
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     1.3
+     1.6
     ],
     [
      "Bevestigd door ClubElo",
@@ -2046,56 +1215,56 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "57,4%"
+     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "57,6%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "57,4%",
+     "val": "57,6%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.74,
+   "fair_odds": 1.73,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Villarreal is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Villarreal wint ongeveer 57%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,63, terwijl een eerlijke odds voor die kans 1,74 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €16,30 terug als het lukt (winst €6,30). In ongeveer 43% van de gevallen verlies je je inzet.",
+    "Villarreal is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Villarreal wint ongeveer 58%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,63, terwijl een eerlijke odds voor die kans 1,73 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €16,30 terug als het lukt (winst €6,30). In ongeveer 42% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "d8cb57580af2597eaa8fff65dce6c22f|home",
-   "match_id": "d8cb57580af2597eaa8fff65dce6c22f",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-12T14:30:00Z",
-   "match": "Borussia Dortmund – Augsburg",
+   "key": "4ca33aecfb8b326b3972b8d72f3ee179|home",
+   "match_id": "4ca33aecfb8b326b3972b8d72f3ee179",
+   "league": "Premier League",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "match": "Brighton and Hove Albion – Everton",
    "outcome": "home",
-   "pick": "Borussia Dortmund",
-   "odds": 1.45,
-   "best_odds": 1.55,
-   "p": 0.6373,
-   "p_market": 0.6373,
-   "ev": -0.0759,
-   "ev_market": -0.0759,
-   "score": 3.0,
+   "pick": "Brighton and Hove Albion",
+   "odds": 1.67,
+   "best_odds": 1.76,
+   "p": 0.5626,
+   "p_market": 0.5626,
+   "ev": -0.0605,
+   "ev_market": -0.0605,
+   "score": 3.1,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     3.9
+     1.8
     ],
     [
      "Odds (opbrengst)",
-     3.1
+     5.9
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     0.3
+     1.6
     ],
     [
      "Bevestigd door ClubElo",
@@ -2108,99 +1277,31 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,45",
+     "label": "Unibet-odds 1,67",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "69,0%"
+     "val": "59,9%"
     },
     {
      "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "63,7%"
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "56,3%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "63,7%",
+     "val": "56,3%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.57,
+   "fair_odds": 1.78,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Borussia Dortmund is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Borussia Dortmund wint ongeveer 64%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,45, terwijl een eerlijke odds voor die kans 1,57 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €14,50 terug als het lukt (winst €4,50). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "7f1ccd681d614d7a917e569c494ef297|home",
-   "match_id": "7f1ccd681d614d7a917e569c494ef297",
-   "league": "Primeira Liga",
-   "kickoff": "2026-12-14T20:15:00Z",
-   "match": "Benfica – Braga",
-   "outcome": "home",
-   "pick": "Benfica",
-   "odds": 1.41,
-   "best_odds": 1.47,
-   "p": 0.6465,
-   "p_market": 0.6465,
-   "ev": -0.0884,
-   "ev_market": -0.0884,
-   "score": 2.9,
-   "category": "safe",
-   "parts": [
-    [
-     "Zekerheid (winkans)",
-     4.2
-    ],
-    [
-     "Odds (opbrengst)",
-     2.6
-    ],
-    [
-     "Prijs t.o.v. eerlijke odds",
-     0
-    ],
-    [
-     "Bevestigd door ClubElo",
-     5.0
-    ],
-    [
-     "Nieuws",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 1,41",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "70,9%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "15 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "64,7%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "64,7%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 1.55,
-   "kelly": 0.0,
-   "community": [],
-   "why": [
-    "Benfica is de favoriet. Volgens 15 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Benfica wint ongeveer 65%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,41, terwijl een eerlijke odds voor die kans 1,55 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €14,10 terug als het lukt (winst €4,10). In ongeveer 35% van de gevallen verlies je je inzet.",
+    "Brighton and Hove Albion is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brighton and Hove Albion wint ongeveer 56%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,67, terwijl een eerlijke odds voor die kans 1,78 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,1% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €16,70 terug als het lukt (winst €6,70). In ongeveer 44% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -2212,26 +1313,26 @@
    "match": "Como – Bologna",
    "outcome": "home",
    "pick": "Como",
-   "odds": 1.53,
+   "odds": 1.56,
    "best_odds": 1.65,
-   "p": 0.6014,
-   "p_market": 0.6014,
-   "ev": -0.0798,
-   "ev_market": -0.0798,
-   "score": 2.7,
+   "p": 0.5984,
+   "p_market": 0.5984,
+   "ev": -0.0664,
+   "ev_market": -0.0664,
+   "score": 3.1,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     2.9
+     2.8
     ],
     [
      "Odds (opbrengst)",
-     4.1
+     4.5
     ],
     [
      "Prijs t.o.v. eerlijke odds",
-     0.0
+     1.1
     ],
     [
      "Bevestigd door ClubElo",
@@ -2244,58 +1345,58 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,53",
+     "label": "Unibet-odds 1,56",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "65,4%"
+     "val": "64,1%"
     },
     {
      "label": "Marktconsensus",
-     "note": "22 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "60,1%"
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "59,8%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "60,1%",
+     "val": "59,8%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.66,
+   "fair_odds": 1.67,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Como is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Como wint ongeveer 60%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,53, terwijl een eerlijke odds voor die kans 1,66 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €15,30 terug als het lukt (winst €5,30). In ongeveer 40% van de gevallen verlies je je inzet.",
+    "Como is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Como wint ongeveer 60%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,56, terwijl een eerlijke odds voor die kans 1,67 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €15,60 terug als het lukt (winst €5,60). In ongeveer 40% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "791f49b8897864f4d083046534acf4c8|home",
-   "match_id": "791f49b8897864f4d083046534acf4c8",
-   "league": "Jupiler Pro League",
-   "kickoff": "2026-12-11T19:45:00Z",
-   "match": "Genk – Leuven",
+   "key": "7f1ccd681d614d7a917e569c494ef297|home",
+   "match_id": "7f1ccd681d614d7a917e569c494ef297",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-14T20:15:00Z",
+   "match": "Benfica – Braga",
    "outcome": "home",
-   "pick": "Genk",
-   "odds": 1.51,
-   "best_odds": 1.57,
-   "p": 0.604,
-   "p_market": 0.604,
-   "ev": -0.088,
-   "ev_market": -0.088,
-   "score": 2.7,
+   "pick": "Benfica",
+   "odds": 1.4,
+   "best_odds": 1.46,
+   "p": 0.6483,
+   "p_market": 0.6483,
+   "ev": -0.0923,
+   "ev_market": -0.0923,
+   "score": 2.9,
    "category": "safe",
    "parts": [
     [
      "Zekerheid (winkans)",
-     3.0
+     4.2
     ],
     [
      "Odds (opbrengst)",
-     3.9
+     2.5
     ],
     [
      "Prijs t.o.v. eerlijke odds",
@@ -2312,31 +1413,99 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 1,51",
+     "label": "Unibet-odds 1,40",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "66,2%"
+     "val": "71,4%"
     },
     {
      "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "60,4%"
+     "note": "15 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "64,8%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "60,4%",
+     "val": "64,8%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.66,
+   "fair_odds": 1.54,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "Genk is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Genk wint ongeveer 60%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,51, terwijl een eerlijke odds voor die kans 1,66 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
-    "Met €10 krijg je €15,10 terug als het lukt (winst €5,10). In ongeveer 40% van de gevallen verlies je je inzet.",
+    "Benfica is de favoriet. Volgens 15 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Benfica wint ongeveer 65%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,40, terwijl een eerlijke odds voor die kans 1,54 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 9,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 35% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "5f1e91629baa58dae637cf7083427401|away",
+   "match_id": "5f1e91629baa58dae637cf7083427401",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-13T16:30:00Z",
+   "match": "TSG Hoffenheim – Bayern Munich",
+   "outcome": "away",
+   "pick": "Bayern Munich",
+   "odds": 1.62,
+   "best_odds": 1.74,
+   "p": 0.5706,
+   "p_market": 0.5706,
+   "ev": -0.0757,
+   "ev_market": -0.0757,
+   "score": 2.7,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     2.0
+    ],
+    [
+     "Odds (opbrengst)",
+     5.3
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     0.4
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,62",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "61,7%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "19 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "57,1%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "57,1%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.75,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Bayern Munich is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayern Munich wint ongeveer 57%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,62, terwijl een eerlijke odds voor die kans 1,75 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €16,20 terug als het lukt (winst €6,20). In ongeveer 43% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -2350,10 +1519,10 @@
    "pick": "AZ Alkmaar",
    "odds": 1.57,
    "best_odds": 1.65,
-   "p": 0.5816,
-   "p_market": 0.5816,
-   "ev": -0.0869,
-   "ev_market": -0.0869,
+   "p": 0.5789,
+   "p_market": 0.5789,
+   "ev": -0.0911,
+   "ev_market": -0.0911,
    "score": 2.6,
    "category": "safe",
    "parts": [
@@ -2386,25 +1555,93 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "58,2%"
+     "note": "16 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "57,9%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "58,2%",
+     "val": "57,9%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 1.72,
+   "fair_odds": 1.73,
    "kelly": 0.0,
    "community": [],
    "why": [
-    "AZ Alkmaar is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AZ Alkmaar wint ongeveer 58%: zo'n 6 op 10 keer.",
-    "Let op: Unibet betaalt 1,57, terwijl een eerlijke odds voor die kans 1,72 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "AZ Alkmaar is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AZ Alkmaar wint ongeveer 58%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,57, terwijl een eerlijke odds voor die kans 1,73 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 9,1% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 42% van de gevallen verlies je je inzet.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "791f49b8897864f4d083046534acf4c8|home",
+   "match_id": "791f49b8897864f4d083046534acf4c8",
+   "league": "Jupiler Pro League",
+   "kickoff": "2026-12-11T19:45:00Z",
+   "match": "Genk – Leuven",
+   "outcome": "home",
+   "pick": "Genk",
+   "odds": 1.48,
+   "best_odds": 1.61,
+   "p": 0.6039,
+   "p_market": 0.6039,
+   "ev": -0.1062,
+   "ev_market": -0.1062,
+   "score": 2.6,
+   "category": "safe",
+   "parts": [
+    [
+     "Zekerheid (winkans)",
+     3.0
+    ],
+    [
+     "Odds (opbrengst)",
+     3.5
+    ],
+    [
+     "Prijs t.o.v. eerlijke odds",
+     0
+    ],
+    [
+     "Bevestigd door ClubElo",
+     5.0
+    ],
+    [
+     "Nieuws",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 1,48",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "67,6%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "60,4%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "60,4%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 1.66,
+   "kelly": 0.0,
+   "community": [],
+   "why": [
+    "Genk is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Genk wint ongeveer 60%: zo'n 6 op 10 keer.",
+    "Let op: Unibet betaalt 1,48, terwijl een eerlijke odds voor die kans 1,66 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 10,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
+    "Met €10 krijg je €14,80 terug als het lukt (winst €4,80). In ongeveer 40% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -2417,11 +1654,11 @@
    "outcome": "away",
    "pick": "Sporting Lisbon",
    "odds": 1.61,
-   "best_odds": 1.7,
-   "p": 0.5609,
-   "p_market": 0.5609,
-   "ev": -0.097,
-   "ev_market": -0.097,
+   "best_odds": 1.71,
+   "p": 0.5612,
+   "p_market": 0.5612,
+   "ev": -0.0965,
+   "ev_market": -0.0965,
    "score": 2.5,
    "category": "safe",
    "parts": [
@@ -2485,21 +1722,21 @@
    "outcome": "away",
    "pick": "NEC Nijmegen",
    "odds": 5.25,
-   "best_odds": 4.75,
-   "p": 0.2084,
-   "p_market": 0.2084,
-   "ev": 0.0941,
-   "ev_market": 0.0941,
-   "score": 7.9,
+   "best_odds": 4.65,
+   "p": 0.2091,
+   "p_market": 0.2091,
+   "ev": 0.0978,
+   "ev_market": 0.0978,
+   "score": 8.0,
    "category": "risky",
    "parts": [
     [
      "X-factor (value)",
-     7.8
+     8.2
     ],
     [
      "Betrouwbaarheid analyse",
-     8.8
+     8.4
     ],
     [
      "Odds-achterstand Unibet",
@@ -2518,89 +1755,25 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "20,8%"
+     "note": "16 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "20,9%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "20,8%",
+     "val": "20,9%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 4.8,
-   "kelly": 0.0221,
+   "fair_odds": 4.78,
+   "kelly": 0.023,
    "community": [],
    "why": [
-    "Dit is een risicobet. De kans dat NEC Nijmegen wint is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 21%: zo'n 1 op 5 keer.",
-    "Unibet betaalt wel 5,25, terwijl een eerlijke odds 4,80 zou zijn. Daardoor is de x-factor +9,4%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Dit is een risicobet. De kans dat NEC Nijmegen wint is volgens 16 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 21%: zo'n 1 op 5 keer.",
+    "Unibet betaalt wel 5,25, terwijl een eerlijke odds 4,78 zou zijn. Daardoor is de x-factor +9,8%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €52,50 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
-  },
-  {
-   "key": "3baadc83020fffc88db62884a1069b73|home",
-   "match_id": "3baadc83020fffc88db62884a1069b73",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-12T14:30:00Z",
-   "match": "1. FC Köln – RB Leipzig",
-   "outcome": "home",
-   "pick": "1. FC Köln",
-   "odds": 4.1,
-   "best_odds": 3.85,
-   "p": 0.2635,
-   "p_market": 0.2635,
-   "ev": 0.0803,
-   "ev_market": 0.0803,
-   "score": 7.8,
-   "category": "risky",
-   "parts": [
-    [
-     "X-factor (value)",
-     6.7
-    ],
-    [
-     "Betrouwbaarheid analyse",
-     10
-    ],
-    [
-     "Odds-achterstand Unibet",
-     10
-    ],
-    [
-     "Nieuws bevestigd",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 4,10",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "24,4%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "26,3%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "26,3%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 3.8,
-   "kelly": 0.0259,
-   "community": [],
-   "why": [
-    "Dit is een risicobet. De kans dat 1. FC Köln wint is volgens 20 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 26%: zo'n 1 op 4 keer.",
-    "Unibet betaalt wel 4,10, terwijl een eerlijke odds 3,80 zou zijn. Daardoor is de x-factor +8,0%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
-    "Je verliest de meeste van deze bets. Met €10 krijg je €41,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
@@ -2614,24 +1787,24 @@
    "pick": "Groningen",
    "odds": 3.75,
    "best_odds": 3.51,
-   "p": 0.2836,
-   "p_market": 0.2836,
-   "ev": 0.0635,
-   "ev_market": 0.0635,
-   "score": 6.9,
+   "p": 0.2824,
+   "p_market": 0.2824,
+   "ev": 0.0591,
+   "ev_market": 0.0591,
+   "score": 6.6,
    "category": "risky",
    "parts": [
     [
      "X-factor (value)",
-     5.3
+     4.9
     ],
     [
      "Betrouwbaarheid analyse",
-     8.8
+     8.4
     ],
     [
      "Odds-achterstand Unibet",
-     10
+     9.8
     ],
     [
      "Nieuws bevestigd",
@@ -2646,24 +1819,24 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "28,4%"
+     "note": "16 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "28,2%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "28,4%",
+     "val": "28,2%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 3.53,
-   "kelly": 0.0231,
+   "fair_odds": 3.54,
+   "kelly": 0.0215,
    "community": [],
    "why": [
-    "Dit is een risicobet. De kans dat Groningen wint is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 28%: zo'n 1 op 4 keer.",
-    "Unibet betaalt wel 3,75, terwijl een eerlijke odds 3,53 zou zijn. Daardoor is de x-factor +6,3%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Dit is een risicobet. De kans dat Groningen wint is volgens 16 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 28%: zo'n 1 op 4 keer.",
+    "Unibet betaalt wel 3,75, terwijl een eerlijke odds 3,54 zou zijn. Daardoor is de x-factor +5,9%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €37,50 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
@@ -2677,25 +1850,25 @@
    "outcome": "away",
    "pick": "Rayo Vallecano",
    "odds": 5.3,
-   "best_odds": 5.0,
-   "p": 0.1996,
-   "p_market": 0.1996,
-   "ev": 0.0576,
-   "ev_market": 0.0576,
-   "score": 6.7,
+   "best_odds": 5.2,
+   "p": 0.1975,
+   "p_market": 0.1975,
+   "ev": 0.047,
+   "ev_market": 0.047,
+   "score": 5.9,
    "category": "risky",
    "parts": [
     [
      "X-factor (value)",
-     4.8
+     3.9
     ],
     [
      "Betrouwbaarheid analyse",
-     9.2
+     8.8
     ],
     [
      "Odds-achterstand Unibet",
-     9.6
+     7.8
     ],
     [
      "Nieuws bevestigd",
@@ -2710,48 +1883,112 @@
     },
     {
      "label": "Marktconsensus",
-     "note": "18 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "20,0%"
+     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "19,8%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "20,0%",
+     "val": "19,8%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 5.01,
-   "kelly": 0.0134,
+   "fair_odds": 5.06,
+   "kelly": 0.0109,
    "community": [],
    "why": [
-    "Dit is een risicobet. De kans dat Rayo Vallecano wint is volgens 18 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 20%: zo'n 1 op 5 keer.",
-    "Unibet betaalt wel 5,30, terwijl een eerlijke odds 5,01 zou zijn. Daardoor is de x-factor +5,8%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Dit is een risicobet. De kans dat Rayo Vallecano wint is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 20%: zo'n 1 op 5 keer.",
+    "Unibet betaalt wel 5,30, terwijl een eerlijke odds 5,06 zou zijn. Daardoor is de x-factor +4,7%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €53,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "2de9daab886f1298c62e23c7439b5a81|away",
-   "match_id": "2de9daab886f1298c62e23c7439b5a81",
-   "league": "Champions League",
-   "kickoff": "2026-12-09T20:00:00Z",
-   "match": "VfB Stuttgart – Lille",
+   "key": "5f1e91629baa58dae637cf7083427401|home",
+   "match_id": "5f1e91629baa58dae637cf7083427401",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-13T16:30:00Z",
+   "match": "TSG Hoffenheim – Bayern Munich",
+   "outcome": "home",
+   "pick": "TSG Hoffenheim",
+   "odds": 4.7,
+   "best_odds": 4.62,
+   "p": 0.2214,
+   "p_market": 0.2214,
+   "ev": 0.0405,
+   "ev_market": 0.0405,
+   "score": 5.7,
+   "category": "risky",
+   "parts": [
+    [
+     "X-factor (value)",
+     3.4
+    ],
+    [
+     "Betrouwbaarheid analyse",
+     9.6
+    ],
+    [
+     "Odds-achterstand Unibet",
+     6.8
+    ],
+    [
+     "Nieuws bevestigd",
+     4.0
+    ]
+   ],
+   "steps": [
+    {
+     "label": "Unibet-odds 4,70",
+     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
+     "val": "21,3%"
+    },
+    {
+     "label": "Marktconsensus",
+     "note": "19 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "22,1%"
+    },
+    {
+     "label": "Eigen kans",
+     "note": "Na alle correcties (begrensd)",
+     "val": "22,1%",
+     "final": true
+    }
+   ],
+   "promo": null,
+   "p_elo": null,
+   "fair_odds": 4.52,
+   "kelly": 0.011,
+   "community": [],
+   "why": [
+    "Dit is een risicobet. De kans dat TSG Hoffenheim wint is volgens 19 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 22%: zo'n 1 op 5 keer.",
+    "Unibet betaalt wel 4,70, terwijl een eerlijke odds 4,52 zou zijn. Daardoor is de x-factor +4,1%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Je verliest de meeste van deze bets. Met €10 krijg je €47,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+   ]
+  },
+  {
+   "key": "4ca33aecfb8b326b3972b8d72f3ee179|away",
+   "match_id": "4ca33aecfb8b326b3972b8d72f3ee179",
+   "league": "Premier League",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "match": "Brighton and Hove Albion – Everton",
    "outcome": "away",
-   "pick": "Lille",
-   "odds": 3.55,
-   "best_odds": 3.55,
-   "p": 0.2916,
-   "p_market": 0.2916,
-   "ev": 0.0353,
-   "ev_market": 0.0353,
+   "pick": "Everton",
+   "odds": 5.2,
+   "best_odds": 5.1,
+   "p": 0.1993,
+   "p_market": 0.1993,
+   "ev": 0.0366,
+   "ev_market": 0.0366,
    "score": 5.5,
    "category": "risky",
    "parts": [
     [
      "X-factor (value)",
-     2.9
+     3.0
     ],
     [
      "Betrouwbaarheid analyse",
@@ -2759,7 +1996,7 @@
     ],
     [
      "Odds-achterstand Unibet",
-     5.9
+     6.1
     ],
     [
      "Nieuws bevestigd",
@@ -2768,126 +2005,62 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 3,55",
+     "label": "Unibet-odds 5,20",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "28,2%"
+     "val": "19,2%"
     },
     {
      "label": "Marktconsensus",
-     "note": "20 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "29,2%"
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "19,9%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "29,2%",
+     "val": "19,9%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 3.43,
-   "kelly": 0.0138,
+   "fair_odds": 5.02,
+   "kelly": 0.0087,
    "community": [],
    "why": [
-    "Dit is een risicobet. De kans dat Lille wint is volgens 20 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 29%: zo'n 1 op 3 keer.",
-    "Unibet betaalt wel 3,55, terwijl een eerlijke odds 3,43 zou zijn. Daardoor is de x-factor +3,5%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
-    "Je verliest de meeste van deze bets. Met €10 krijg je €35,50 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Uitslag woensdag: Stuttgart 0-1 Lille. Stuttgart speelt zaterdag thuis tegen Union Berlin."
-   ]
-  },
-  {
-   "key": "7a3ee787c3b9e721e3198a75f1c73f6c|home",
-   "match_id": "7a3ee787c3b9e721e3198a75f1c73f6c",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "Jagiellonia Białystok – Crystal Palace",
-   "outcome": "home",
-   "pick": "Jagiellonia Białystok",
-   "odds": 5.0,
-   "best_odds": 4.82,
-   "p": 0.2078,
-   "p_market": 0.2078,
-   "ev": 0.0388,
-   "ev_market": 0.0388,
-   "score": 5.4,
-   "category": "risky",
-   "parts": [
-    [
-     "X-factor (value)",
-     3.2
-    ],
-    [
-     "Betrouwbaarheid analyse",
-     8.8
-    ],
-    [
-     "Odds-achterstand Unibet",
-     6.5
-    ],
-    [
-     "Nieuws bevestigd",
-     4.0
-    ]
-   ],
-   "steps": [
-    {
-     "label": "Unibet-odds 5,00",
-     "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "20,0%"
-    },
-    {
-     "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "20,8%"
-    },
-    {
-     "label": "Eigen kans",
-     "note": "Na alle correcties (begrensd)",
-     "val": "20,8%",
-     "final": true
-    }
-   ],
-   "promo": null,
-   "p_elo": null,
-   "fair_odds": 4.81,
-   "kelly": 0.0097,
-   "community": [],
-   "why": [
-    "Dit is een risicobet. De kans dat Jagiellonia Białystok wint is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 21%: zo'n 1 op 5 keer.",
-    "Unibet betaalt wel 5,00, terwijl een eerlijke odds 4,81 zou zijn. Daardoor is de x-factor +3,9%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
-    "Je verliest de meeste van deze bets. Met €10 krijg je €50,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
+    "Dit is een risicobet. De kans dat Everton wint is volgens 21 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 20%: zo'n 1 op 5 keer.",
+    "Unibet betaalt wel 5,20, terwijl een eerlijke odds 5,02 zou zijn. Daardoor is de x-factor +3,7%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Je verliest de meeste van deze bets. Met €10 krijg je €52,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "2e5ea90c709ce99730ba75eede871274|away",
-   "match_id": "2e5ea90c709ce99730ba75eede871274",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "Marseille – Celta Vigo",
-   "outcome": "away",
-   "pick": "Celta Vigo",
-   "odds": 3.1,
-   "best_odds": 2.96,
-   "p": 0.3336,
-   "p_market": 0.3336,
-   "ev": 0.0341,
-   "ev_market": 0.0341,
+   "key": "df7807df6be2c01cc46b590122c1cd7c|draw",
+   "match_id": "df7807df6be2c01cc46b590122c1cd7c",
+   "league": "Premier League",
+   "kickoff": "2026-12-13T16:30:00Z",
+   "match": "Coventry City – Aston Villa",
+   "outcome": "draw",
+   "pick": "Gelijkspel",
+   "odds": 3.85,
+   "best_odds": 3.75,
+   "p": 0.2676,
+   "p_market": 0.2676,
+   "ev": 0.0302,
+   "ev_market": 0.0302,
    "score": 5.1,
    "category": "risky",
    "parts": [
     [
      "X-factor (value)",
-     2.8
+     2.5
     ],
     [
      "Betrouwbaarheid analyse",
-     8.8
+     10
     ],
     [
      "Odds-achterstand Unibet",
-     5.7
+     5.0
     ],
     [
      "Nieuws bevestigd",
@@ -2896,54 +2069,54 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 3,10",
+     "label": "Unibet-odds 3,85",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "32,3%"
+     "val": "26,0%"
     },
     {
      "label": "Marktconsensus",
-     "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "33,4%"
+     "note": "21 bookmakers, marge eruit, incl. Pinnacle",
+     "val": "26,8%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "33,4%",
+     "val": "26,8%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 3.0,
-   "kelly": 0.0163,
+   "fair_odds": 3.74,
+   "kelly": 0.0106,
    "community": [],
    "why": [
-    "Dit is een risicobet. De kans dat Celta Vigo wint is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 33%: zo'n 1 op 3 keer.",
-    "Unibet betaalt wel 3,10, terwijl een eerlijke odds 3,00 zou zijn. Daardoor is de x-factor +3,4%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
-    "Je verliest de meeste van deze bets. Met €10 krijg je €31,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
+    "Dit is een risicobet. De kans dat het gelijk eindigt is volgens 21 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 27%: zo'n 1 op 4 keer.",
+    "Unibet betaalt wel 3,85, terwijl een eerlijke odds 3,74 zou zijn. Daardoor is de x-factor +3,0%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Je verliest de meeste van deze bets. Met €10 krijg je €38,50 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
-   "key": "edbdd61fe8779811320eb3fccbaa7c04|draw",
-   "match_id": "edbdd61fe8779811320eb3fccbaa7c04",
-   "league": "Europa League",
-   "kickoff": "2026-12-10T17:45:00Z",
-   "match": "FC Ararat-Armenia – NEC Nijmegen",
-   "outcome": "draw",
-   "pick": "Gelijkspel",
-   "odds": 5.8,
-   "best_odds": 5.68,
-   "p": 0.1779,
-   "p_market": 0.1779,
-   "ev": 0.0319,
-   "ev_market": 0.0319,
+   "key": "47bfe91f9fbf172b58a05ba2416f2f32|home",
+   "match_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "league": "LaLiga",
+   "kickoff": "2026-12-11T20:00:00Z",
+   "match": "Elche CF – Sevilla",
+   "outcome": "home",
+   "pick": "Elche CF",
+   "odds": 4.25,
+   "best_odds": 4.1,
+   "p": 0.2426,
+   "p_market": 0.2426,
+   "ev": 0.0309,
+   "ev_market": 0.0309,
    "score": 4.9,
    "category": "risky",
    "parts": [
     [
      "X-factor (value)",
-     2.7
+     2.6
     ],
     [
      "Betrouwbaarheid analyse",
@@ -2951,7 +2124,7 @@
     ],
     [
      "Odds-achterstand Unibet",
-     5.3
+     5.1
     ],
     [
      "Nieuws bevestigd",
@@ -2960,31 +2133,31 @@
    ],
    "steps": [
     {
-     "label": "Unibet-odds 5,80",
+     "label": "Unibet-odds 4,25",
      "note": "Bron: Unibet (NL) (zelfde platform als unibet.be)",
-     "val": "17,2%"
+     "val": "23,5%"
     },
     {
      "label": "Marktconsensus",
      "note": "17 bookmakers, marge eruit, incl. Pinnacle",
-     "val": "17,8%"
+     "val": "24,3%"
     },
     {
      "label": "Eigen kans",
      "note": "Na alle correcties (begrensd)",
-     "val": "17,8%",
+     "val": "24,3%",
      "final": true
     }
    ],
    "promo": null,
    "p_elo": null,
-   "fair_odds": 5.62,
-   "kelly": 0.0066,
+   "fair_odds": 4.12,
+   "kelly": 0.0095,
    "community": [],
    "why": [
-    "Dit is een risicobet. De kans dat het gelijk eindigt is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 18%: zo'n 1 op 6 keer.",
-    "Unibet betaalt wel 5,80, terwijl een eerlijke odds 5,62 zou zijn. Daardoor is de x-factor +3,2%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
-    "Je verliest de meeste van deze bets. Met €10 krijg je €58,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
+    "Dit is een risicobet. De kans dat Elche CF wint is volgens 17 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 24%: zo'n 1 op 4 keer.",
+    "Unibet betaalt wel 4,25, terwijl een eerlijke odds 4,12 zou zijn. Daardoor is de x-factor +3,1%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
+    "Je verliest de meeste van deze bets. Met €10 krijg je €42,50 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   }
@@ -2993,155 +2166,11 @@
   {
    "legs": [
     {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    }
-   ],
-   "n": 2,
-   "odds": 1.35,
-   "odds_boosted": null,
-   "boost_name": null,
-   "p": 0.7073,
-   "ev": -0.0484,
-   "label": "Zekerste 2-combi",
-   "kind": "safe",
-   "why": [
-    "Deze combi wint als alle 2 selecties lukken. De kans daarop is ongeveer 71%: zo'n 7 op 10 keer.",
-    "De gecombineerde odds zijn 1,35. Een eerlijke odds voor deze kans zou 1,41 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 4,8% van je inzet.",
-    "Zwakste schakel: Real Sociedad (84%). Met €10 krijg je €13,45 terug als alles lukt."
-   ]
-  },
-  {
-   "legs": [
-    {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
      "match": "Real Madrid – CA Osasuna",
      "pick": "Real Madrid",
      "odds": 1.15,
      "key": "b0e098cb07f4916a905fbc0863b15492|home",
-     "p": 0.8287,
-     "kickoff": "2026-12-13T20:00:00Z",
-     "league": "LaLiga"
-    }
-   ],
-   "n": 3,
-   "odds": 1.55,
-   "odds_boosted": null,
-   "boost_name": null,
-   "p": 0.5861,
-   "ev": -0.0931,
-   "label": "Zekerste 3-combi",
-   "kind": "safe",
-   "why": [
-    "Deze combi wint als alle 3 selecties lukken. De kans daarop is ongeveer 59%: zo'n 6 op 10 keer.",
-    "De gecombineerde odds zijn 1,55. Een eerlijke odds voor deze kans zou 1,71 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 9,3% van je inzet.",
-    "Zwakste schakel: Real Madrid (83%). Met €10 krijg je €15,47 terug als alles lukt."
-   ]
-  },
-  {
-   "legs": [
-    {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Real Betis – Real Racing Club de Santander",
-     "pick": "Real Betis",
-     "odds": 1.4,
-     "key": "52a005e23716872fc40b6471bdfcc80f|home",
-     "p": 0.6912,
-     "kickoff": "2026-12-12T20:00:00Z",
-     "league": "LaLiga"
-    }
-   ],
-   "n": 3,
-   "odds": 1.88,
-   "odds_boosted": null,
-   "boost_name": null,
-   "p": 0.4889,
-   "ev": -0.0791,
-   "label": "Beste prijs 3-combi",
-   "kind": "value",
-   "why": [
-    "Deze combi wint als alle 3 selecties lukken. De kans daarop is ongeveer 49%: zo'n 5 op 10 keer.",
-    "De gecombineerde odds zijn 1,88. Een eerlijke odds voor deze kans zou 2,05 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 7,9% van je inzet.",
-    "Zwakste schakel: Real Betis (69%). Met €10 krijg je €18,84 terug als alles lukt."
-   ]
-  },
-  {
-   "legs": [
-    {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Real Madrid – CA Osasuna",
-     "pick": "Real Madrid",
-     "odds": 1.15,
-     "key": "b0e098cb07f4916a905fbc0863b15492|home",
-     "p": 0.8287,
+     "p": 0.8381,
      "kickoff": "2026-12-13T20:00:00Z",
      "league": "LaLiga"
     },
@@ -3150,106 +2179,70 @@
      "pick": "Club Brugge",
      "odds": 1.2,
      "key": "71e8d55ba1d608a285e814bdff609a12|home",
-     "p": 0.7868,
+     "p": 0.7853,
      "kickoff": "2026-12-13T15:00:00Z",
      "league": "Jupiler Pro League"
     }
    ],
-   "n": 4,
-   "odds": 1.86,
+   "n": 2,
+   "odds": 1.38,
    "odds_boosted": null,
    "boost_name": null,
-   "p": 0.4612,
-   "ev": -0.1437,
-   "label": "Zekerste 4-combi",
+   "p": 0.6582,
+   "ev": -0.0917,
+   "label": "Zekerste 2-combi",
    "kind": "safe",
    "why": [
-    "Deze combi wint als alle 4 selecties lukken. De kans daarop is ongeveer 46%: zo'n 5 op 10 keer.",
-    "De gecombineerde odds zijn 1,86. Een eerlijke odds voor deze kans zou 2,17 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 14,4% van je inzet.",
-    "Zwakste schakel: Club Brugge (79%). Met €10 krijg je €18,57 terug als alles lukt."
+    "Deze combi wint als alle 2 selecties lukken. De kans daarop is ongeveer 66%: zo'n 7 op 10 keer.",
+    "De gecombineerde odds zijn 1,38. Een eerlijke odds voor deze kans zou 1,52 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 9,2% van je inzet.",
+    "Zwakste schakel: Club Brugge (79%). Met €10 krijg je €13,80 terug als alles lukt."
    ]
   },
   {
    "legs": [
-    {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Real Betis – Real Racing Club de Santander",
-     "pick": "Real Betis",
-     "odds": 1.4,
-     "key": "52a005e23716872fc40b6471bdfcc80f|home",
-     "p": 0.6912,
-     "kickoff": "2026-12-12T20:00:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "AZ Alkmaar – SK Sturm Graz",
-     "pick": "AZ Alkmaar",
-     "odds": 1.42,
-     "key": "29b7977e60b22e9a6f53559a55d5c4e9|home",
-     "p": 0.6802,
-     "kickoff": "2026-12-10T17:45:00Z",
-     "league": "Europa League"
-    }
-   ],
-   "n": 4,
-   "odds": 2.67,
-   "odds_boosted": null,
-   "boost_name": null,
-   "p": 0.3325,
-   "ev": -0.1105,
-   "label": "Beste prijs 4-combi",
-   "kind": "value",
-   "why": [
-    "Deze combi wint als alle 4 selecties lukken. De kans daarop is ongeveer 33%: zo'n 3 op 10 keer.",
-    "De gecombineerde odds zijn 2,67. Een eerlijke odds voor deze kans zou 3,01 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 11,1% van je inzet.",
-    "Zwakste schakel: AZ Alkmaar (68%). Met €10 krijg je €26,75 terug als alles lukt."
-   ]
-  },
-  {
-   "legs": [
-    {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
     {
      "match": "Real Madrid – CA Osasuna",
      "pick": "Real Madrid",
      "odds": 1.15,
      "key": "b0e098cb07f4916a905fbc0863b15492|home",
-     "p": 0.8287,
+     "p": 0.8381,
+     "kickoff": "2026-12-13T20:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Borussia Dortmund – Augsburg",
+     "pick": "Borussia Dortmund",
+     "odds": 1.56,
+     "key": "d8cb57580af2597eaa8fff65dce6c22f|home",
+     "p": 0.62,
+     "kickoff": "2026-12-12T14:30:00Z",
+     "league": "Bundesliga"
+    }
+   ],
+   "n": 2,
+   "odds": 1.79,
+   "odds_boosted": null,
+   "boost_name": null,
+   "p": 0.5196,
+   "ev": -0.0678,
+   "label": "Beste prijs 2-combi",
+   "kind": "value",
+   "why": [
+    "Deze combi wint als alle 2 selecties lukken. De kans daarop is ongeveer 52%: zo'n 5 op 10 keer.",
+    "De gecombineerde odds zijn 1,79. Een eerlijke odds voor deze kans zou 1,92 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 6,8% van je inzet.",
+    "Zwakste schakel: Borussia Dortmund (62%). Met €10 krijg je €17,94 terug als alles lukt."
+   ]
+  },
+  {
+   "legs": [
+    {
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
+     "odds": 1.15,
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8381,
      "kickoff": "2026-12-13T20:00:00Z",
      "league": "LaLiga"
     },
@@ -3258,7 +2251,7 @@
      "pick": "Club Brugge",
      "odds": 1.2,
      "key": "71e8d55ba1d608a285e814bdff609a12|home",
-     "p": 0.7868,
+     "p": 0.7853,
      "kickoff": "2026-12-13T15:00:00Z",
      "league": "Jupiler Pro League"
     },
@@ -3267,115 +2260,313 @@
      "pick": "Inter Milan",
      "odds": 1.24,
      "key": "a58eaac8980a07528ed33f8cca1c581b|home",
-     "p": 0.7728,
+     "p": 0.7734,
      "kickoff": "2026-12-13T14:00:00Z",
      "league": "Serie A"
     }
    ],
-   "n": 5,
-   "odds": 2.3,
+   "n": 3,
+   "odds": 1.71,
    "odds_boosted": null,
    "boost_name": null,
-   "p": 0.3564,
-   "ev": -0.1795,
-   "label": "Zekerste 5-combi",
+   "p": 0.509,
+   "ev": -0.129,
+   "label": "Zekerste 3-combi",
    "kind": "safe",
    "why": [
-    "Deze combi wint als alle 5 selecties lukken. De kans daarop is ongeveer 36%: zo'n 4 op 10 keer.",
-    "De gecombineerde odds zijn 2,30. Een eerlijke odds voor deze kans zou 2,81 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 17,9% van je inzet.",
-    "Zwakste schakel: Inter Milan (77%). Met €10 krijg je €23,02 terug als alles lukt."
+    "Deze combi wint als alle 3 selecties lukken. De kans daarop is ongeveer 51%: zo'n 5 op 10 keer.",
+    "De gecombineerde odds zijn 1,71. Een eerlijke odds voor deze kans zou 1,96 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 12,9% van je inzet.",
+    "Zwakste schakel: Inter Milan (77%). Met €10 krijg je €17,11 terug als alles lukt."
    ]
   },
   {
    "legs": [
     {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
      "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8381,
+     "kickoff": "2026-12-13T20:00:00Z",
      "league": "LaLiga"
     },
     {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Hapoel Be'er Sheva – Juventus",
-     "pick": "Juventus",
-     "odds": 1.28,
-     "key": "0a39ca511dc2a00eddcfdbdef9235655|away",
-     "p": 0.7523,
-     "kickoff": "2026-12-10T17:45:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Real Betis – Real Racing Club de Santander",
-     "pick": "Real Betis",
-     "odds": 1.4,
-     "key": "52a005e23716872fc40b6471bdfcc80f|home",
-     "p": 0.6912,
-     "kickoff": "2026-12-12T20:00:00Z",
+     "match": "Atlético Madrid – Valencia",
+     "pick": "Atlético Madrid",
+     "odds": 1.33,
+     "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
+     "p": 0.7216,
+     "kickoff": "2026-12-13T13:00:00Z",
      "league": "LaLiga"
     },
     {
-     "match": "AZ Alkmaar – SK Sturm Graz",
-     "pick": "AZ Alkmaar",
-     "odds": 1.42,
-     "key": "29b7977e60b22e9a6f53559a55d5c4e9|home",
-     "p": 0.6802,
-     "kickoff": "2026-12-10T17:45:00Z",
-     "league": "Europa League"
+     "match": "Borussia Dortmund – Augsburg",
+     "pick": "Borussia Dortmund",
+     "odds": 1.56,
+     "key": "d8cb57580af2597eaa8fff65dce6c22f|home",
+     "p": 0.62,
+     "kickoff": "2026-12-12T14:30:00Z",
+     "league": "Bundesliga"
+    }
+   ],
+   "n": 3,
+   "odds": 2.39,
+   "odds_boosted": null,
+   "boost_name": null,
+   "p": 0.375,
+   "ev": -0.1053,
+   "label": "Beste prijs 3-combi",
+   "kind": "value",
+   "why": [
+    "Deze combi wint als alle 3 selecties lukken. De kans daarop is ongeveer 37%: zo'n 4 op 10 keer.",
+    "De gecombineerde odds zijn 2,39. Een eerlijke odds voor deze kans zou 2,67 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 10,5% van je inzet.",
+    "Zwakste schakel: Borussia Dortmund (62%). Met €10 krijg je €23,86 terug als alles lukt."
+   ]
+  },
+  {
+   "legs": [
+    {
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
+     "odds": 1.15,
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8381,
+     "kickoff": "2026-12-13T20:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Club Brugge – Westerlo",
+     "pick": "Club Brugge",
+     "odds": 1.2,
+     "key": "71e8d55ba1d608a285e814bdff609a12|home",
+     "p": 0.7853,
+     "kickoff": "2026-12-13T15:00:00Z",
+     "league": "Jupiler Pro League"
+    },
+    {
+     "match": "Inter Milan – Torino",
+     "pick": "Inter Milan",
+     "odds": 1.24,
+     "key": "a58eaac8980a07528ed33f8cca1c581b|home",
+     "p": 0.7734,
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Serie A"
+    },
+    {
+     "match": "Atlético Madrid – Valencia",
+     "pick": "Atlético Madrid",
+     "odds": 1.33,
+     "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
+     "p": 0.7216,
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "LaLiga"
+    }
+   ],
+   "n": 4,
+   "odds": 2.28,
+   "odds_boosted": null,
+   "boost_name": null,
+   "p": 0.3673,
+   "ev": -0.164,
+   "label": "Zekerste 4-combi",
+   "kind": "safe",
+   "why": [
+    "Deze combi wint als alle 4 selecties lukken. De kans daarop is ongeveer 37%: zo'n 4 op 10 keer.",
+    "De gecombineerde odds zijn 2,28. Een eerlijke odds voor deze kans zou 2,72 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 16,4% van je inzet.",
+    "Zwakste schakel: Atlético Madrid (72%). Met €10 krijg je €22,76 terug als alles lukt."
+   ]
+  },
+  {
+   "legs": [
+    {
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
+     "odds": 1.15,
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8381,
+     "kickoff": "2026-12-13T20:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Inter Milan – Torino",
+     "pick": "Inter Milan",
+     "odds": 1.24,
+     "key": "a58eaac8980a07528ed33f8cca1c581b|home",
+     "p": 0.7734,
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Serie A"
+    },
+    {
+     "match": "Atlético Madrid – Valencia",
+     "pick": "Atlético Madrid",
+     "odds": 1.33,
+     "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
+     "p": 0.7216,
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Borussia Dortmund – Augsburg",
+     "pick": "Borussia Dortmund",
+     "odds": 1.56,
+     "key": "d8cb57580af2597eaa8fff65dce6c22f|home",
+     "p": 0.62,
+     "kickoff": "2026-12-12T14:30:00Z",
+     "league": "Bundesliga"
+    }
+   ],
+   "n": 4,
+   "odds": 2.96,
+   "odds_boosted": null,
+   "boost_name": null,
+   "p": 0.29,
+   "ev": -0.142,
+   "label": "Beste prijs 4-combi",
+   "kind": "value",
+   "why": [
+    "Deze combi wint als alle 4 selecties lukken. De kans daarop is ongeveer 29%: zo'n 3 op 10 keer.",
+    "De gecombineerde odds zijn 2,96. Een eerlijke odds voor deze kans zou 3,45 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 14,2% van je inzet.",
+    "Zwakste schakel: Borussia Dortmund (62%). Met €10 krijg je €29,59 terug als alles lukt."
+   ]
+  },
+  {
+   "legs": [
+    {
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
+     "odds": 1.15,
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8381,
+     "kickoff": "2026-12-13T20:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Club Brugge – Westerlo",
+     "pick": "Club Brugge",
+     "odds": 1.2,
+     "key": "71e8d55ba1d608a285e814bdff609a12|home",
+     "p": 0.7853,
+     "kickoff": "2026-12-13T15:00:00Z",
+     "league": "Jupiler Pro League"
+    },
+    {
+     "match": "Inter Milan – Torino",
+     "pick": "Inter Milan",
+     "odds": 1.24,
+     "key": "a58eaac8980a07528ed33f8cca1c581b|home",
+     "p": 0.7734,
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Serie A"
+    },
+    {
+     "match": "Atlético Madrid – Valencia",
+     "pick": "Atlético Madrid",
+     "odds": 1.33,
+     "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
+     "p": 0.7216,
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Ajax – SC Cambuur",
+     "pick": "Ajax",
+     "odds": 1.33,
+     "key": "0fd25d85589a571a7fa15bd76f9f6c2a|home",
+     "p": 0.699,
+     "kickoff": "2026-12-13T19:00:00Z",
+     "league": "Eredivisie"
     }
    ],
    "n": 5,
-   "odds": 3.42,
+   "odds": 3.03,
    "odds_boosted": null,
    "boost_name": null,
-   "p": 0.2502,
-   "ev": -0.1435,
+   "p": 0.2567,
+   "ev": -0.2228,
+   "label": "Zekerste 5-combi",
+   "kind": "safe",
+   "why": [
+    "Deze combi wint als alle 5 selecties lukken. De kans daarop is ongeveer 26%: zo'n 3 op 10 keer.",
+    "De gecombineerde odds zijn 3,03. Een eerlijke odds voor deze kans zou 3,89 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 22,3% van je inzet.",
+    "Zwakste schakel: Ajax (70%). Met €10 krijg je €30,27 terug als alles lukt."
+   ]
+  },
+  {
+   "legs": [
+    {
+     "match": "Real Madrid – CA Osasuna",
+     "pick": "Real Madrid",
+     "odds": 1.15,
+     "key": "b0e098cb07f4916a905fbc0863b15492|home",
+     "p": 0.8381,
+     "kickoff": "2026-12-13T20:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Club Brugge – Westerlo",
+     "pick": "Club Brugge",
+     "odds": 1.2,
+     "key": "71e8d55ba1d608a285e814bdff609a12|home",
+     "p": 0.7853,
+     "kickoff": "2026-12-13T15:00:00Z",
+     "league": "Jupiler Pro League"
+    },
+    {
+     "match": "Inter Milan – Torino",
+     "pick": "Inter Milan",
+     "odds": 1.24,
+     "key": "a58eaac8980a07528ed33f8cca1c581b|home",
+     "p": 0.7734,
+     "kickoff": "2026-12-13T14:00:00Z",
+     "league": "Serie A"
+    },
+    {
+     "match": "Atlético Madrid – Valencia",
+     "pick": "Atlético Madrid",
+     "odds": 1.33,
+     "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
+     "p": 0.7216,
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "VfB Stuttgart – Union Berlin",
+     "pick": "VfB Stuttgart",
+     "odds": 1.36,
+     "key": "86f732609723b7b8d7aceda97a57073f|home",
+     "p": 0.6841,
+     "kickoff": "2026-12-12T14:30:00Z",
+     "league": "Bundesliga"
+    }
+   ],
+   "n": 5,
+   "odds": 3.1,
+   "odds_boosted": null,
+   "boost_name": null,
+   "p": 0.2513,
+   "ev": -0.2222,
    "label": "Beste prijs 5-combi",
    "kind": "value",
    "why": [
     "Deze combi wint als alle 5 selecties lukken. De kans daarop is ongeveer 25%: zo'n 3 op 10 keer.",
-    "De gecombineerde odds zijn 3,42. Een eerlijke odds voor deze kans zou 4,00 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 14,3% van je inzet.",
-    "Zwakste schakel: AZ Alkmaar (68%). Met €10 krijg je €34,24 terug als alles lukt."
+    "De gecombineerde odds zijn 3,10. Een eerlijke odds voor deze kans zou 3,98 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 22,2% van je inzet.",
+    "Zwakste schakel: VfB Stuttgart (68%). Met €10 krijg je €30,95 terug als alles lukt."
    ]
   },
   {
    "legs": [
     {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
      "match": "Real Madrid – CA Osasuna",
      "pick": "Real Madrid",
      "odds": 1.15,
      "key": "b0e098cb07f4916a905fbc0863b15492|home",
-     "p": 0.8287,
+     "p": 0.8381,
      "kickoff": "2026-12-13T20:00:00Z",
      "league": "LaLiga"
     },
@@ -3384,7 +2575,7 @@
      "pick": "Club Brugge",
      "odds": 1.2,
      "key": "71e8d55ba1d608a285e814bdff609a12|home",
-     "p": 0.7868,
+     "p": 0.7853,
      "kickoff": "2026-12-13T15:00:00Z",
      "league": "Jupiler Pro League"
     },
@@ -3393,105 +2584,51 @@
      "pick": "Inter Milan",
      "odds": 1.24,
      "key": "a58eaac8980a07528ed33f8cca1c581b|home",
-     "p": 0.7728,
+     "p": 0.7734,
      "kickoff": "2026-12-13T14:00:00Z",
      "league": "Serie A"
     },
     {
-     "match": "Bournemouth – Viktoria Plzeň",
-     "pick": "Bournemouth",
-     "odds": 1.24,
-     "key": "d62405187df08a62c8248b1e99618f92|home",
-     "p": 0.7664,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
+     "match": "Atlético Madrid – Valencia",
+     "pick": "Atlético Madrid",
+     "odds": 1.33,
+     "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
+     "p": 0.7216,
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "LaLiga"
+    },
+    {
+     "match": "Ajax – SC Cambuur",
+     "pick": "Ajax",
+     "odds": 1.33,
+     "key": "0fd25d85589a571a7fa15bd76f9f6c2a|home",
+     "p": 0.699,
+     "kickoff": "2026-12-13T19:00:00Z",
+     "league": "Eredivisie"
+    },
+    {
+     "match": "VfB Stuttgart – Union Berlin",
+     "pick": "VfB Stuttgart",
+     "odds": 1.36,
+     "key": "86f732609723b7b8d7aceda97a57073f|home",
+     "p": 0.6841,
+     "kickoff": "2026-12-12T14:30:00Z",
+     "league": "Bundesliga"
     }
    ],
    "n": 6,
-   "odds": 2.86,
+   "odds": 4.12,
    "odds_boosted": null,
    "boost_name": null,
-   "p": 0.2731,
-   "ev": -0.2202,
+   "p": 0.1756,
+   "ev": -0.2769,
    "label": "Zekerste 6-combi",
    "kind": "safe",
    "why": [
-    "Deze combi wint als alle 6 selecties lukken. De kans daarop is ongeveer 27%: zo'n 3 op 10 keer.",
-    "De gecombineerde odds zijn 2,86. Een eerlijke odds voor deze kans zou 3,66 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 22,0% van je inzet.",
-    "Zwakste schakel: Bournemouth (77%). Met €10 krijg je €28,55 terug als alles lukt."
-   ]
-  },
-  {
-   "legs": [
-    {
-     "match": "Málaga – Barcelona",
-     "pick": "Barcelona",
-     "odds": 1.15,
-     "key": "a0779dbc294bff027431b9ab20c1ef45|away",
-     "p": 0.8441,
-     "kickoff": "2026-12-12T17:30:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Real Sociedad – Torreense",
-     "pick": "Real Sociedad",
-     "odds": 1.17,
-     "key": "e0e928315b7daa85f25d40219a120598|home",
-     "p": 0.8379,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Real Madrid – CA Osasuna",
-     "pick": "Real Madrid",
-     "odds": 1.15,
-     "key": "b0e098cb07f4916a905fbc0863b15492|home",
-     "p": 0.8287,
-     "kickoff": "2026-12-13T20:00:00Z",
-     "league": "LaLiga"
-    },
-    {
-     "match": "Inter Milan – Torino",
-     "pick": "Inter Milan",
-     "odds": 1.24,
-     "key": "a58eaac8980a07528ed33f8cca1c581b|home",
-     "p": 0.7728,
-     "kickoff": "2026-12-13T14:00:00Z",
-     "league": "Serie A"
-    },
-    {
-     "match": "Bournemouth – Viktoria Plzeň",
-     "pick": "Bournemouth",
-     "odds": 1.24,
-     "key": "d62405187df08a62c8248b1e99618f92|home",
-     "p": 0.7664,
-     "kickoff": "2026-12-10T20:00:00Z",
-     "league": "Europa League"
-    },
-    {
-     "match": "Hapoel Be'er Sheva – Juventus",
-     "pick": "Juventus",
-     "odds": 1.28,
-     "key": "0a39ca511dc2a00eddcfdbdef9235655|away",
-     "p": 0.7523,
-     "kickoff": "2026-12-10T17:45:00Z",
-     "league": "Europa League"
-    }
-   ],
-   "n": 6,
-   "odds": 3.05,
-   "odds_boosted": null,
-   "boost_name": null,
-   "p": 0.2612,
-   "ev": -0.2047,
-   "label": "Beste prijs 6-combi",
-   "kind": "value",
-   "why": [
-    "Deze combi wint als alle 6 selecties lukken. De kans daarop is ongeveer 26%: zo'n 3 op 10 keer.",
-    "De gecombineerde odds zijn 3,05. Een eerlijke odds voor deze kans zou 3,83 zijn.",
-    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 20,5% van je inzet.",
-    "Zwakste schakel: Juventus (75%). Met €10 krijg je €30,45 terug als alles lukt."
+    "Deze combi wint als alle 6 selecties lukken. De kans daarop is ongeveer 18%: zo'n 2 op 10 keer.",
+    "De gecombineerde odds zijn 4,12. Een eerlijke odds voor deze kans zou 5,69 zijn.",
+    "Omdat Unibet op elke selectie een marge rekent, stapelt die zich op: op lange termijn kost deze combi ongeveer 27,7% van je inzet.",
+    "Zwakste schakel: VfB Stuttgart (68%). Met €10 krijg je €41,17 terug als alles lukt."
    ]
   }
  ],
@@ -3825,19 +2962,19 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 311,
+  "n": 319,
   "rows": [
    {
     "label": "0–30%",
-    "n": 95,
-    "pred": 0.2251,
-    "hit": 0.2526
+    "n": 97,
+    "pred": 0.2245,
+    "hit": 0.2474
    },
    {
     "label": "30–45%",
-    "n": 14,
-    "pred": 0.3316,
-    "hit": 0.2143
+    "n": 15,
+    "pred": 0.3317,
+    "hit": 0.2
    },
    {
     "label": "45–55%",
@@ -3847,15 +2984,15 @@
    },
    {
     "label": "55–65%",
-    "n": 108,
-    "pred": 0.5898,
-    "hit": 0.5926
+    "n": 111,
+    "pred": 0.5903,
+    "hit": 0.5856
    },
    {
     "label": "65–75%",
-    "n": 61,
-    "pred": 0.6933,
-    "hit": 0.6557
+    "n": 63,
+    "pred": 0.6936,
+    "hit": 0.6667
    },
    {
     "label": "75–85%",
@@ -3864,10 +3001,10 @@
     "hit": 0.75
    }
   ],
-  "clv": -0.0139,
-  "pred_avg": 0.5076,
-  "hit_avg": 0.4984,
-  "brier": 0.214
+  "clv": -0.0134,
+  "pred_avg": 0.5072,
+  "hit_avg": 0.4953,
+  "brier": 0.2123
  },
  "settings": {
   "min_value": 0.03,
