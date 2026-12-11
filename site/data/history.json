@@ -7302,13 +7302,15 @@
    "ev": -0.0293,
    "score": 5.4,
    "tipped_at": "2026-12-04T05:53:38Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.185,
-   "clv": -0.0294
+   "clv": -0.0294,
+   "result": "6-1",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "a6378d2226c38068085412dcfe6ed2c9|home",
@@ -7438,13 +7440,15 @@
    "ev": -0.048,
    "score": 4.5,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.305,
-   "clv": -0.0803
+   "clv": -0.0803,
+   "result": "2-3",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "d53edd76832cb10e01dc73412241d3f4|away",
@@ -7482,13 +7486,15 @@
    "ev": -0.0453,
    "score": 4.6,
    "tipped_at": "2026-12-07T16:55:04Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.193,
-   "clv": 0.0055
+   "clv": 0.0055,
+   "result": "3-2",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "6e75fd0183488ce2a880e4f6d750f38a|home",
@@ -7503,13 +7509,15 @@
    "ev": -0.044,
    "score": 3.5,
    "tipped_at": "2026-12-04T05:53:38Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.81,
-   "clv": -0.044
+   "clv": -0.044,
+   "result": "3-3",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "edbdd61fe8779811320eb3fccbaa7c04|away",
@@ -7547,7 +7555,7 @@
    "ev": -0.0533,
    "score": 3.4,
    "tipped_at": "2026-12-04T05:53:38Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
@@ -7562,7 +7570,9 @@
    "pick_stake": 10,
    "pick_at": "2026-12-10T06:43:10Z",
    "pick_reason": "Leverkusen won vier van de laatste vijf, heeft de beste verdediging van de EL-ligafase en mikt op de top acht; Besiktas mist topschutter Vlahovic en twee verdedigers. Eigen kans 64% × odds 1,54 = 0,98, net boven de drempel van 0,97 voor thuisfavorieten. Slechts €10 omdat Andrich en Terrier ontbreken en EL-favorieten tot nu slecht scoorden.",
-   "pick_auto": false
+   "pick_auto": false,
+   "result": "4-0",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "29b7977e60b22e9a6f53559a55d5c4e9|home",
@@ -7690,13 +7700,15 @@
    "ev": 0.036,
    "score": 5.0,
    "tipped_at": "2026-12-05T14:16:44Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 6.05,
-   "clv": -0.0908
+   "clv": -0.0908,
+   "result": "4-0",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "93deed2cc6f80d75270abbb13437c51c|away",
@@ -8286,13 +8298,15 @@
    "ev": 0.0353,
    "score": 5.2,
    "tipped_at": "2026-12-07T16:55:04Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.61,
-   "clv": 0.0665
+   "clv": 0.0665,
+   "result": "2-2",
+   "settled_at": "2026-12-11T06:48:30Z"
   },
   {
    "key": "b98705db1a69c7166527803c3fb333fb|away",
