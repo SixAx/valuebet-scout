@@ -7776,8 +7776,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 3.494,
-   "clv": 0.2164
+   "last_fair_odds": 3.501,
+   "clv": 0.2138
   },
   {
    "key": "6531f078db2bf0b53d3ea3c067f0ea9d|away",
@@ -7792,13 +7792,15 @@
    "ev": 0.06,
    "score": 7.1,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.96,
-   "clv": 0.1867
+   "clv": 0.1867,
+   "result": "0-0",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "2c8e89da011b4cea07b855999e1af51d|away",
@@ -7834,13 +7836,15 @@
    "ev": 0.0321,
    "score": 5.2,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.084,
-   "clv": 0.1802
+   "clv": 0.1802,
+   "result": "3-3",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "e14f8c52d44db0f33abb0c108145fb09|away",
@@ -7901,13 +7905,15 @@
    "ev": -0.0428,
    "score": 4.9,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.168,
-   "clv": 0.002
+   "clv": 0.002,
+   "result": "0-6",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "e3e887e9ac188830d5c0bdd0748355e7|home",
@@ -7927,8 +7933,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 2.843,
-   "clv": 0.1434
+   "last_fair_odds": 3.001,
+   "clv": 0.0829
   },
   {
    "key": "6bcb14fbbc5d27f1c5554eacb02fb46e|home",
@@ -7948,8 +7954,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.384,
-   "clv": -0.0387,
+   "last_fair_odds": 1.419,
+   "clv": -0.0625,
    "pick_odds": 1.33,
    "pick_p": 0.7228,
    "pick_ev": -0.0386,
@@ -7978,8 +7984,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.295,
-   "clv": -0.0426
+   "last_fair_odds": 1.298,
+   "clv": -0.0447
   },
   {
    "key": "8c0641fec0c62f210b271f1014121057|home",
@@ -7994,13 +8000,15 @@
    "ev": 0.0075,
    "score": 4.8,
    "tipped_at": "2026-12-07T16:55:04Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.741,
-   "clv": 0.0337
+   "clv": 0.0337,
+   "result": "3-0",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "52a005e23716872fc40b6471bdfcc80f|home",
@@ -8036,13 +8044,15 @@
    "ev": -0.0418,
    "score": 3.8,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.698,
-   "clv": -0.099
+   "clv": -0.099,
+   "result": "3-3",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "b98705db1a69c7166527803c3fb333fb|home",
@@ -8057,13 +8067,15 @@
    "ev": -0.0434,
    "score": 3.6,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.705,
-   "clv": -0.0321
+   "clv": -0.0321,
+   "result": "2-0",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "4ca33aecfb8b326b3972b8d72f3ee179|home",
@@ -8083,8 +8095,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.779,
-   "clv": -0.0163
+   "last_fair_odds": 1.785,
+   "clv": -0.0196
   },
   {
    "key": "8355d2b362515c39c6512b7ae68a9ee1|home",
@@ -8099,13 +8111,15 @@
    "ev": -0.056,
    "score": 3.5,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.511,
-   "clv": -0.0401
+   "clv": -0.0401,
+   "result": "2-0",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "d8cb57580af2597eaa8fff65dce6c22f|home",
@@ -8120,13 +8134,15 @@
    "ev": -0.0598,
    "score": 3.5,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.618,
-   "clv": -0.1164
+   "clv": -0.1164,
+   "result": "4-2",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "86f732609723b7b8d7aceda97a57073f|home",
@@ -8141,13 +8157,15 @@
    "ev": -0.0667,
    "score": 3.5,
    "tipped_at": "2026-12-06T14:21:22Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.487,
-   "clv": -0.1122
+   "clv": -0.1122,
+   "result": "2-1",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "2c8e89da011b4cea07b855999e1af51d|home",
@@ -8167,8 +8185,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.692,
-   "clv": -0.0838
+   "last_fair_odds": 1.689,
+   "clv": -0.0826
   },
   {
    "key": "2b8890e5bd604e0c0a81a306d2e26db5|home",
@@ -8230,8 +8248,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 4.84,
-   "clv": 0.157
+   "last_fair_odds": 4.843,
+   "clv": 0.1564
   },
   {
    "key": "5f1e91629baa58dae637cf7083427401|home",
@@ -8251,8 +8269,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 4.044,
-   "clv": 0.4343
+   "last_fair_odds": 3.945,
+   "clv": 0.4703
   },
   {
    "key": "3baadc83020fffc88db62884a1069b73|home",
@@ -8267,13 +8285,15 @@
    "ev": 0.0803,
    "score": 7.8,
    "tipped_at": "2026-12-09T18:53:36Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.906,
-   "clv": 0.0496
+   "clv": 0.0496,
+   "result": "4-1",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "8742d72bd33f03a724809542a766f7d4|draw",
@@ -8334,13 +8354,15 @@
    "ev": 0.0302,
    "score": 4.9,
    "tipped_at": "2026-12-07T16:55:04Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.241,
-   "clv": -0.0078
+   "clv": -0.0078,
+   "result": "2-0",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "934a2ba8a412b331d1802edeeda65293|home",
@@ -8355,13 +8377,15 @@
    "ev": -0.023,
    "score": 4.0,
    "tipped_at": "2026-12-10T20:48:16Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.778,
-   "clv": -0.016
+   "clv": -0.016,
+   "result": "1-0",
+   "settled_at": "2026-12-12T20:40:58Z"
   },
   {
    "key": "71e8d55ba1d608a285e814bdff609a12|home",
@@ -8381,8 +8405,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.272,
-   "clv": -0.0569
+   "last_fair_odds": 1.261,
+   "clv": -0.0486
   },
   {
    "key": "b3903b03cf419718be3c7cdb35cc803d|home",
@@ -8402,8 +8426,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.631,
-   "clv": -0.0187
+   "last_fair_odds": 1.629,
+   "clv": -0.0178
   },
   {
    "key": "0fd25d85589a571a7fa15bd76f9f6c2a|home",
@@ -8423,8 +8447,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.43,
-   "clv": -0.1326
+   "last_fair_odds": 1.417,
+   "clv": -0.1251
   },
   {
    "key": "ff430a02af6a0844b8c5c71d4aef6e46|away",
@@ -8444,8 +8468,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.506,
-   "clv": -0.0635
+   "last_fair_odds": 1.499,
+   "clv": -0.0597
   },
   {
    "key": "5f1e91629baa58dae637cf7083427401|away",
@@ -8465,8 +8489,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.884,
-   "clv": -0.2196
+   "last_fair_odds": 1.912,
+   "clv": -0.2312
   },
   {
    "key": "3d8e4e5f6b6a90c79e1e86e54903c972|home",
@@ -8486,8 +8510,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.724,
-   "clv": -0.1008
+   "last_fair_odds": 1.737,
+   "clv": -0.1078
   },
   {
    "key": "f6f4ca507cfce97686f1805091e6e4d2|away",
@@ -8507,8 +8531,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.668,
-   "clv": -0.0108
+   "last_fair_odds": 1.673,
+   "clv": -0.0138
   },
   {
    "key": "edbdd61fe8779811320eb3fccbaa7c04|draw",
@@ -8574,8 +8598,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.173,
-   "clv": -0.0199
+   "last_fair_odds": 1.172,
+   "clv": -0.0192
   },
   {
    "key": "69e8360e54f526b39c6a48eb5082592d|home",
@@ -8595,8 +8619,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.481,
-   "clv": -0.0546
+   "last_fair_odds": 1.479,
+   "clv": -0.0533
   },
   {
    "key": "7f1ccd681d614d7a917e569c494ef297|home",
@@ -8616,8 +8640,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.536,
-   "clv": -0.0821
+   "last_fair_odds": 1.529,
+   "clv": -0.0779
   },
   {
    "key": "2de9daab886f1298c62e23c7439b5a81|away",
@@ -8683,8 +8707,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 5.008,
-   "clv": 0.0384
+   "last_fair_odds": 4.985,
+   "clv": 0.0431
   },
   {
    "key": "df7807df6be2c01cc46b590122c1cd7c|draw",
@@ -8704,8 +8728,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 3.758,
-   "clv": 0.0245
+   "last_fair_odds": 3.779,
+   "clv": 0.0187
   },
   {
    "key": "47bfe91f9fbf172b58a05ba2416f2f32|home",
@@ -8739,17 +8763,17 @@
    "pick": "Willem II",
    "outcome": "away",
    "odds": 4.75,
-   "p": 0.2199,
-   "ev": 0.0444,
-   "score": 4.7,
-   "tipped_at": "2026-12-11T21:54:36Z",
+   "p": 0.2366,
+   "ev": 0.1239,
+   "score": 8.3,
+   "tipped_at": "2026-12-12T20:40:58Z",
    "status": "open",
-   "tracked": false,
+   "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 4.548,
-   "clv": 0.0445
+   "last_fair_odds": 4.227,
+   "clv": 0.1239
   },
   {
    "key": "026080c40e97796947786400a5843ec9|home",
@@ -8769,8 +8793,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.363,
-   "clv": -0.0463
+   "last_fair_odds": 1.362,
+   "clv": -0.0457
   },
   {
    "key": "2d1953b6e59e78fc4fa48b33501f0ed4|away",
@@ -8781,17 +8805,164 @@
    "pick": "Inter Milan",
    "outcome": "away",
    "odds": 1.3,
-   "p": 0.7294,
-   "ev": -0.0518,
+   "p": 0.7295,
+   "ev": -0.0517,
    "score": 4.0,
-   "tipped_at": "2026-12-11T21:54:36Z",
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": true,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.371,
+   "clv": -0.0516
+  },
+  {
+   "key": "592b678b0f51776333175cc4990ca4fd|away",
+   "match_id": "592b678b0f51776333175cc4990ca4fd",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "match": "FSV Mainz 05 – 1. FC Köln",
+   "pick": "1. FC Köln",
+   "outcome": "away",
+   "odds": 4.6,
+   "p": 0.2341,
+   "ev": 0.0767,
+   "score": 7.2,
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": true,
+   "category": "risky",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 4.272,
+   "clv": 0.0769
+  },
+  {
+   "key": "071f9e0e91b0a046d4ea64ceb0634310|home",
+   "match_id": "071f9e0e91b0a046d4ea64ceb0634310",
+   "league": "Premier League",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "match": "Manchester City – Hull City",
+   "pick": "Manchester City",
+   "outcome": "home",
+   "odds": 1.21,
+   "p": 0.7908,
+   "ev": -0.0431,
+   "score": 4.6,
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": true,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.265,
+   "clv": -0.0431
+  },
+  {
+   "key": "4e063d889e9d5d8bc623315204500961|home",
+   "match_id": "4e063d889e9d5d8bc623315204500961",
+   "league": "LaLiga",
+   "kickoff": "2026-12-19T13:00:00Z",
+   "match": "Sevilla – Real Racing Club de Santander",
+   "pick": "Sevilla",
+   "outcome": "home",
+   "odds": 1.53,
+   "p": 0.627,
+   "ev": -0.0406,
+   "score": 3.8,
+   "tipped_at": "2026-12-12T20:40:58Z",
    "status": "open",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.371,
-   "clv": -0.0518
+   "last_fair_odds": 1.595,
+   "clv": -0.0407
+  },
+  {
+   "key": "93366399c3dcfe51628430ae56bb543d|home",
+   "match_id": "93366399c3dcfe51628430ae56bb543d",
+   "league": "Bundesliga",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "match": "Bayer Leverkusen – Eintracht Frankfurt",
+   "pick": "Bayer Leverkusen",
+   "outcome": "home",
+   "odds": 1.53,
+   "p": 0.6271,
+   "ev": -0.0406,
+   "score": 3.8,
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": false,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.595,
+   "clv": -0.0405
+  },
+  {
+   "key": "4803af2228ffc2b4511612e2caea5f11|away",
+   "match_id": "4803af2228ffc2b4511612e2caea5f11",
+   "league": "Eredivisie",
+   "kickoff": "2026-12-19T15:30:00Z",
+   "match": "Excelsior – AZ Alkmaar",
+   "pick": "AZ Alkmaar",
+   "outcome": "away",
+   "odds": 1.66,
+   "p": 0.5791,
+   "ev": -0.0386,
+   "score": 3.7,
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": false,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.727,
+   "clv": -0.0387
+  },
+  {
+   "key": "f5e520d67f4c776f3b24ba967e835d4c|home",
+   "match_id": "f5e520d67f4c776f3b24ba967e835d4c",
+   "league": "Premier League",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "match": "Bournemouth – Coventry City",
+   "pick": "Bournemouth",
+   "outcome": "home",
+   "odds": 1.43,
+   "p": 0.656,
+   "ev": -0.0619,
+   "score": 3.4,
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": false,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.524,
+   "clv": -0.0619
+  },
+  {
+   "key": "28a04266220d03cc0b3885aff45d3750|home",
+   "match_id": "28a04266220d03cc0b3885aff45d3750",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-19T20:30:00Z",
+   "match": "Arouca – Casa Pia",
+   "pick": "Arouca",
+   "outcome": "home",
+   "odds": 1.6,
+   "p": 0.5636,
+   "ev": -0.0983,
+   "score": 2.5,
+   "tipped_at": "2026-12-12T20:40:58Z",
+   "status": "open",
+   "tracked": false,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.774,
+   "clv": -0.0982
   }
  ],
  "reports": {
