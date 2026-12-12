@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T00:13:22Z",
+ "generated_at": "2026-12-12T06:42:25Z",
  "fetched_at": "2026-12-11T21:54:36Z",
- "research_date": null,
+ "research_date": "2026-12-12",
  "odds_remaining": "397",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -73,12 +73,19 @@
    "p_elo": null,
    "fair_odds": 1.3,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Squawka voorspelt 3-0 en tipt Inter wint zonder tegendoelpunt.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/inter-vs-torino-predictions-betting-tips-13-12-26/"
+    }
+   ],
    "why": [
     "Inter Milan is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Inter Milan wint ongeveer 77%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,24, terwijl een eerlijke odds voor die kans 1,30 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,3% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €12,40 terug als het lukt (winst €2,40). In ongeveer 23% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Inter speelde twee keer 4-4 (Atalanta, Frosinone) na zeges tegen Genoa en Como; won alle zeven thuismatchen in de competitie. Bastoni en Çalhanoğlu zijn out, Zieliński en Carlos Augusto geblesseerd. Torino is vijf wedstrijden zonder zege en mist doelman Israel. Value 0,957 voor een thuisfavoriet: onder regel 4, geen pick."
    ]
   },
   {
@@ -146,7 +153,7 @@
     "FC Utrecht is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat FC Utrecht wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,76; een eerlijke odds voor die kans is 1,78. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,0% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,60 terug als het lukt (winst €7,60). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Utrecht–Fortuna Sittard: geen betrouwbare recente vorm of blessurelijst gevonden (voetbalwedden.net toont enkel onderlinge duels, laatste: 2-0 Utrecht in mei). Kans 56%: onder 60%, geen pick."
    ]
   },
   {
@@ -279,12 +286,19 @@
    "p_elo": null,
    "fair_odds": 1.78,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Squawka-model voorspelt 1-0 Brighton en leunt naar minder dan 2,5 goals.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/"
+    }
+   ],
    "why": [
     "Brighton and Hove Albion is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brighton and Hove Albion wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,75; een eerlijke odds voor die kans is 1,78. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,50 terug als het lukt (winst €7,50). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Brighton GGVVW (0-0 bij Forest en Bournemouth, nederlagen tegen Newcastle en bij Hull), Everton GVGVW. Brighton mist Yalcouyé, Ferguson, Mitoma en O'Riley, Dunk twijfelachtig; Everton mist de geschorste Tarkowski en Nørgaard. Kans 56%: onder 60%, geen pick."
    ]
   },
   {
@@ -619,12 +633,19 @@
    "p_elo": null,
    "fair_odds": 1.43,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Voorspelling Ajax 3-1, met twee goals van Arokodare.",
+     "source": "bet365 Nieuws",
+     "url": "https://news.bet365.nl/nl-nl/article/ajax-sc-cambuur-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026120917510894214"
+    }
+   ],
    "why": [
     "Ajax is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Ajax wint ongeveer 70%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,35, terwijl een eerlijke odds voor die kans 1,43 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,50 terug als het lukt (winst €3,50). In ongeveer 30% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Ajax pakte 11 punten uit de laatste 5, Cambuur 7. Ajax mist Wijndal, Caio Henrique, Mokio en Dolberg; Blind, Marcos Leonardo en Berghuis twijfelachtig. Cambuur mist Amofa, Meijster en Vink. Value 0,944 voor een thuisfavoriet: geen pick."
    ]
   },
   {
@@ -692,7 +713,7 @@
     "Club Brugge is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Club Brugge wint ongeveer 79%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,16, terwijl een eerlijke odds voor die kans 1,27 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €11,60 terug als het lukt (winst €1,60). In ongeveer 21% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Club Brugge VVVVW (o.a. 1-2 thuis tegen Waasland, 3-1 bij Standard, 2-1 bij Napoli), Westerlo VVVVV. Geen blessurenieuws gevonden. Geen pick: 4 nederlagen in 5, en value 0,91."
    ]
   },
   {
@@ -823,12 +844,19 @@
    "p_elo": null,
    "fair_odds": 1.62,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Tip: Dortmund wint (2-1, gemiddeld vertrouwen), alternatief beide ploegen scoren.",
+     "source": "The Football Faithful",
+     "url": "https://thefootballfaithful.com/borussia-dortmund-vs-fc-augsburg-prediction-odds-12-12-2026/"
+    }
+   ],
    "why": [
     "Borussia Dortmund is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Borussia Dortmund wint ongeveer 62%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,55, terwijl een eerlijke odds voor die kans 1,62 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,50 terug als het lukt (winst €5,50). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Dortmund GVVWW (2 nederlagen in 5), Augsburg VWWWW. Dortmund mist volgens The Football Faithful 11 spelers, o.a. Sabitzer, Emre Can, Anton, Svensson en Beier; bij Augsburg ontbreken Matsima, Banks en Mounié. Geen pick: 2 nederlagen in 5 en veel afwezigen bij de favoriet."
    ]
   },
   {
@@ -896,7 +924,7 @@
     "Real Sociedad is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Sociedad wint ongeveer 61%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,56, terwijl een eerlijke odds voor die kans 1,63 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,3% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,60 terug als het lukt (winst €5,60). In ongeveer 39% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Real Sociedad 22 punten (7-1-8), Getafe 13 punten met maar 8 goals. Geen vorm van de laatste 5 of blessurenieuws gevonden in een bron. Value 0,957 voor een thuisfavoriet: geen pick."
    ]
   },
   {
@@ -1163,12 +1191,19 @@
    "p_elo": null,
    "fair_odds": 1.49,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Tip: Stuttgart wint (2-1), omdat Union vijf keer op rij verloor.",
+     "source": "The Football Faithful",
+     "url": "https://thefootballfaithful.com/vfb-stuttgart-vs-fc-union-berlin-prediction-odds-12-12-2026/"
+    }
+   ],
    "why": [
     "VfB Stuttgart is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat VfB Stuttgart wint ongeveer 67%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,40, terwijl een eerlijke odds voor die kans 1,49 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 33% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Stuttgart VGWVV (3 nederlagen in 5), Union Berlin VVVVV. Stuttgart mist geblesseerd Jeltsch, Chabot, Mittelstädt en Spalt en geschorst Zagadou, Diehl, Stergiou en Drljaca; Union mist o.a. Khedira, Skov en Juranovic. Geen pick: slechte vorm en veel afwezigen bij de favoriet."
    ]
   },
   {
@@ -2179,9 +2214,44 @@
    ]
   }
  ],
- "promos": [],
- "alerts": [],
- "summary": "",
+ "promos": [
+  {
+   "name": "Voetbaltoernooien december",
+   "type": "other",
+   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen (gezien op de Unibet-site op 9/12; op 12/12 niet opnieuw bevestigd).",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
+  },
+  {
+   "name": "Adventskalender 2026",
+   "type": "other",
+   "note": "Elke dag tot Kerstmis een beloning (gezien op 9/12; op 12/12 niet opnieuw bevestigd); geen details over wedstrijden of odds.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
+  }
+ ],
+ "alerts": [
+  {
+   "tag": "NIEUWS",
+   "time": "07:45",
+   "title": "Club Brugge verloor vier keer op rij",
+   "body": "Club Brugge verloor van Liverpool, Standard, Waasland en Napoli. De 'zekerste 2-combi' (Inter + Club Brugge, odds 1,44) leunt op een favoriet in slechte vorm én kost volgens de berekening al 12,7% van je inzet: niet spelen.",
+   "url": "https://www.sportsmole.co.uk/football/belgian-pro-league/club-brugge-vs-westerlo_game_264447.html"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "07:45",
+   "title": "Dortmund met lange ziekenboeg tegen Augsburg",
+   "body": "Dortmund mist o.a. Sabitzer, Emre Can, Anton en Beier en verloor 2 van de laatste 5; Augsburg won 4 van de laatste 5. De bet op Dortmund (1,55) is minder veilig dan hij lijkt.",
+   "url": "https://thefootballfaithful.com/borussia-dortmund-vs-fc-augsburg-prediction-odds-12-12-2026/"
+  },
+  {
+   "tag": "SCHORSING",
+   "time": "07:45",
+   "title": "Stuttgart zonder vier geschorste spelers",
+   "body": "Stuttgart mist tegen Union vier geschorste en vier geblesseerde spelers en verloor 3 van de laatste 5. Union verloor wel vijf keer op rij. Geen pick op Stuttgart (1,40).",
+   "url": "https://thefootballfaithful.com/vfb-stuttgart-vs-fc-union-berlin-prediction-odds-12-12-2026/"
+  }
+ ],
+ "summary": "Elche–Sevilla eindigde gisteren 0-0. Vandaag kies ik geen nieuwe bets: geen enkele favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), en de kandidaten met de beste value vallen af op vorm (Dortmund en Stuttgart verloren 2 en 3 van de laatste 5) of liggen onder 60% (Utrecht, Brighton). Let op Club Brugge: vier nederlagen op rij, terwijl het in de 'zekerste combi' staat; W50 staat op 2 keuzes (Leverkusen raak, Atlético open).",
  "portfolio": {
   "weeks": [
    {
@@ -2489,13 +2559,13 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 328,
+  "n": 329,
   "rows": [
    {
     "label": "0–30%",
-    "n": 100,
-    "pred": 0.2244,
-    "hit": 0.26
+    "n": 101,
+    "pred": 0.2245,
+    "hit": 0.2574
    },
    {
     "label": "30–45%",
@@ -2528,10 +2598,10 @@
     "hit": 0.7429
    }
   ],
-  "clv": -0.0141,
-  "pred_avg": 0.508,
-  "hit_avg": 0.497,
-  "brier": 0.2147
+  "clv": -0.0139,
+  "pred_avg": 0.5072,
+  "hit_avg": 0.4954,
+  "brier": 0.2142
  },
  "settings": {
   "min_value": 0.03,
