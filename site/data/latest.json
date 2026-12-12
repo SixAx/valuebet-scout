@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T21:54:36Z",
+ "generated_at": "2026-12-12T00:13:22Z",
  "fetched_at": "2026-12-11T21:54:36Z",
- "research_date": "2026-12-11",
+ "research_date": null,
  "odds_remaining": "397",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -215,7 +215,9 @@
     "Unibet betaalt 1,33; een eerlijke odds voor die kans is 1,38. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €13,30 terug als het lukt (winst €3,30). In ongeveer 28% van de gevallen verlies je je inzet.",
     "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
-   ]
+   ],
+   "claude_pick": true,
+   "pick_reason": "Automatisch aangevuld: 72% winkans, value −3,9% bij odds 1,33."
   },
   {
    "key": "4ca33aecfb8b326b3972b8d72f3ee179|home",
@@ -486,7 +488,7 @@
     "Fiorentina is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Fiorentina wint ongeveer 60%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,61; een eerlijke odds voor die kans is 1,67. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,5% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 40% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Fiorentina WVVGW (3-1 tegen Cagliari, nederlagen bij Udinese en Monza), 16e met 12 punten; Parma VVVVW, laatste met 8 punten. Bij Fiorentina ontbreken Pongračić, Parisi, Sottil en Viery; De Gea (kuit) en Valde twijfelachtig. Bij Parma is Fabbian geschorst. Fiorentina speelt 3 dagen later beker. Geen pick: favoriet heeft 2 nederlagen in 5."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -753,19 +755,12 @@
    "p_elo": null,
    "fair_odds": 1.7,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "home",
-     "note": "Squawka-model kiest City (60%) en voorspelt 2-1.",
-     "source": "Squawka",
-     "url": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/"
-    }
-   ],
+   "community": [],
    "why": [
     "Manchester City is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 59%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,63, terwijl een eerlijke odds voor die kans 1,70 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,30 terug als het lukt (winst €6,30). In ongeveer 41% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm City VVGGW (o.a. 3-1 verlies bij Forest, 0-1 tegen Brighton), 2e; Chelsea VVVWW, 7e. Chelsea mist Reece James, Anselmino, Hato en Lacroix; João Pedro twijfelachtig. City zonder blessurezorgen. Geen pick: 2 nederlagen in 5 bij de favoriet."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -1032,19 +1027,12 @@
    "p_elo": null,
    "fair_odds": 1.69,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "home",
-     "note": "Squawka voorspelt een 1-0-zege van Arsenal (58%) en leunt naar minder dan 2,5 goals.",
-     "source": "Squawka",
-     "url": "https://www.squawka.com/us/news/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/"
-    }
-   ],
+   "community": [],
    "why": [
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 59%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,62, terwijl een eerlijke odds voor die kans 1,69 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,20 terug als het lukt (winst €6,20). In ongeveer 41% van de gevallen verlies je je inzet.",
-    "Nieuws: Arsenal (1e) speelde vier keer op rij gelijk na een zege; Saka en Zubimendi ontbreken. Bournemouth (8e) verloor in de Europa League 2-3 van Pilsen en mist Juanlu, Tóth en Araújo. Kans Arsenal onder 60%: geen pick."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -1716,7 +1704,7 @@
     "Dit is een risicobet. De kans dat Chelsea wint is volgens 22 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 20%: zo'n 1 op 5 keer.",
     "Unibet betaalt wel 5,25, terwijl een eerlijke odds 5,08 zou zijn. Daardoor is de x-factor +3,3%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €52,50 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Vorm City VVGGW (o.a. 3-1 verlies bij Forest, 0-1 tegen Brighton), 2e; Chelsea VVVWW, 7e. Chelsea mist Reece James, Anselmino, Hato en Lacroix; João Pedro twijfelachtig. City zonder blessurezorgen. Geen pick: 2 nederlagen in 5 bij de favoriet."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -2191,46 +2179,18 @@
    ]
   }
  ],
- "promos": [
-  {
-   "name": "Voetbaltoernooien december",
-   "type": "other",
-   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen (gezien op de Unibet-site op 9/12; vandaag niet opnieuw gecontroleerd).",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
-  },
-  {
-   "name": "Adventskalender 2026",
-   "type": "other",
-   "note": "Elke dag tot Kerstmis een beloning (gezien op 9/12; vandaag niet opnieuw gecontroleerd); geen details over wedstrijden of odds.",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football/champions_league"
-  }
- ],
- "alerts": [
-  {
-   "tag": "NIEUWS",
-   "time": "07:48",
-   "title": "Fiorentina in slechte vorm",
-   "body": "Fiorentina staat 16e en verloor twee van de laatste vijf; De Gea is twijfelachtig. De 'veilige' bet op Fiorentina in Parma (1,61) is minder sterk dan hij lijkt.",
-   "url": "https://gidstats.com/football/serie-a/2026-12-13-1550235-parma-vs-fiorentina/"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "07:48",
-   "title": "Barcelona zonder Pedri, Yamal en De Jong",
-   "body": "Barcelona mist zaterdag in Málaga meerdere basisspelers en speelt drie dagen later beker. Odds 1,13: geen value, vermijd als combi-schakel.",
-   "url": "https://starting11.com/fixtures/malaga-vs-barcelona-20261212"
-  }
- ],
- "summary": "Donderdag was goed voor de weekportefeuille: Leverkusen won met 4-0 van Besiktas, dus de enige keuze van W50 (€10) is raak. Vandaag kies ik niets: de favorieten met genoeg value vallen af door slechte vorm (Fiorentina: 2 nederlagen in 5, Man City: ook 2 in 5) of door veel afwezigen (Barcelona mist Pedri, Yamal en De Jong). Andere favorieten liggen onder de drempel van 0,97; het weekend wordt morgen opnieuw bekeken.",
+ "promos": [],
+ "alerts": [],
+ "summary": "",
  "portfolio": {
   "weeks": [
    {
     "week": "2026-W50",
     "label": "7/12 – 13/12",
-    "n": 1,
+    "n": 2,
     "won": 1,
     "lost": 0,
-    "open": 0,
+    "open": 1,
     "void": 0,
     "staked": 10.0,
     "returned": 15.4,
@@ -2252,7 +2212,7 @@
       }
      }
     },
-    "committed": 10
+    "committed": 20.0
    },
    {
     "week": "2026-W49",
@@ -2521,7 +2481,7 @@
    "weeks": 6,
    "won": 25,
    "settled": 45,
-   "weeks_positive": 1,
+   "weeks_positive": 0,
    "roi": -0.1555
   },
   "per_week": 10,

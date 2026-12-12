@@ -7949,7 +7949,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.384,
-   "clv": -0.0387
+   "clv": -0.0387,
+   "pick_odds": 1.33,
+   "pick_p": 0.7228,
+   "pick_ev": -0.0386,
+   "claude_pick": true,
+   "pick_week": "2026-W50",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-12T00:13:22Z",
+   "pick_reason": "Automatisch aangevuld: 72% winkans, value −3,9% bij odds 1,33.",
+   "pick_auto": true
   },
   {
    "key": "a58eaac8980a07528ed33f8cca1c581b|home",
