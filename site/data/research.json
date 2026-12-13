@@ -1,101 +1,49 @@
 {
- "date": "2026-12-12",
- "summary": "Elche–Sevilla eindigde gisteren 0-0. Vandaag kies ik geen nieuwe bets: geen enkele favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), en de kandidaten met de beste value vallen af op vorm (Dortmund en Stuttgart verloren 2 en 3 van de laatste 5) of liggen onder 60% (Utrecht, Brighton). Let op Club Brugge: vier nederlagen op rij, terwijl het in de 'zekerste combi' staat; W50 staat op 2 keuzes (Leverkusen raak, Atlético open). Weekendronde (10u50): Liverpool mist Ekitike, Gravenberch, Bradley en de geschorste Barcola tegen Leeds, PSG speelt zonder Doué en Kvaratskhelia; geen enkele favoriet van vandaag biedt value bij Unibet, dus geen nieuwe keuzes.",
+ "date": "2026-12-13",
+ "summary": "Uitslagen van gisteren: Betis–Racing 1-1, Como–Bologna 2-1 en Gil Vicente–Sporting 0-4. Vandaag kies ik geen nieuwe bets: geen favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), Arsenal (vijf gelijke spelen en 2-4 tegen Real Madrid) en Real Sociedad (vijf nederlagen op rij tot donderdag) vallen af op vorm, en Fiorentina (16e, degradatiestrijd) ligt net onder 60%. W50 eindigt dus met 2 eigen keuzes (Leverkusen raak, Atlético open; Atlético mist Julián Álvarez, Sorloth, Lookman en Baena). Let op: de odds in de cache komen van gisteravond (20:40 UTC); de ochtendupdate was nog niet gebeurd.",
  "adjustments": {},
  "match_notes": {
-  "d8cb57580af2597eaa8fff65dce6c22f": "Vorm Dortmund GVVWW (2 nederlagen in 5), Augsburg VWWWW. Dortmund mist volgens The Football Faithful 11 spelers, o.a. Sabitzer, Emre Can, Anton, Svensson en Beier; bij Augsburg ontbreken Matsima, Banks en Mounié. Geen pick: 2 nederlagen in 5 en veel afwezigen bij de favoriet.",
-  "86f732609723b7b8d7aceda97a57073f": "Vorm Stuttgart VGWVV (3 nederlagen in 5), Union Berlin VVVVV. Stuttgart mist geblesseerd Jeltsch, Chabot, Mittelstädt en Spalt en geschorst Zagadou, Diehl, Stergiou en Drljaca; Union mist o.a. Khedira, Skov en Juranovic. Geen pick: slechte vorm en veel afwezigen bij de favoriet.",
-  "4ca33aecfb8b326b3972b8d72f3ee179": "Vorm Brighton GGVVW (0-0 bij Forest en Bournemouth, nederlagen tegen Newcastle en bij Hull), Everton GVGVW. Brighton mist Yalcouyé, Ferguson, Mitoma en O'Riley, Dunk twijfelachtig; Everton mist de geschorste Tarkowski en Nørgaard. Kans 56%: onder 60%, geen pick.",
-  "934a2ba8a412b331d1802edeeda65293": "Utrecht–Fortuna Sittard: geen betrouwbare recente vorm of blessurelijst gevonden (voetbalwedden.net toont enkel onderlinge duels, laatste: 2-0 Utrecht in mei). Kans 56%: onder 60%, geen pick.",
-  "a58eaac8980a07528ed33f8cca1c581b": "Inter speelde twee keer 4-4 (Atalanta, Frosinone) na zeges tegen Genoa en Como; won alle zeven thuismatchen in de competitie. Bastoni en Çalhanoğlu zijn out, Zieliński en Carlos Augusto geblesseerd. Torino is vijf wedstrijden zonder zege en mist doelman Israel. Value 0,957 voor een thuisfavoriet: onder regel 4, geen pick.",
-  "71e8d55ba1d608a285e814bdff609a12": "Vorm Club Brugge VVVVW (o.a. 1-2 thuis tegen Waasland, 3-1 bij Standard, 2-1 bij Napoli), Westerlo VVVVV. Geen blessurenieuws gevonden. Geen pick: 4 nederlagen in 5, en value 0,91.",
-  "0fd25d85589a571a7fa15bd76f9f6c2a": "Ajax pakte 11 punten uit de laatste 5, Cambuur 7. Ajax mist Wijndal, Caio Henrique, Mokio en Dolberg; Blind, Marcos Leonardo en Berghuis twijfelachtig. Cambuur mist Amofa, Meijster en Vink. Value 0,944 voor een thuisfavoriet: geen pick.",
-  "b3903b03cf419718be3c7cdb35cc803d": "Real Sociedad 22 punten (7-1-8), Getafe 13 punten met maar 8 goals. Geen vorm van de laatste 5 of blessurenieuws gevonden in een bron. Value 0,957 voor een thuisfavoriet: geen pick.",
-  "47bfe91f9fbf172b58a05ba2416f2f32": "Eindstand 0-0 (ESPN).",
-  "6531f078db2bf0b53d3ea3c067f0ea9d": "Weekendronde: Liverpool mist geblesseerd Ekitike, Bradley en Gravenberch en de geschorste Barcola; Gakpo, Frimpong en Leoni zijn twijfelachtig. Leeds (zonder James en Joseph) won 4 van de laatste 5, o.a. 1-4 bij Chelsea; Liverpool verloor vorige week 3-0 bij Chelsea. Kans 49%: geen pick.",
-  "b98705db1a69c7166527803c3fb333fb": "Weekendronde: Villarreal mist Saliba, Buchanan en Renato Veiga zijn twijfelachtig. Rayo mist doelman Batalla (beenbreuk), Unai López (schorsing) en Isi Palazón (6 speeldagen schorsing). Kans 59%, value 0,956 voor een thuisfavoriet: geen pick.",
-  "8355d2b362515c39c6512b7ae68a9ee1": "Weekendronde: PSG mist Doué, Fabián Ruiz en Kvaratskhelia; vorm PSG WGWWG, Paris FC WWWVG. Value 0,933 (Unibet 1,41 tegen marktkans 66%): geen pick.",
-  "2b8890e5bd604e0c0a81a306d2e26db5": "Weekendronde: Como mist Kean en Jesús Rodríguez (out) en Milla; Bologna mist Enem, Holm twijfelachtig. Vorm Como VWWVW, Bologna WGGWW. Kans 60%, value 0,94: geen pick.",
-  "52a005e23716872fc40b6471bdfcc80f": "Weekendronde: Betis mist Pablo García en Mantilla; vorm Betis WVWWG, Racing WWWVV. Value 0,93 voor een thuisfavoriet: geen pick.",
-  "a0779dbc294bff027431b9ab20c1ef45": "Weekendronde: Barcelona zonder Lamine Yamal, De Jong en Bardghji; Pedri en Christensen twijfelachtig. Málaga is nog zonder competitiezege (5 punten uit 15, vijf nederlagen op rij) en mist Ochoa en Lobete. Unibet 1,12 op Barça is 4% onder de marktprijs; de 21,0 op Málaga lijkt ruim, maar zonder nieuws dat Málaga's kans echt verhoogt geen risicobet."
+  "6bcb14fbbc5d27f1c5554eacb02fb46e": "Open eigen keuze. Atlético mist Julián Álvarez (voet), Sorloth, Lookman en Baena; Cuti Romero keert terug. Atlético verloor 6-5 bij Betis en speelde gelijk tegen PSV; Valencia won 0-3 bij Getafe en staat 15e.",
+  "2c8e89da011b4cea07b855999e1af51d": "Arsenal: vijf competitiematchen op rij gelijk, daarna 4-2 verlies tegen Real Madrid; Saka nog out, Zubimendi terug in training, Saliba twijfelachtig. Bournemouth mist Araujo, Tóth en Juanlu; hun reeks van 12 zonder nederlaag eindigde tegen Hull. Kans 59% en slechte vorm: geen pick.",
+  "b3903b03cf419718be3c7cdb35cc803d": "Real Sociedad won donderdag 3-2 tegen Torreense na vijf nederlagen op rij (alle competities); Zubeldia geschorst, Barrenetxea geblesseerd, Yangel Herrera twijfelachtig. Getafe mist de geschorste Terrats en Boselli en de geblesseerde Juanmi en Uche. Slechte vorm van de favoriet en value 0,958: geen pick.",
+  "f6f4ca507cfce97686f1805091e6e4d2": "Parma verloor vier keer op rij en staat voorlopig laatst (8 punten), mist Diego Carlos. Fiorentina won 3-1 tegen Cagliari maar is 16e met 12 punten; Valdepeñas lang out, Fagioli herstelt van een darmprobleem. Kans 59,8% (onder 60%) en een favoriet in degradatiestrijd: geen pick.",
+  "71e8d55ba1d608a285e814bdff609a12": "Voetbalwedden.net: Club Brugge 2e (10-1-2), Westerlo 13e met VVVVG in de laatste 5. Geen blessurenieuws gevonden. Unibet 1,15 (value 0,91): geen pick.",
+  "5f1e91629baa58dae637cf7083427401": "Bayern verloor dinsdag 3-5 thuis tegen Slavia Praag; volgens Dailysports ontbreken Kane, Musiala, Neuer, Laimer en Saibari (geblesseerd) en Kimmich (geschorst), Olise mist waarschijnlijk de match (FCBinside). Bayern ligt onder 60%: geen pick. De 4,10 op Hoffenheim oogt ruim, maar de afwezigen zijn al dagen bekend; geen risicobet.",
+  "52a005e23716872fc40b6471bdfcc80f": "Eindstand 1-1 (Flashscore).",
+  "2b8890e5bd604e0c0a81a306d2e26db5": "Eindstand 2-1 voor Como na 0-1 achterstand (Ferguson; Ramon en Valle scoorden voor Como).",
+  "477b0a9ba4b6f391f91e097122a1a0bf": "Eindstand 0-4 voor Sporting, hattrick van Zalazar."
  },
  "community": {
-  "d8cb57580af2597eaa8fff65dce6c22f": [
+  "5f1e91629baa58dae637cf7083427401": [
    {
-    "outcome": "home",
-    "note": "Tip: Dortmund wint (2-1, gemiddeld vertrouwen), alternatief beide ploegen scoren.",
-    "source": "The Football Faithful",
-    "url": "https://thefootballfaithful.com/borussia-dortmund-vs-fc-augsburg-prediction-odds-12-12-2026/"
-   }
-  ],
-  "86f732609723b7b8d7aceda97a57073f": [
-   {
-    "outcome": "home",
-    "note": "Tip: Stuttgart wint (2-1), omdat Union vijf keer op rij verloor.",
-    "source": "The Football Faithful",
-    "url": "https://thefootballfaithful.com/vfb-stuttgart-vs-fc-union-berlin-prediction-odds-12-12-2026/"
-   }
-  ],
-  "a58eaac8980a07528ed33f8cca1c581b": [
-   {
-    "outcome": "home",
-    "note": "Squawka voorspelt 3-0 en tipt Inter wint zonder tegendoelpunt.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/en/news/previews/inter-vs-torino-predictions-betting-tips-13-12-26/"
-   }
-  ],
-  "4ca33aecfb8b326b3972b8d72f3ee179": [
-   {
-    "outcome": "home",
-    "note": "Squawka-model voorspelt 1-0 Brighton en leunt naar minder dan 2,5 goals.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/"
-   }
-  ],
-  "0fd25d85589a571a7fa15bd76f9f6c2a": [
-   {
-    "outcome": "home",
-    "note": "Voorspelling Ajax 3-1, met twee goals van Arokodare.",
-    "source": "bet365 Nieuws",
-    "url": "https://news.bet365.nl/nl-nl/article/ajax-sc-cambuur-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026120917510894214"
+    "outcome": "away",
+    "note": "Tipt Bayern-zege aan 1,75: ondanks de vele afwezigen genoeg kwaliteit om de ruimte achter Hoffenheims verdediging te benutten.",
+    "source": "Dailysports",
+    "url": "https://dailysports.net/predictions/can-injury-hit-bayern-bounce-back-after-their-european-humiliation-hoffenheim-vs-bayern-munich-prediction-13122026/"
    }
   ]
  },
  "alerts": [
   {
-   "tag": "NIEUWS",
-   "time": "07:45",
-   "title": "Club Brugge verloor vier keer op rij",
-   "body": "Club Brugge verloor van Liverpool, Standard, Waasland en Napoli. De 'zekerste 2-combi' (Inter + Club Brugge, odds 1,44) leunt op een favoriet in slechte vorm én kost volgens de berekening al 12,7% van je inzet: niet spelen.",
-   "url": "https://www.sportsmole.co.uk/football/belgian-pro-league/club-brugge-vs-westerlo_game_264447.html"
+   "tag": "PROMO",
+   "time": "07:50",
+   "title": "Odds-boost: Anderlecht scoort eerst aan 2,00",
+   "body": "Unibet boost 'Anderlecht scoort het eerste doelpunt' van 1,63 naar 2,00 (Anderlecht–Charleroi, 13:30). Geen 1X2-markt, dus niet in de portefeuille; voorwaarden niet gezien.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
   },
   {
    "tag": "BLESSURE",
-   "time": "07:45",
-   "title": "Dortmund met lange ziekenboeg tegen Augsburg",
-   "body": "Dortmund mist o.a. Sabitzer, Emre Can, Anton en Beier en verloor 2 van de laatste 5; Augsburg won 4 van de laatste 5. De bet op Dortmund (1,55) is minder veilig dan hij lijkt.",
-   "url": "https://thefootballfaithful.com/borussia-dortmund-vs-fc-augsburg-prediction-odds-12-12-2026/"
-  },
-  {
-   "tag": "SCHORSING",
-   "time": "07:45",
-   "title": "Stuttgart zonder vier geschorste spelers",
-   "body": "Stuttgart mist tegen Union vier geschorste en vier geblesseerde spelers en verloor 3 van de laatste 5. Union verloor wel vijf keer op rij. Geen pick op Stuttgart (1,40).",
-   "url": "https://thefootballfaithful.com/vfb-stuttgart-vs-fc-union-berlin-prediction-odds-12-12-2026/"
+   "time": "07:50",
+   "title": "Bayern zwaar gehavend in Hoffenheim",
+   "body": "Kane, Musiala, Neuer, Laimer en Saibari geblesseerd, Kimmich geschorst en Olise waarschijnlijk out, na 3-5 thuis tegen Slavia. Raakt Hoffenheim–Bayern (Bayern 1,75).",
+   "url": "https://fcbinside.de/2026/12/12/reicht-es-fuer-olise-und-gnabry-kompany-gibt-personalupdate-vor-dem-hoffenheim-spiel/"
   },
   {
    "tag": "BLESSURE",
-   "time": "10:50",
-   "title": "Liverpool zonder Ekitike, Gravenberch en geschorste Barcola",
-   "body": "Liverpool mist tegen Leeds (16u) ook Bradley; Gakpo en Frimpong zijn twijfelachtig. Leeds won 4 van de laatste 5. Liverpool aan 1,96 is geen favoriet om op te leunen; geen pick.",
-   "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-leeds-12-12-26-premier-league/"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "10:50",
-   "title": "Geen odds-achterstand bij de favorieten van vandaag",
-   "body": "PSG (zonder Doué, Kvaratskhelia en Fabián Ruiz), Betis, Como en Villarreal staan bij Unibet allemaal 4–7% onder de marktprijs. Officiële opstellingen zijn nog niet bekend; vandaag geen nieuwe keuzes, W50 blijft op 2 bets (€20).",
-   "url": "https://thefootballfaithful.com/paris-saint-germain-vs-paris-prediction-odds-12-12-2026/"
+   "time": "07:50",
+   "title": "Atlético zonder Julián Álvarez tegen Valencia",
+   "body": "Julián Álvarez (voet), Sorloth, Lookman en Baena ontbreken bij Atlético; dat raakt onze open keuze Atlético–Valencia (1,35).",
+   "url": "https://www.mundiario.com/deportes/atletico-busca-recuperar-pulso-valencia-que-llega-crecimiento/20261213011818458117.html"
   }
  ],
  "results": {
@@ -198,6 +146,18 @@
   "47bfe91f9fbf172b58a05ba2416f2f32": {
    "home": 0,
    "away": 0
+  },
+  "52a005e23716872fc40b6471bdfcc80f": {
+   "home": 1,
+   "away": 1
+  },
+  "2b8890e5bd604e0c0a81a306d2e26db5": {
+   "home": 2,
+   "away": 1
+  },
+  "477b0a9ba4b6f391f91e097122a1a0bf": {
+   "home": 0,
+   "away": 4
   }
  },
  "picks": [],
