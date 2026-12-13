@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "summary": "Uitslagen van gisteren: Betis–Racing 1-1, Como–Bologna 2-1 en Gil Vicente–Sporting 0-4. Vandaag kies ik geen nieuwe bets: geen favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), Arsenal (vijf gelijke spelen en 2-4 tegen Real Madrid) en Real Sociedad (vijf nederlagen op rij tot donderdag) vallen af op vorm, en Fiorentina (16e, degradatiestrijd) ligt net onder 60%. W50 eindigt dus met 2 eigen keuzes (Leverkusen raak, Atlético open; Atlético mist Julián Álvarez, Sorloth, Lookman en Baena). Let op: de odds in de cache komen van gisteravond (20:40 UTC); de ochtendupdate was nog niet gebeurd.",
+ "summary": "Uitslagen van gisteren: Betis–Racing 1-1, Como–Bologna 2-1 en Gil Vicente–Sporting 0-4. Vandaag kies ik geen nieuwe bets: geen favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), Arsenal (vijf gelijke spelen en 2-4 tegen Real Madrid) en Real Sociedad (vijf nederlagen op rij tot donderdag) vallen af op vorm, en Fiorentina (16e, degradatiestrijd) ligt net onder 60%. W50 eindigt dus met 2 eigen keuzes (Leverkusen raak, Atlético open; Atlético mist Julián Álvarez, Sorloth, Lookman en Baena). Let op: de odds in de cache komen van gisteravond (20:40 UTC); de ochtendupdate was nog niet gebeurd. Weekendronde (10u58): geen nieuwe keuzes; het laatste nieuws (Inter zonder Bisseck en Zielinski, Everton zonder Tarkowski, Roma zonder Mancini en Wesley) verandert niets aan de value, en alle favorieten van vandaag blijven onder de drempel. Unibet-odds kon ik niet live controleren; de cache is van gisteravond.",
  "adjustments": {},
  "match_notes": {
   "6bcb14fbbc5d27f1c5554eacb02fb46e": "Open eigen keuze. Atlético mist Julián Álvarez (voet), Sorloth, Lookman en Baena; Cuti Romero keert terug. Atlético verloor 6-5 bij Betis en speelde gelijk tegen PSV; Valencia won 0-3 bij Getafe en staat 15e.",
@@ -11,7 +11,15 @@
   "5f1e91629baa58dae637cf7083427401": "Bayern verloor dinsdag 3-5 thuis tegen Slavia Praag; volgens Dailysports ontbreken Kane, Musiala, Neuer, Laimer en Saibari (geblesseerd) en Kimmich (geschorst), Olise mist waarschijnlijk de match (FCBinside). Bayern ligt onder 60%: geen pick. De 4,10 op Hoffenheim oogt ruim, maar de afwezigen zijn al dagen bekend; geen risicobet.",
   "52a005e23716872fc40b6471bdfcc80f": "Eindstand 1-1 (Flashscore).",
   "2b8890e5bd604e0c0a81a306d2e26db5": "Eindstand 2-1 voor Como na 0-1 achterstand (Ferguson; Ramon en Valle scoorden voor Como).",
-  "477b0a9ba4b6f391f91e097122a1a0bf": "Eindstand 0-4 voor Sporting, hattrick van Zalazar."
+  "477b0a9ba4b6f391f91e097122a1a0bf": "Eindstand 0-4 voor Sporting, hattrick van Zalazar.",
+  "a58eaac8980a07528ed33f8cca1c581b": "Weekendronde: Bisseck niet in de selectie na een verkeersongeval (nacht 11-12/12), Thuram onzeker, Zielinski geblesseerd op training (Pazzi di Fanta). Torino mist Cacciamani. Inter 1,22 (value 0,94): geen pick.",
+  "e13b3fcbc90c658c72551d15ac24dbff": "Weekendronde: Lazio (1e, ongeslagen in de competitie) mist de geschorste Dele-Bashiru; Roma (2e) mist Mancini (±2 maanden) en Wesley, verloor van Bologna en speelde 0-0 tegen Sporting (Pazzi di Fanta).",
+  "4ca33aecfb8b326b3972b8d72f3ee179": "Weekendronde: Brighton vorm DDLLW (vijf zonder zege in de competitie op één na), mist Mitoma, O'Riley, Ferguson, Yalcouyé en Yohanna, Dunk twijfelachtig. Everton (DLDLW) mist de geschorste Tarkowski en Norgaard (Squawka). Kans 56%: geen pick.",
+  "4e0f105a9b0a1ec0b2f15c0fc07597de": "Weekendronde: Anderlecht mist Bentayeb, Hey en Camara en verloor donderdag 4-1 bij Hoffenheim; Charleroi (3e, 29 punten) is ongeslagen in 4 en heeft een volledig fitte kern (bet365 News).",
+  "ff430a02af6a0844b8c5c71d4aef6e46": "Weekendronde: Mechelen verloor 4 van de laatste 5 en mist de geschorste Marijnissen, Struyf/Hjelde/St. Jago dag-tot-dag. Union (LWWWD-reeks zonder nederlaag in 5) mist de geschorste Sylla, Chambaere en Biondic (FotMob). Union 1,36 (value 0,91): geen pick.",
+  "b0e098cb07f4916a905fbc0863b15492": "Weekendronde: geen afwezigen gemeld in de voorbeschouwing; Real won slechts 1 van de laatste 3 competitiematchen. Osasuna verloor zijn laatste 4 uitwedstrijden (Flashscore). Real 1,13: geen value.",
+  "142ab5c4e101ef1b5f5213d6d686ef2e": "Weekendronde: Werder mist Deman, Ndiaye en Weiser, Agu twijfelachtig; Arthur en Grüll terug (90min). Geen afwezigen bij Leverkusen vermeld.",
+  "39dfae8b536841370e74bd5579c9808b": "Weekendronde: Napoli mist Neres; Milan mist Rabiot, Gila twijfelachtig (SOS Fanta, 11/12)."
  },
  "community": {
   "5f1e91629baa58dae637cf7083427401": [
@@ -44,6 +52,20 @@
    "title": "Atlético zonder Julián Álvarez tegen Valencia",
    "body": "Julián Álvarez (voet), Sorloth, Lookman en Baena ontbreken bij Atlético; dat raakt onze open keuze Atlético–Valencia (1,35).",
    "url": "https://www.mundiario.com/deportes/atletico-busca-recuperar-pulso-valencia-que-llega-crecimiento/20261213011818458117.html"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:58",
+   "title": "Inter zonder Bisseck en Zielinski, Thuram onzeker",
+   "body": "Bisseck niet geselecteerd na een verkeersongeval, Zielinski geblesseerd op training, Thuram twijfelachtig (Inter–Torino, 15:00). Geen basisspelers van de verwachte elf; Inter 1,22 blijft zonder value.",
+   "url": "https://www.pazzidifanta.com/news/inter-torino-probabili-formazioni-15a-giornata-seriea-2026-2027-461362"
+  },
+  {
+   "tag": "SCHORSING",
+   "time": "10:58",
+   "title": "Everton zonder Tarkowski in Brighton",
+   "body": "Tarkowski geschorst en Norgaard geblesseerd bij Everton; Brighton mist wel Mitoma, O'Riley en Ferguson en wacht op Dunk (Brighton–Everton, 15:00). Brighton 1,72, kans onder 60%: geen pick.",
+   "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/"
   }
  ],
  "results": {
