@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:43:37Z",
+ "generated_at": "2026-12-13T09:50:06Z",
  "fetched_at": "2026-12-12T20:40:58Z",
  "research_date": "2026-12-13",
  "odds_remaining": "379",
@@ -214,7 +214,7 @@
     "Inter Milan is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Inter Milan wint ongeveer 77%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,22, terwijl een eerlijke odds voor die kans 1,30 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €12,20 terug als het lukt (winst €2,20). In ongeveer 23% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Weekendronde: Bisseck niet in de selectie na een verkeersongeval (nacht 11-12/12), Thuram onzeker, Zielinski geblesseerd op training (Pazzi di Fanta). Torino mist Cacciamani. Inter 1,22 (value 0,94): geen pick."
    ]
   },
   {
@@ -760,7 +760,7 @@
     "Brighton and Hove Albion is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brighton and Hove Albion wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,72; een eerlijke odds voor die kans is 1,79. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,20 terug als het lukt (winst €7,20). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Weekendronde: Brighton vorm DDLLW (vijf zonder zege in de competitie op één na), mist Mitoma, O'Riley, Ferguson, Yalcouyé en Yohanna, Dunk twijfelachtig. Everton (DLDLW) mist de geschorste Tarkowski en Norgaard (Squawka). Kans 56%: geen pick."
    ]
   },
   {
@@ -1168,7 +1168,7 @@
     "Union Saint-Gilloise is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Union Saint-Gilloise wint ongeveer 67%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,36, terwijl een eerlijke odds voor die kans 1,50 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 9,3% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,60 terug als het lukt (winst €3,60). In ongeveer 33% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Weekendronde: Mechelen verloor 4 van de laatste 5 en mist de geschorste Marijnissen, Struyf/Hjelde/St. Jago dag-tot-dag. Union (LWWWD-reeks zonder nederlaag in 5) mist de geschorste Sylla, Chambaere en Biondic (FotMob). Union 1,36 (value 0,91): geen pick."
    ]
   },
   {
@@ -2080,9 +2080,23 @@
    "title": "Atlético zonder Julián Álvarez tegen Valencia",
    "body": "Julián Álvarez (voet), Sorloth, Lookman en Baena ontbreken bij Atlético; dat raakt onze open keuze Atlético–Valencia (1,35).",
    "url": "https://www.mundiario.com/deportes/atletico-busca-recuperar-pulso-valencia-que-llega-crecimiento/20261213011818458117.html"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:58",
+   "title": "Inter zonder Bisseck en Zielinski, Thuram onzeker",
+   "body": "Bisseck niet geselecteerd na een verkeersongeval, Zielinski geblesseerd op training, Thuram twijfelachtig (Inter–Torino, 15:00). Geen basisspelers van de verwachte elf; Inter 1,22 blijft zonder value.",
+   "url": "https://www.pazzidifanta.com/news/inter-torino-probabili-formazioni-15a-giornata-seriea-2026-2027-461362"
+  },
+  {
+   "tag": "SCHORSING",
+   "time": "10:58",
+   "title": "Everton zonder Tarkowski in Brighton",
+   "body": "Tarkowski geschorst en Norgaard geblesseerd bij Everton; Brighton mist wel Mitoma, O'Riley en Ferguson en wacht op Dunk (Brighton–Everton, 15:00). Brighton 1,72, kans onder 60%: geen pick.",
+   "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/"
   }
  ],
- "summary": "Uitslagen van gisteren: Betis–Racing 1-1, Como–Bologna 2-1 en Gil Vicente–Sporting 0-4. Vandaag kies ik geen nieuwe bets: geen favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), Arsenal (vijf gelijke spelen en 2-4 tegen Real Madrid) en Real Sociedad (vijf nederlagen op rij tot donderdag) vallen af op vorm, en Fiorentina (16e, degradatiestrijd) ligt net onder 60%. W50 eindigt dus met 2 eigen keuzes (Leverkusen raak, Atlético open; Atlético mist Julián Álvarez, Sorloth, Lookman en Baena). Let op: de odds in de cache komen van gisteravond (20:40 UTC); de ochtendupdate was nog niet gebeurd.",
+ "summary": "Uitslagen van gisteren: Betis–Racing 1-1, Como–Bologna 2-1 en Gil Vicente–Sporting 0-4. Vandaag kies ik geen nieuwe bets: geen favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), Arsenal (vijf gelijke spelen en 2-4 tegen Real Madrid) en Real Sociedad (vijf nederlagen op rij tot donderdag) vallen af op vorm, en Fiorentina (16e, degradatiestrijd) ligt net onder 60%. W50 eindigt dus met 2 eigen keuzes (Leverkusen raak, Atlético open; Atlético mist Julián Álvarez, Sorloth, Lookman en Baena). Let op: de odds in de cache komen van gisteravond (20:40 UTC); de ochtendupdate was nog niet gebeurd. Weekendronde (10u58): geen nieuwe keuzes; het laatste nieuws (Inter zonder Bisseck en Zielinski, Everton zonder Tarkowski, Roma zonder Mancini en Wesley) verandert niets aan de value, en alle favorieten van vandaag blijven onder de drempel. Unibet-odds kon ik niet live controleren; de cache is van gisteravond.",
  "portfolio": {
   "weeks": [
    {
