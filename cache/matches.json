@@ -1,36 +1,19 @@
 [
  {
-  "id": "3687b7421ae896a7d4f204ac3a424207",
-  "league": "Premier League",
-  "kickoff": "2026-12-14T20:00:00Z",
-  "home": "Hull City",
-  "away": "Tottenham Hotspur",
-  "unibet": {
-   "home": 4.7,
-   "away": 1.82,
-   "draw": 3.85
-  },
-  "p_market": {
-   "home": 0.2112,
-   "draw": 0.2612,
-   "away": 0.5276
-  }
- },
- {
   "id": "fc73f0c76cc7c7d2a4c371486578dddd",
   "league": "Premier League",
   "kickoff": "2026-12-19T12:30:00Z",
   "home": "Brentford",
   "away": "Newcastle United",
   "unibet": {
-   "home": 1.83,
-   "away": 4.0,
-   "draw": 4.2
+   "home": 1.93,
+   "away": 3.95,
+   "draw": 4.0
   },
   "p_market": {
-   "home": 0.5027,
-   "draw": 0.2415,
-   "away": 0.2558
+   "home": 0.4912,
+   "draw": 0.2485,
+   "away": 0.2603
   }
  },
  {
@@ -40,14 +23,14 @@
   "home": "Bournemouth",
   "away": "Coventry City",
   "unibet": {
-   "home": 1.43,
-   "away": 7.5,
-   "draw": 5.0
+   "home": 1.4,
+   "away": 8.0,
+   "draw": 5.4
   },
   "p_market": {
-   "home": 0.6733,
-   "draw": 0.1947,
-   "away": 0.132
+   "home": 0.6891,
+   "draw": 0.1886,
+   "away": 0.1222
   }
  },
  {
@@ -57,14 +40,14 @@
   "home": "Leeds United",
   "away": "Fulham",
   "unibet": {
-   "away": 4.6,
-   "home": 1.81,
+   "away": 4.7,
+   "home": 1.83,
    "draw": 3.8
   },
   "p_market": {
-   "home": 0.5228,
-   "draw": 0.2589,
-   "away": 0.2183
+   "home": 0.5261,
+   "draw": 0.259,
+   "away": 0.2149
   }
  },
  {
@@ -75,13 +58,13 @@
   "away": "Hull City",
   "unibet": {
    "away": 13.0,
-   "home": 1.21,
+   "home": 1.22,
    "draw": 7.5
   },
   "p_market": {
-   "home": 0.7937,
-   "draw": 0.128,
-   "away": 0.0783
+   "home": 0.7721,
+   "draw": 0.1374,
+   "away": 0.0905
   }
  },
  {
@@ -91,14 +74,14 @@
   "home": "Liverpool",
   "away": "Tottenham Hotspur",
   "unibet": {
-   "home": 1.93,
-   "away": 3.75,
-   "draw": 4.0
+   "home": 1.95,
+   "away": 3.85,
+   "draw": 3.95
   },
   "p_market": {
-   "home": 0.4985,
-   "draw": 0.246,
-   "away": 0.2555
+   "home": 0.5015,
+   "draw": 0.2471,
+   "away": 0.2514
   }
  },
  {
@@ -108,14 +91,14 @@
   "home": "Brighton and Hove Albion",
   "away": "Ipswich Town",
   "unibet": {
-   "home": 1.38,
-   "away": 8.5,
-   "draw": 5.3
+   "home": 1.33,
+   "away": 10.0,
+   "draw": 5.8
   },
   "p_market": {
-   "home": 0.7041,
-   "draw": 0.179,
-   "away": 0.1169
+   "home": 0.7192,
+   "draw": 0.1735,
+   "away": 0.1073
   }
  },
  {
@@ -125,14 +108,14 @@
   "home": "Sunderland",
   "away": "Crystal Palace",
   "unibet": {
-   "away": 3.4,
-   "home": 2.2,
+   "away": 3.2,
+   "home": 2.35,
    "draw": 3.5
   },
   "p_market": {
-   "home": 0.4316,
-   "draw": 0.2839,
-   "away": 0.2844
+   "home": 0.4094,
+   "draw": 0.2831,
+   "away": 0.3074
   }
  },
  {
@@ -142,14 +125,14 @@
   "home": "Nottingham Forest",
   "away": "Everton",
   "unibet": {
-   "away": 3.85,
-   "home": 2.04,
-   "draw": 3.55
+   "away": 3.6,
+   "home": 2.2,
+   "draw": 3.45
   },
   "p_market": {
-   "home": 0.4608,
-   "draw": 0.2811,
-   "away": 0.2581
+   "home": 0.4482,
+   "draw": 0.2831,
+   "away": 0.2687
   }
  },
  {
@@ -159,48 +142,31 @@
   "home": "Arsenal",
   "away": "Manchester United",
   "unibet": {
-   "home": 1.45,
-   "away": 6.75,
-   "draw": 5.0
+   "home": 1.36,
+   "away": 8.5,
+   "draw": 5.8
   },
   "p_market": {
-   "home": 0.6607,
-   "draw": 0.1956,
-   "away": 0.1436
+   "home": 0.701,
+   "draw": 0.1774,
+   "away": 0.1215
   }
  },
  {
-  "id": "b0e098cb07f4916a905fbc0863b15492",
-  "league": "LaLiga",
-  "kickoff": "2026-12-13T20:00:00Z",
-  "home": "Real Madrid",
-  "away": "CA Osasuna",
+  "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+  "league": "Premier League",
+  "kickoff": "2026-12-21T20:00:00Z",
+  "home": "Chelsea",
+  "away": "Aston Villa",
   "unibet": {
-   "away": 21.0,
-   "home": 1.12,
-   "draw": 11.0
+   "away": 3.6,
+   "home": 2.02,
+   "draw": 3.95
   },
   "p_market": {
-   "home": 0.851,
-   "draw": 0.0977,
-   "away": 0.0513
-  }
- },
- {
-  "id": "1d1a2c119065ac2e071edcbb245bed65",
-  "league": "LaLiga",
-  "kickoff": "2026-12-14T20:00:00Z",
-  "home": "Espanyol",
-  "away": "Celta Vigo",
-  "unibet": {
-   "away": 2.9,
-   "home": 2.63,
-   "draw": 3.3
-  },
-  "p_market": {
-   "home": 0.3695,
-   "draw": 0.3021,
-   "away": 0.3284
+   "home": 0.4838,
+   "draw": 0.247,
+   "away": 0.2692
   }
  },
  {
@@ -211,13 +177,13 @@
   "away": "Real Racing Club de Santander",
   "unibet": {
    "away": 6.0,
-   "home": 1.53,
+   "home": 1.51,
    "draw": 4.7
   },
   "p_market": {
    "home": 0.6267,
-   "draw": 0.2044,
-   "away": 0.169
+   "draw": 0.2046,
+   "away": 0.1688
   }
  },
  {
@@ -228,13 +194,13 @@
   "away": "Espanyol",
   "unibet": {
    "away": 3.45,
-   "home": 2.23,
-   "draw": 3.4
+   "home": 2.25,
+   "draw": 3.35
   },
   "p_market": {
-   "home": 0.4323,
-   "draw": 0.286,
-   "away": 0.2817
+   "home": 0.4432,
+   "draw": 0.2845,
+   "away": 0.2723
   }
  },
  {
@@ -249,9 +215,9 @@
    "draw": 3.65
   },
   "p_market": {
-   "home": 0.3339,
-   "draw": 0.2651,
-   "away": 0.4011
+   "home": 0.3248,
+   "draw": 0.2649,
+   "away": 0.4102
   }
  },
  {
@@ -261,13 +227,13 @@
   "home": "Barcelona",
   "away": "Real Sociedad",
   "unibet": {
-   "home": 1.14,
+   "home": 1.12,
    "away": 18.0,
-   "draw": 10.0
+   "draw": 10.5
   },
   "p_market": {
-   "home": 0.8461,
-   "draw": 0.0937,
+   "home": 0.8452,
+   "draw": 0.0946,
    "away": 0.0602
   }
  },
@@ -278,14 +244,14 @@
   "home": "Rayo Vallecano",
   "away": "Málaga",
   "unibet": {
-   "away": 5.6,
+   "away": 5.5,
    "home": 1.63,
-   "draw": 4.2
+   "draw": 4.1
   },
   "p_market": {
-   "home": 0.5782,
-   "draw": 0.2332,
-   "away": 0.1886
+   "home": 0.578,
+   "draw": 0.2342,
+   "away": 0.1878
   }
  },
  {
@@ -297,12 +263,12 @@
   "unibet": {
    "away": 1.97,
    "home": 4.1,
-   "draw": 3.5
+   "draw": 3.55
   },
   "p_market": {
-   "home": 0.2337,
-   "draw": 0.2687,
-   "away": 0.4976
+   "home": 0.2336,
+   "draw": 0.269,
+   "away": 0.4973
   }
  },
  {
@@ -312,14 +278,14 @@
   "home": "Alavés",
   "away": "Elche CF",
   "unibet": {
-   "home": 1.82,
+   "home": 1.81,
    "away": 4.6,
    "draw": 3.75
   },
   "p_market": {
-   "home": 0.5319,
-   "draw": 0.2579,
-   "away": 0.2102
+   "home": 0.5341,
+   "draw": 0.2587,
+   "away": 0.2072
   }
  },
  {
@@ -329,48 +295,48 @@
   "home": "Getafe",
   "away": "Levante",
   "unibet": {
-   "home": 2.4,
+   "home": 2.43,
    "away": 3.2,
    "draw": 3.25
   },
   "p_market": {
-   "home": 0.4008,
-   "draw": 0.2951,
-   "away": 0.3041
+   "home": 0.3941,
+   "draw": 0.2987,
+   "away": 0.3072
   }
  },
  {
-  "id": "782e788027c3b83404872cc28710d661",
-  "league": "Serie A",
-  "kickoff": "2026-12-14T17:30:00Z",
-  "home": "Atalanta BC",
-  "away": "Genoa",
+  "id": "f39ad3b2d7ee539f8c661ce41b931a29",
+  "league": "LaLiga",
+  "kickoff": "2026-12-20T20:00:00Z",
+  "home": "Deportivo La Coruña",
+  "away": "Real Madrid",
   "unibet": {
-   "home": 1.82,
-   "away": 4.2,
-   "draw": 3.8
+   "home": 9.5,
+   "away": 1.3,
+   "draw": 5.8
   },
   "p_market": {
-   "home": 0.5199,
-   "draw": 0.2494,
-   "away": 0.2307
+   "home": 0.1052,
+   "draw": 0.1556,
+   "away": 0.7392
   }
  },
  {
-  "id": "69e8360e54f526b39c6a48eb5082592d",
-  "league": "Serie A",
-  "kickoff": "2026-12-14T19:45:00Z",
-  "home": "Juventus",
-  "away": "Monza",
+  "id": "757d17128db67ba3b3eb351149229ff8",
+  "league": "LaLiga",
+  "kickoff": "2026-12-21T20:00:00Z",
+  "home": "Athletic Bilbao",
+  "away": "Real Betis",
   "unibet": {
-   "home": 1.38,
-   "away": 8.0,
-   "draw": 4.8
+   "home": 2.1,
+   "away": 3.4,
+   "draw": 3.75
   },
   "p_market": {
-   "home": 0.685,
-   "draw": 0.1921,
-   "away": 0.1229
+   "home": 0.4665,
+   "draw": 0.2575,
+   "away": 0.276
   }
  },
  {
@@ -385,9 +351,9 @@
    "draw": 4.0
   },
   "p_market": {
-   "home": 0.341,
-   "draw": 0.2482,
-   "away": 0.4108
+   "home": 0.3257,
+   "draw": 0.2464,
+   "away": 0.4278
   }
  },
  {
@@ -402,9 +368,9 @@
    "draw": 5.75
   },
   "p_market": {
-   "home": 0.1101,
-   "draw": 0.1598,
-   "away": 0.7301
+   "home": 0.1087,
+   "draw": 0.1587,
+   "away": 0.7326
   }
  },
  {
@@ -419,9 +385,9 @@
    "draw": 3.8
   },
   "p_market": {
-   "home": 0.5276,
-   "draw": 0.2519,
-   "away": 0.2205
+   "home": 0.521,
+   "draw": 0.2564,
+   "away": 0.2226
   }
  },
  {
@@ -431,14 +397,14 @@
   "home": "AC Milan",
   "away": "Como",
   "unibet": {
-   "home": 2.7,
-   "away": 2.6,
-   "draw": 3.55
+   "home": 2.6,
+   "away": 2.65,
+   "draw": 3.5
   },
   "p_market": {
-   "home": 0.3709,
-   "draw": 0.2709,
-   "away": 0.3583
+   "home": 0.3748,
+   "draw": 0.2711,
+   "away": 0.3541
   }
  },
  {
@@ -448,14 +414,14 @@
   "home": "AS Roma",
   "away": "Juventus",
   "unibet": {
-   "home": 1.97,
-   "away": 3.65,
+   "home": 2.02,
+   "away": 3.7,
    "draw": 3.7
   },
   "p_market": {
-   "home": 0.478,
-   "draw": 0.2726,
-   "away": 0.2494
+   "home": 0.4989,
+   "draw": 0.2642,
+   "away": 0.2369
   }
  },
  {
@@ -470,9 +436,9 @@
    "draw": 3.45
   },
   "p_market": {
-   "home": 0.413,
-   "draw": 0.2835,
-   "away": 0.3036
+   "home": 0.4091,
+   "draw": 0.2866,
+   "away": 0.3043
   }
  },
  {
@@ -482,14 +448,14 @@
   "home": "Torino",
   "away": "Cagliari",
   "unibet": {
-   "away": 3.5,
-   "home": 2.12,
-   "draw": 3.4
+   "away": 3.7,
+   "home": 2.08,
+   "draw": 3.3
   },
   "p_market": {
-   "home": 0.4568,
-   "draw": 0.2971,
-   "away": 0.246
+   "home": 0.4712,
+   "draw": 0.2944,
+   "away": 0.2344
   }
  },
  {
@@ -499,14 +465,14 @@
   "home": "Venezia",
   "away": "Monza",
   "unibet": {
-   "away": 2.95,
-   "home": 2.35,
+   "away": 3.05,
+   "home": 2.3,
    "draw": 3.45
   },
   "p_market": {
-   "home": 0.4127,
-   "draw": 0.2771,
-   "away": 0.3102
+   "home": 0.419,
+   "draw": 0.2778,
+   "away": 0.3032
   }
  },
  {
@@ -521,9 +487,9 @@
    "draw": 3.25
   },
   "p_market": {
-   "home": 0.431,
-   "draw": 0.2926,
-   "away": 0.2764
+   "home": 0.429,
+   "draw": 0.2939,
+   "away": 0.2771
   }
  },
  {
@@ -533,14 +499,14 @@
   "home": "Atalanta BC",
   "away": "Napoli",
   "unibet": {
-   "home": 3.0,
-   "away": 2.18,
-   "draw": 3.8
+   "home": 2.75,
+   "away": 2.38,
+   "draw": 4.0
   },
   "p_market": {
-   "home": 0.3197,
-   "draw": 0.2501,
-   "away": 0.4301
+   "home": 0.3447,
+   "draw": 0.2469,
+   "away": 0.4084
   }
  },
  {
@@ -550,14 +516,14 @@
   "home": "Bayern Munich",
   "away": "Werder Bremen",
   "unibet": {
-   "home": 1.38,
+   "home": 1.36,
    "away": 7.0,
-   "draw": 5.75
+   "draw": 5.8
   },
   "p_market": {
-   "home": 0.6941,
-   "draw": 0.1657,
-   "away": 0.1402
+   "home": 0.7034,
+   "draw": 0.1629,
+   "away": 0.1337
   }
  },
  {
@@ -567,14 +533,14 @@
   "home": "FSV Mainz 05",
   "away": "1. FC Köln",
   "unibet": {
-   "away": 4.35,
-   "home": 1.76,
-   "draw": 4.1
+   "away": 3.75,
+   "home": 1.93,
+   "draw": 3.85
   },
   "p_market": {
-   "home": 0.5236,
-   "draw": 0.2383,
-   "away": 0.2381
+   "home": 0.4874,
+   "draw": 0.2439,
+   "away": 0.2687
   }
  },
  {
@@ -584,14 +550,14 @@
   "home": "Augsburg",
   "away": "SC Paderborn",
   "unibet": {
-   "home": 1.76,
-   "away": 4.1,
-   "draw": 4.35
+   "home": 1.72,
+   "away": 4.3,
+   "draw": 4.4
   },
   "p_market": {
-   "home": 0.5527,
-   "draw": 0.2203,
-   "away": 0.227
+   "home": 0.5792,
+   "draw": 0.2089,
+   "away": 0.2119
   }
  },
  {
@@ -601,14 +567,14 @@
   "home": "Bayer Leverkusen",
   "away": "Eintracht Frankfurt",
   "unibet": {
-   "home": 1.53,
-   "away": 5.4,
-   "draw": 5.0
+   "home": 1.5,
+   "away": 5.5,
+   "draw": 5.1
   },
   "p_market": {
-   "home": 0.6203,
-   "draw": 0.1909,
-   "away": 0.1888
+   "home": 0.6498,
+   "draw": 0.177,
+   "away": 0.1731
   }
  },
  {
@@ -618,14 +584,14 @@
   "home": "Elversberg",
   "away": "Hamburger SV",
   "unibet": {
-   "home": 1.93,
-   "away": 3.75,
-   "draw": 3.9
+   "home": 1.85,
+   "away": 3.95,
+   "draw": 4.0
   },
   "p_market": {
-   "home": 0.5032,
-   "draw": 0.2419,
-   "away": 0.255
+   "home": 0.5131,
+   "draw": 0.2393,
+   "away": 0.2475
   }
  },
  {
@@ -640,9 +606,9 @@
    "draw": 4.0
   },
   "p_market": {
-   "home": 0.4274,
-   "draw": 0.2366,
-   "away": 0.336
+   "home": 0.4273,
+   "draw": 0.2342,
+   "away": 0.3385
   }
  },
  {
@@ -657,9 +623,9 @@
    "draw": 4.0
   },
   "p_market": {
-   "home": 0.458,
-   "draw": 0.2488,
-   "away": 0.2931
+   "home": 0.4744,
+   "draw": 0.2486,
+   "away": 0.277
   }
  },
  {
@@ -669,14 +635,14 @@
   "home": "Union Berlin",
   "away": "TSG Hoffenheim",
   "unibet": {
-   "away": 1.87,
-   "home": 3.85,
+   "away": 1.83,
+   "home": 3.9,
    "draw": 4.1
   },
   "p_market": {
-   "home": 0.2497,
-   "draw": 0.2249,
-   "away": 0.5254
+   "home": 0.2524,
+   "draw": 0.2243,
+   "away": 0.5234
   }
  },
  {
@@ -691,9 +657,9 @@
    "draw": 3.85
   },
   "p_market": {
-   "home": 0.4465,
-   "draw": 0.2503,
-   "away": 0.3032
+   "home": 0.4411,
+   "draw": 0.2495,
+   "away": 0.3094
   }
  },
  {
@@ -703,14 +669,14 @@
   "home": "SC Telstar",
   "away": "Willem II",
   "unibet": {
-   "home": 1.74,
+   "home": 1.73,
    "away": 4.75,
-   "draw": 4.25
+   "draw": 4.2
   },
   "p_market": {
-   "home": 0.5587,
-   "draw": 0.2264,
-   "away": 0.2148
+   "home": 0.5527,
+   "draw": 0.229,
+   "away": 0.2182
   }
  },
  {
@@ -720,14 +686,14 @@
   "home": "Excelsior",
   "away": "AZ Alkmaar",
   "unibet": {
-   "away": 1.71,
-   "home": 4.9,
-   "draw": 4.3
+   "away": 1.75,
+   "home": 4.6,
+   "draw": 4.2
   },
   "p_market": {
-   "home": 0.2258,
-   "draw": 0.2295,
-   "away": 0.5447
+   "home": 0.2388,
+   "draw": 0.2365,
+   "away": 0.5247
   }
  },
  {
@@ -742,9 +708,9 @@
    "draw": 3.85
   },
   "p_market": {
-   "home": 0.3756,
-   "draw": 0.2605,
-   "away": 0.3639
+   "home": 0.3786,
+   "draw": 0.261,
+   "away": 0.3604
   }
  },
  {
@@ -754,14 +720,14 @@
   "home": "FC Utrecht",
   "away": "Heerenveen",
   "unibet": {
-   "home": 2.95,
+   "home": 3.0,
    "away": 2.25,
-   "draw": 3.95
+   "draw": 4.0
   },
   "p_market": {
-   "home": 0.3147,
-   "draw": 0.249,
-   "away": 0.4363
+   "home": 0.3106,
+   "draw": 0.2477,
+   "away": 0.4417
   }
  },
  {
@@ -771,14 +737,14 @@
   "home": "NEC Nijmegen",
   "away": "ADO Den Haag",
   "unibet": {
-   "away": 5.8,
-   "home": 1.55,
-   "draw": 4.9
+   "away": 6.0,
+   "home": 1.51,
+   "draw": 5.0
   },
   "p_market": {
-   "home": 0.6309,
-   "draw": 0.1968,
-   "away": 0.1722
+   "home": 0.6369,
+   "draw": 0.1945,
+   "away": 0.1686
   }
  },
  {
@@ -788,14 +754,14 @@
   "home": "Feyenoord",
   "away": "FC Twente Enschede",
   "unibet": {
-   "away": 3.1,
-   "home": 2.2,
-   "draw": 4.1
+   "away": 3.0,
+   "home": 2.28,
+   "draw": 4.0
   },
   "p_market": {
-   "home": 0.4205,
-   "draw": 0.2472,
-   "away": 0.3323
+   "home": 0.4263,
+   "draw": 0.2461,
+   "away": 0.3276
   }
  },
  {
@@ -807,12 +773,12 @@
   "unibet": {
    "away": 2.4,
    "home": 2.8,
-   "draw": 4.0
+   "draw": 3.95
   },
   "p_market": {
-   "home": 0.3552,
-   "draw": 0.253,
-   "away": 0.3918
+   "home": 0.3565,
+   "draw": 0.2511,
+   "away": 0.3924
   }
  },
  {
@@ -822,14 +788,14 @@
   "home": "Go Ahead Eagles",
   "away": "Ajax",
   "unibet": {
-   "away": 1.63,
-   "home": 5.0,
-   "draw": 4.8
+   "away": 1.61,
+   "home": 5.1,
+   "draw": 4.75
   },
   "p_market": {
-   "home": 0.2032,
-   "draw": 0.2067,
-   "away": 0.5901
+   "home": 0.2042,
+   "draw": 0.2091,
+   "away": 0.5866
   }
  },
  {
@@ -840,47 +806,13 @@
   "away": "FC Zwolle",
   "unibet": {
    "away": 20.0,
-   "home": 1.13,
+   "home": 1.12,
    "draw": 11.5
   },
   "p_market": {
-   "home": 0.843,
-   "draw": 0.0963,
-   "away": 0.0607
-  }
- },
- {
-  "id": "42c4e357e6ddcbfa0323f47bdd473cc4",
-  "league": "Primeira Liga",
-  "kickoff": "2026-12-13T20:30:00Z",
-  "home": "FC Porto",
-  "away": "CF Estrela",
-  "unibet": {
-   "away": 15.0,
-   "home": 1.12,
-   "draw": 7.0
-  },
-  "p_market": {
-   "home": 0.8327,
-   "draw": 0.1126,
-   "away": 0.0547
-  }
- },
- {
-  "id": "7f1ccd681d614d7a917e569c494ef297",
-  "league": "Primeira Liga",
-  "kickoff": "2026-12-14T20:15:00Z",
-  "home": "Benfica",
-  "away": "Braga",
-  "unibet": {
-   "home": 1.4,
-   "away": 6.25,
-   "draw": 4.35
-  },
-  "p_market": {
-   "home": 0.6529,
-   "draw": 0.1967,
-   "away": 0.1503
+   "home": 0.8388,
+   "draw": 0.0988,
+   "away": 0.0624
   }
  },
  {
@@ -895,9 +827,9 @@
    "draw": 3.05
   },
   "p_market": {
-   "home": 0.3483,
-   "draw": 0.302,
-   "away": 0.3497
+   "home": 0.3528,
+   "draw": 0.3009,
+   "away": 0.3463
   }
  },
  {
@@ -912,9 +844,9 @@
    "draw": 3.6
   },
   "p_market": {
-   "home": 0.5336,
-   "draw": 0.2584,
-   "away": 0.208
+   "home": 0.5327,
+   "draw": 0.2591,
+   "away": 0.2083
   }
  },
  {
@@ -929,9 +861,9 @@
    "draw": 3.05
   },
   "p_market": {
-   "home": 0.3889,
-   "draw": 0.3005,
-   "away": 0.3107
+   "home": 0.3921,
+   "draw": 0.2996,
+   "away": 0.3083
   }
  },
  {
@@ -946,9 +878,60 @@
    "draw": 3.25
   },
   "p_market": {
-   "home": 0.4742,
-   "draw": 0.272,
-   "away": 0.2539
+   "home": 0.4699,
+   "draw": 0.2774,
+   "away": 0.2527
+  }
+ },
+ {
+  "id": "dd2aa42799b26ee608f10caf910b2c74",
+  "league": "Primeira Liga",
+  "kickoff": "2026-12-20T20:30:00Z",
+  "home": "Santa Clara",
+  "away": "Vitória SC",
+  "unibet": {
+   "home": 2.45,
+   "away": 2.65,
+   "draw": 3.05
+  },
+  "p_market": {
+   "home": 0.3595,
+   "draw": 0.299,
+   "away": 0.3415
+  }
+ },
+ {
+  "id": "70331a1e2004af674f62c3517c3839c5",
+  "league": "Primeira Liga",
+  "kickoff": "2026-12-21T18:45:00Z",
+  "home": "Rio Ave FC",
+  "away": "Benfica",
+  "unibet": {
+   "away": 1.1,
+   "home": 16.0,
+   "draw": 8.0
+  },
+  "p_market": {
+   "home": 0.0634,
+   "draw": 0.1124,
+   "away": 0.8242
+  }
+ },
+ {
+  "id": "31348cffd76312794d62f735906f8617",
+  "league": "Primeira Liga",
+  "kickoff": "2026-12-21T20:45:00Z",
+  "home": "Famalicão",
+  "away": "FC Porto",
+  "unibet": {
+   "home": 6.75,
+   "away": 1.41,
+   "draw": 4.0
+  },
+  "p_market": {
+   "home": 0.1371,
+   "draw": 0.2146,
+   "away": 0.6483
   }
  },
  {
@@ -958,14 +941,14 @@
   "home": "Royal Antwerp",
   "away": "Leuven",
   "unibet": {
-   "away": 2.88,
-   "home": 2.18,
+   "away": 2.8,
+   "home": 2.25,
    "draw": 3.4
   },
   "p_market": {
-   "home": 0.4011,
-   "draw": 0.2577,
-   "away": 0.3411
+   "home": 0.3982,
+   "draw": 0.2579,
+   "away": 0.3439
   }
  },
  {
@@ -975,14 +958,14 @@
   "home": "SK Beveren",
   "away": "KV Mechelen",
   "unibet": {
-   "away": 3.0,
-   "home": 2.1,
-   "draw": 3.4
+   "away": 3.4,
+   "home": 1.93,
+   "draw": 3.5
   },
   "p_market": {
-   "home": 0.461,
-   "draw": 0.2597,
-   "away": 0.2793
+   "home": 0.4871,
+   "draw": 0.2523,
+   "away": 0.2606
   }
  },
  {
@@ -997,9 +980,9 @@
    "draw": 3.4
   },
   "p_market": {
-   "home": 0.4404,
-   "draw": 0.2631,
-   "away": 0.2965
+   "home": 0.4332,
+   "draw": 0.2655,
+   "away": 0.3013
   }
  },
  {
@@ -1014,9 +997,9 @@
    "draw": 3.4
   },
   "p_market": {
-   "home": 0.4031,
-   "draw": 0.2708,
-   "away": 0.326
+   "home": 0.4044,
+   "draw": 0.2661,
+   "away": 0.3296
   }
  },
  {
@@ -1031,9 +1014,9 @@
    "draw": 3.3
   },
   "p_market": {
-   "home": 0.3956,
-   "draw": 0.2794,
-   "away": 0.325
+   "home": 0.3967,
+   "draw": 0.2761,
+   "away": 0.3273
   }
  },
  {
@@ -1048,9 +1031,9 @@
    "draw": 3.5
   },
   "p_market": {
-   "home": 0.2943,
-   "draw": 0.2602,
-   "away": 0.4454
+   "home": 0.2906,
+   "draw": 0.259,
+   "away": 0.4504
   }
  },
  {
@@ -1060,14 +1043,14 @@
   "home": "Sint Truiden",
   "away": "KV Kortrijk",
   "unibet": {
-   "away": 5.8,
+   "away": 5.75,
    "home": 1.43,
    "draw": 4.4
   },
   "p_market": {
-   "home": 0.6321,
-   "draw": 0.181,
-   "away": 0.1869
+   "home": 0.6616,
+   "draw": 0.1899,
+   "away": 0.1485
   }
  },
  {
@@ -1082,9 +1065,9 @@
    "draw": 3.55
   },
   "p_market": {
-   "home": 0.4319,
-   "draw": 0.2563,
-   "away": 0.3118
+   "home": 0.4268,
+   "draw": 0.2526,
+   "away": 0.3206
   }
  },
  {
@@ -1094,14 +1077,14 @@
   "home": "Westerlo",
   "away": "Gent",
   "unibet": {
-   "away": 2.1,
-   "home": 3.0,
-   "draw": 3.5
+   "away": 2.18,
+   "home": 2.85,
+   "draw": 3.4
   },
   "p_market": {
-   "home": 0.319,
+   "home": 0.334,
    "draw": 0.2694,
-   "away": 0.4116
+   "away": 0.3966
   }
  }
 ]
