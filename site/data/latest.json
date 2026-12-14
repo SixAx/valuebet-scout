@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T22:39:12Z",
+ "generated_at": "2026-12-14T06:48:19Z",
  "fetched_at": "2026-12-13T19:52:47Z",
- "research_date": "2026-12-13",
+ "research_date": "2026-12-14",
  "odds_remaining": "360",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -146,7 +146,7 @@
     "Brighton and Hove Albion is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brighton and Hove Albion wint ongeveer 70%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,38; een eerlijke odds voor die kans is 1,42. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,8% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €13,80 terug als het lukt (winst €3,80). In ongeveer 30% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Brighton speelde zaterdag 1-1 tegen Everton (gelijkmaker Beto in de blessuretijd, Flashscore) na een reeks van DDLLW en mist o.a. Mitoma, O'Riley en Ferguson. Value 0,972 maar slechte vorm en meerdere afwezige basisspelers: voorlopig geen pick."
    ]
   },
   {
@@ -826,7 +826,7 @@
     "Juventus is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Juventus wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,38, terwijl een eerlijke odds voor die kans 1,46 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,80 terug als het lukt (winst €3,80). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Juventus mist de geschorste Kolo Muani en zet na de Europa League-rotatie weer de vaste spelers in; Monza mist Birindelli (breuk) en waarschijnlijk Lucchesi, Varela twijfelachtig (SOS Fanta, 11/12). Juve 1,38, value 0,945 als thuisfavoriet: geen pick."
    ]
   },
   {
@@ -1025,12 +1025,19 @@
    "p_elo": null,
    "fair_odds": 1.53,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Tipt Benfica-zege aan 1,42: vijf competitiezeges op rij tegen een wisselvallig Braga.",
+     "source": "Dailysports",
+     "url": "https://dailysports.net/predictions/benfica-vs-braga-prediction-and-preview-for-the-14th-round-of-the-portuguese-league/"
+    }
+   ],
    "why": [
     "Benfica is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Benfica wint ongeveer 65%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,40, terwijl een eerlijke odds voor die kans 1,53 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,6% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 35% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Benfica (2e, 34 punten) won de laatste vijf competitiematchen; Braga (7e, 21 punten) speelde 1-1 tegen Casa Pia, won 3-2 tegen Arouca en verloor 1-0 bij Brann (Dailysports). Geen blessurenieuws gevonden. Benfica 1,40, value 0,914: geen pick."
    ]
   },
   {
@@ -1831,62 +1838,20 @@
  ],
  "promos": [
   {
-   "name": "Odds-boost Anderlecht scoort eerst",
-   "type": "other",
-   "note": "Anderlecht scoort het eerste doelpunt tegen Charleroi: 2,00 in plaats van 1,63 (gezien op de Unibet-voetbalpagina op 13/12).",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
-  },
-  {
    "name": "Adventskalender 'De Kerstman speelt op de 10'",
    "type": "other",
-   "note": "Elke dag tot Kerstmis een gratis spel ('Open je vakje'); geen details over wedstrijden of odds.",
+   "note": "Elke dag tot Kerstmis een gratis spel ('Open je vakje'); gezien op 13/12, vandaag niet opnieuw kunnen controleren.",
    "url": "https://nl.unibetsports.be/betting/sports/filter/football"
   },
   {
    "name": "Voetbaltoernooien december",
    "type": "other",
-   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen.",
+   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen; gezien op 13/12, vandaag niet opnieuw kunnen controleren.",
    "url": "https://nl.unibetsports.be/betting/sports/filter/football"
   }
  ],
- "alerts": [
-  {
-   "tag": "PROMO",
-   "time": "07:50",
-   "title": "Odds-boost: Anderlecht scoort eerst aan 2,00",
-   "body": "Unibet boost 'Anderlecht scoort het eerste doelpunt' van 1,63 naar 2,00 (Anderlecht–Charleroi, 13:30). Geen 1X2-markt, dus niet in de portefeuille; voorwaarden niet gezien.",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "07:50",
-   "title": "Bayern zwaar gehavend in Hoffenheim",
-   "body": "Kane, Musiala, Neuer, Laimer en Saibari geblesseerd, Kimmich geschorst en Olise waarschijnlijk out, na 3-5 thuis tegen Slavia. Raakt Hoffenheim–Bayern (Bayern 1,75).",
-   "url": "https://fcbinside.de/2026/12/12/reicht-es-fuer-olise-und-gnabry-kompany-gibt-personalupdate-vor-dem-hoffenheim-spiel/"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "07:50",
-   "title": "Atlético zonder Julián Álvarez tegen Valencia",
-   "body": "Julián Álvarez (voet), Sorloth, Lookman en Baena ontbreken bij Atlético; dat raakt onze open keuze Atlético–Valencia (1,35).",
-   "url": "https://www.mundiario.com/deportes/atletico-busca-recuperar-pulso-valencia-que-llega-crecimiento/20261213011818458117.html"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "10:58",
-   "title": "Inter zonder Bisseck en Zielinski, Thuram onzeker",
-   "body": "Bisseck niet geselecteerd na een verkeersongeval, Zielinski geblesseerd op training, Thuram twijfelachtig (Inter–Torino, 15:00). Geen basisspelers van de verwachte elf; Inter 1,22 blijft zonder value.",
-   "url": "https://www.pazzidifanta.com/news/inter-torino-probabili-formazioni-15a-giornata-seriea-2026-2027-461362"
-  },
-  {
-   "tag": "SCHORSING",
-   "time": "10:58",
-   "title": "Everton zonder Tarkowski in Brighton",
-   "body": "Tarkowski geschorst en Norgaard geblesseerd bij Everton; Brighton mist wel Mitoma, O'Riley en Ferguson en wacht op Dunk (Brighton–Everton, 15:00). Brighton 1,72, kans onder 60%: geen pick.",
-   "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/"
-  }
- ],
- "summary": "Uitslagen van gisteren: Betis–Racing 1-1, Como–Bologna 2-1 en Gil Vicente–Sporting 0-4. Vandaag kies ik geen nieuwe bets: geen favoriet met ≥60% winkans haalt de value-drempel (thuisfavorieten ≥0,97), Arsenal (vijf gelijke spelen en 2-4 tegen Real Madrid) en Real Sociedad (vijf nederlagen op rij tot donderdag) vallen af op vorm, en Fiorentina (16e, degradatiestrijd) ligt net onder 60%. W50 eindigt dus met 2 eigen keuzes (Leverkusen raak, Atlético open; Atlético mist Julián Álvarez, Sorloth, Lookman en Baena). Let op: de odds in de cache komen van gisteravond (20:40 UTC); de ochtendupdate was nog niet gebeurd. Weekendronde (10u58): geen nieuwe keuzes; het laatste nieuws (Inter zonder Bisseck en Zielinski, Everton zonder Tarkowski, Roma zonder Mancini en Wesley) verandert niets aan de value, en alle favorieten van vandaag blijven onder de drempel. Unibet-odds kon ik niet live controleren; de cache is van gisteravond.",
+ "alerts": [],
+ "summary": "Uitslagen van gisteren: Ajax–Cambuur 2-1 en Real Madrid–Osasuna 5-0. Vandaag kies ik nog geen bets: de favorieten van vanavond halen de value-drempel niet (Juventus 0,945 en Benfica 0,914 als thuisfavoriet, Tottenham in Hull maar 53%), en voor de weekendmatchen wacht ik op vers blessure- en opstellingsnieuws later deze week (kandidaten: NEC–ADO, Lecce–Inter; Brighton valt af op vorm en afwezigen). Let op: de odds in de cache komen van gisteravond (19:52 UTC); de ochtendupdate was om 07:47 nog niet binnen, en de Unibet-promo's kon ik vandaag niet rechtstreeks controleren.",
  "portfolio": {
   "weeks": [
    {
@@ -1900,7 +1865,7 @@
     "staked": 20.0,
     "returned": 15.4,
     "pnl": -4.6,
-    "report": "",
+    "report": "Week 50 telde maar 2 bets: Leverkusen tegen Besiktas (eigen keuze, €10 aan 1,54) won 4-0, en de automatisch aangevulde Atlético–Valencia (€10 aan 1,33) eindigde 2-2. Resultaat: €20 ingezet, €15,40 terug, −€4,60 (−23%). Strengheid werkte in de zin dat ik veel krap geprijsde favorieten liet liggen, maar de ene automatische aanvulling (value −3,9%, en Atlético zonder Julián Álvarez, Sorloth en Lookman) was precies het soort bet dat ik zelf had afgewezen. Na zes weken staan de eigen keuzes op 3 op 13 en de automatische favorieten op 22 op 33 (−3%): favorieten met value ≥ −3% blijven de enige groep in de plus (+2,8%, n=54). Nieuwe regel na de kalibratie: geen eigen keuzes meer op Europa League-favorieten (n=29, −28%). Deze week kies ik pas donderdag en vrijdag, met vers opstellingsnieuws, en enkel favorieten met value ≥ 0,97.",
     "breakdown": {
      "type": {
       "Favorieten": {
@@ -2199,7 +2164,7 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 361,
+  "n": 363,
   "rows": [
    {
     "label": "0–30%",
@@ -2227,21 +2192,21 @@
    },
    {
     "label": "65–75%",
-    "n": 69,
-    "pred": 0.6923,
-    "hit": 0.6667
+    "n": 70,
+    "pred": 0.693,
+    "hit": 0.6714
    },
    {
     "label": "75–85%",
-    "n": 38,
-    "pred": 0.7919,
-    "hit": 0.7368
+    "n": 39,
+    "pred": 0.7928,
+    "hit": 0.7436
    }
   ],
-  "clv": -0.0127,
-  "pred_avg": 0.5066,
-  "hit_avg": 0.5014,
-  "brier": 0.2165
+  "clv": -0.013,
+  "pred_avg": 0.5081,
+  "hit_avg": 0.5041,
+  "brier": 0.2156
  },
  "settings": {
   "min_value": 0.03,

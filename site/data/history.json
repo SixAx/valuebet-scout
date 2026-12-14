@@ -8470,13 +8470,15 @@
    "ev": -0.0848,
    "score": 3.4,
    "tipped_at": "2026-12-07T16:55:04Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.417,
-   "clv": -0.1251
+   "clv": -0.1251,
+   "result": "2-1",
+   "settled_at": "2026-12-14T06:48:19Z"
   },
   {
    "key": "ff430a02af6a0844b8c5c71d4aef6e46|away",
@@ -8629,13 +8631,15 @@
    "ev": -0.047,
    "score": 4.9,
    "tipped_at": "2026-12-08T16:37:13Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.175,
-   "clv": -0.0213
+   "clv": -0.0213,
+   "result": "5-0",
+   "settled_at": "2026-12-14T06:48:19Z"
   },
   {
    "key": "69e8360e54f526b39c6a48eb5082592d|home",
@@ -9263,6 +9267,7 @@
   "2026-W46": "Week 46 (9–15 november) was een interlandweek: er stonden geen clubwedstrijden in de lijst, dus ik koos geen enkele bet en er werd niets ingezet of gewonnen (€0). Dat was bewust: op zondag lagen de odds voor het weekend van 20–22 november al klaar, maar geen enkele favoriet haalde eigen kans × odds ≥ 1, en picks die zes dagen vooraf vastliggen zonder opstellingsnieuws zijn een slechte ruil. Na drie weken staat de balans op W44 −€18,30 en W45 −€10; de favorieten draaiden licht positief, de risicobets (0 op 6) waren de grote verliespost. Deze week speel ik volgens de nieuwe strategie: vooral favorieten en 2–3 veilige combi's, hoogstens één kleine risicobet, en ik kies pas later in de week als het ploegnieuws vers is.",
   "2026-W47": "Week 47 eindigde op 6 van 10 raak: €100 ingezet, €85 terug, −€15 (−15%). Alle tien bets waren favorieten die de engine automatisch aanvulde, want ik vond doorheen de week geen enkele bet met eigen kans × odds ≥ 1; ze hadden alle tien een verwachte waarde van −1,6% tot −4,4%. Serie A (3 op 4, o.a. Roma 1-5 in Parma en Juve 4-0) en de Bundesliga (2 op 2) deden het goed, maar drie gelijke spelen (Newcastle–Arsenal 2-2, Monaco–Auxerre 1-1, Atalanta–Inter 4-4) en het verlies van Go Ahead Eagles (0-1) kostten telkens €10. Na vier weken staat de balans op −€43,30 over €275 ingezet en nog geen enkele winstweek: met favorieten tegen Unibet-odds onder de marktprijs is er structureel geen voordeel. Deze week kies ik alleen bets waar Unibet minstens de eerlijke prijs betaalt of waar vers nieuws de kans duidelijk verhoogt, en laat ik liever budget liggen dan de week op te vullen.",
   "2026-W48": "Week 48 eindigde op 7 van 10 raak: €100 ingezet, €99,40 terug, −€0,60. Slechts één keuze was echt van mij (Union tegen Lech, 2-2, −€10); de andere negen vulde de engine aan met favorieten, en daarvan wonnen er zeven (Leeds, Inter, Frosinone, Mainz, Athletic, Roma en Barça). De twee nederlagen kwamen zondag: Brighton verloor 0-1 van Newcastle na een vroege strafschop en Hoffenheim ging met tien man (rood na 20') met 0-4 onderuit tegen Augsburg. Serie A (3 op 3) en LaLiga (2 op 2) deden het weer goed; de verliezen zaten bij favorieten met odds rond 1,40–1,70 in evenwichtigere duels. Het blijft zo dat de Unibet-odds op favorieten meestal 2–5% onder de marktprijs liggen; deze week kies ik daarom opnieuw alleen bets waar eigen kans × odds minstens rond 1 ligt of waar vers nieuws de kans duidelijk verhoogt, en neem ik liever geen pick dan een opvuller.",
-  "2026-W49": "Week 49 was zwak: van de drie afgeronde keuzes won er één (Milan 1-0 tegen Parma, +€2,40), Bournemouth verloor thuis 0-2 van Hull en Real Madrid speelde 1-1 in Bilbao: €30 ingezet, −€17,60, met Roma–Sporting (€10) nog open. De engine vulde in het weekend niets aan, omdat geen favoriet 60% én value ≥ −4% haalde; daardoor bleef het bij 4 bets en €40, wat ik verkies boven opvulling. Wat niet werkte: Bournemouth was een thuisfavoriet onder de gewone drempel (0,963) die ik via de uitzondering toch nam, en dat soort bets blijft over alle data verlieslatend. Kalibratie: thuisfavorieten staan op −9,2% (n=129) tegenover −0,8% voor uitfavorieten (n=64), dus nieuwe regel 4: voor thuisfavorieten geldt de uitzondering 0,94–0,97 niet meer. Deze week kies ik enkel favorieten met value ≥ −3% en een schoon onderzoek, met voorkeur voor uitfavorieten en CL/Bundesliga, en blijf ik weg van Europa League-favorieten tenzij alles klopt."
+  "2026-W49": "Week 49 was zwak: van de drie afgeronde keuzes won er één (Milan 1-0 tegen Parma, +€2,40), Bournemouth verloor thuis 0-2 van Hull en Real Madrid speelde 1-1 in Bilbao: €30 ingezet, −€17,60, met Roma–Sporting (€10) nog open. De engine vulde in het weekend niets aan, omdat geen favoriet 60% én value ≥ −4% haalde; daardoor bleef het bij 4 bets en €40, wat ik verkies boven opvulling. Wat niet werkte: Bournemouth was een thuisfavoriet onder de gewone drempel (0,963) die ik via de uitzondering toch nam, en dat soort bets blijft over alle data verlieslatend. Kalibratie: thuisfavorieten staan op −9,2% (n=129) tegenover −0,8% voor uitfavorieten (n=64), dus nieuwe regel 4: voor thuisfavorieten geldt de uitzondering 0,94–0,97 niet meer. Deze week kies ik enkel favorieten met value ≥ −3% en een schoon onderzoek, met voorkeur voor uitfavorieten en CL/Bundesliga, en blijf ik weg van Europa League-favorieten tenzij alles klopt.",
+  "2026-W50": "Week 50 telde maar 2 bets: Leverkusen tegen Besiktas (eigen keuze, €10 aan 1,54) won 4-0, en de automatisch aangevulde Atlético–Valencia (€10 aan 1,33) eindigde 2-2. Resultaat: €20 ingezet, €15,40 terug, −€4,60 (−23%). Strengheid werkte in de zin dat ik veel krap geprijsde favorieten liet liggen, maar de ene automatische aanvulling (value −3,9%, en Atlético zonder Julián Álvarez, Sorloth en Lookman) was precies het soort bet dat ik zelf had afgewezen. Na zes weken staan de eigen keuzes op 3 op 13 en de automatische favorieten op 22 op 33 (−3%): favorieten met value ≥ −3% blijven de enige groep in de plus (+2,8%, n=54). Nieuwe regel na de kalibratie: geen eigen keuzes meer op Europa League-favorieten (n=29, −28%). Deze week kies ik pas donderdag en vrijdag, met vers opstellingsnieuws, en enkel favorieten met value ≥ 0,97."
  }
 }
