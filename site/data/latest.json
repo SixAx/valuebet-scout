@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T22:25:37Z",
+ "generated_at": "2026-12-15T03:15:39Z",
  "fetched_at": "2026-12-14T22:25:37Z",
- "research_date": "2026-12-14",
+ "research_date": null,
  "odds_remaining": "349",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -418,7 +418,7 @@
     "Brighton and Hove Albion is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brighton and Hove Albion wint ongeveer 72%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,33, terwijl een eerlijke odds voor die kans 1,39 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,3% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,30 terug als het lukt (winst €3,30). In ongeveer 28% van de gevallen verlies je je inzet.",
-    "Nieuws: Brighton speelde zaterdag 1-1 tegen Everton (gelijkmaker Beto in de blessuretijd, Flashscore) na een reeks van DDLLW en mist o.a. Mitoma, O'Riley en Ferguson. Value 0,972 maar slechte vorm en meerdere afwezige basisspelers: voorlopig geen pick."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -1765,22 +1765,9 @@
    ]
   }
  ],
- "promos": [
-  {
-   "name": "Adventskalender 'De Kerstman speelt op de 10'",
-   "type": "other",
-   "note": "Elke dag tot Kerstmis een gratis spel ('Open je vakje'); gezien op 13/12, vandaag niet opnieuw kunnen controleren.",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
-  },
-  {
-   "name": "Voetbaltoernooien december",
-   "type": "other",
-   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen; gezien op 13/12, vandaag niet opnieuw kunnen controleren.",
-   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
-  }
- ],
+ "promos": [],
  "alerts": [],
- "summary": "Uitslagen van gisteren: Ajax–Cambuur 2-1 en Real Madrid–Osasuna 5-0. Vandaag kies ik nog geen bets: de favorieten van vanavond halen de value-drempel niet (Juventus 0,945 en Benfica 0,914 als thuisfavoriet, Tottenham in Hull maar 53%), en voor de weekendmatchen wacht ik op vers blessure- en opstellingsnieuws later deze week (kandidaten: NEC–ADO, Lecce–Inter; Brighton valt af op vorm en afwezigen). Let op: de odds in de cache komen van gisteravond (19:52 UTC); de ochtendupdate was om 07:47 nog niet binnen, en de Unibet-promo's kon ik vandaag niet rechtstreeks controleren.",
+ "summary": "",
  "portfolio": {
   "weeks": [
    {
