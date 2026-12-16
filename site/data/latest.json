@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T02:49:28Z",
+ "generated_at": "2026-12-16T06:42:48Z",
  "fetched_at": "2026-12-16T01:05:22Z",
- "research_date": null,
+ "research_date": "2026-12-16",
  "odds_remaining": "342",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -73,12 +73,19 @@
    "p_elo": null,
    "fair_odds": 1.36,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Tipt Inter-winst en minder dan 3,5 goals, al stijgt de druk op Chivu.",
+     "source": "The Stats Zone",
+     "url": "https://www.thestatszone.com/lecce-vs-inter-preview-team-news-prediction-251210"
+    }
+   ],
    "why": [
     "Inter Milan is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Inter Milan wint ongeveer 74%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,32; een eerlijke odds voor die kans is 1,36. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,8% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €13,20 terug als het lukt (winst €3,20). In ongeveer 26% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Inter: Calhanoglu out (herstel tot eind 2026), Carlos Augusto traint apart en mist Lecce waarschijnlijk, Zielinski twijfelachtig (voetprobleem), Bastoni twijfel en zo ja niet in de basis, Thuram hoogstens invaller; Bisseck terug (Pianeta Lecce / Sky via PassioneInter, 15/12). Inter speelde 3 keer gelijk in de laatste 4 (3-3 tegen Torino), Lecce verloor 1-0 bij Sassuolo maar won eerder deze maand in Napels (The Stats Zone). Meerdere basisspelers weg bij de favoriet: geen pick."
    ]
   },
   {
@@ -350,7 +357,7 @@
     "NEC Nijmegen is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat NEC Nijmegen wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,51; een eerlijke odds voor die kans is 1,55. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,8% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,10 terug als het lukt (winst €5,10). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm NEC WWWLW (o.a. 0-1 winst bij AZ op 13/12, wel 1-4 tegen PSV), ADO DDLLW (0-0 bij Willem II, 3-0 verlies bij Ajax) (Sports Mole). Geen verse blessures gevonden, enkel lange afwezigen bij beide ploegen (FCUpdate). NEC 1,51, value 0,972 (thuis, net boven 0,97, Eredivisie te volgen): kandidaat voor een kleine inzet, beslissing vrijdag."
    ]
   },
   {
@@ -413,12 +420,19 @@
    "p_elo": null,
    "fair_odds": 1.45,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Voorspelt 2-1 voor Bournemouth en raadt beide ploegen scoren aan.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/"
+    }
+   ],
    "why": [
     "Bournemouth is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bournemouth wint ongeveer 69%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,40; een eerlijke odds voor die kans is 1,45. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,7% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Vorm Bournemouth LLDWW (1-4 bij Arsenal, 0-2 tegen Hull), Coventry LLWLW (0-6 tegen Villa); bij Bournemouth ontbreken Juanlu, Toth en Araujo, bij Coventry Awoniyi, Eccles, Woolfenden en Wright (Squawka, 14/12). Twee nederlagen in de laatste 5 bij de favoriet: geen pick."
    ]
   },
   {
@@ -690,7 +704,7 @@
     "Bayer Leverkusen is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayer Leverkusen wint ongeveer 65%: zo'n 7 op 10 keer.",
     "Unibet betaalt 1,48; een eerlijke odds voor die kans is 1,53. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,80 terug als het lukt (winst €4,80). In ongeveer 35% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Leverkusen won vijf competitiematchen op rij (laatst 0-3 in Bremen), Frankfurt speelde 2-2 in Gladbach (zie 15/12). Over Schick verschenen berichten over een spierblessure, maar ik kon de datum niet bevestigen; dit eerst nakijken voor een pick. Thuisvalue 0,964 nu onder 0,97: voorlopig geen pick."
    ]
   },
   {
@@ -753,12 +767,19 @@
    "p_elo": null,
    "fair_odds": 1.39,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Tipt Bayern-winst met beide ploegen scoren: Bayerns defensie oogt kwetsbaar.",
+     "source": "The Stats Zone",
+     "url": "https://www.thestatszone.com/bayern-munich-vs-werder-bremen-preview-team-news-prediction-251201"
+    }
+   ],
    "why": [
     "Bayern Munich is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Bayern Munich wint ongeveer 72%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,32, terwijl een eerlijke odds voor die kans 1,39 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,20 terug als het lukt (winst €3,20). In ongeveer 28% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Bayern verloor 3-1 in Hoffenheim en 5-3 tegen Slavia Praag in de Champions League, Kane nog afwezig (The Stats Zone, 15/12; eerder ook Musiala, Neuer, Olise weg en Kimmich geschorst). Bremen verloor 0-3 van Leverkusen en won 1 van zijn laatste 5. Twee nederlagen op rij bij de favoriet en thuisvalue 0,948: geen pick."
    ]
   },
   {
@@ -1769,9 +1790,30 @@
    ]
   }
  ],
- "promos": [],
- "alerts": [],
- "summary": "",
+ "promos": [
+  {
+   "name": "Adventskalender 'De Kerstman speelt op de 10'",
+   "type": "other",
+   "note": "Elke dag tot Kerstmis een gratis spel ('Open je vakje'); gezien op 13/12, ook vandaag (16/12) niet opnieuw kunnen controleren.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
+  },
+  {
+   "name": "Voetbaltoernooien december",
+   "type": "other",
+   "note": "Twee voetbaltoernooien met samen €15.000 aan prijzen; gezien op 13/12, ook vandaag (16/12) niet opnieuw kunnen controleren.",
+   "url": "https://nl.unibetsports.be/betting/sports/filter/football"
+  }
+ ],
+ "alerts": [
+  {
+   "tag": "BLESSURE",
+   "time": "07:55",
+   "title": "Inter met lange ziekenboeg naar Lecce",
+   "body": "Calhanoglu out, Augusto en Zielinski wellicht niet fit, Bastoni twijfel en Thuram hoogstens invaller. Inter staat op 1,32; geen bet aangeraden.",
+   "url": "https://www.passioneinter.com/inter-news/inter-infermeria-lecce-supercoppa-infortunati/"
+  }
+ ],
+ "summary": "Geen open bets om af te rekenen en vandaag geen wedstrijden; ClubElo gaf vannacht een time-out, dus de kansen zijn puur marktkansen. Ik kies vandaag niets: Inter mist Calhanoglu en waarschijnlijk Zielinski en Augusto (Bastoni twijfel, Thuram hoogstens invaller) en speelde 3 keer gelijk in 4 matchen, Bayern verloor twee keer op rij (Hoffenheim 3-1, Slavia Praag 5-3) en Bournemouth verloor 2 van zijn laatste 5. Leverkusen–Frankfurt en NEC–ADO blijven kandidaten voor donderdag/vrijdag, na het ploegnieuws; Unibet-promo's kon ik vandaag niet opnieuw controleren.",
  "portfolio": {
   "weeks": [
    {
