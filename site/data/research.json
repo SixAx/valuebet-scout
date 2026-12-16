@@ -1,17 +1,49 @@
 {
- "date": "2026-12-15",
- "summary": "Geen open bets om af te rekenen en geen wedstrijden vandaag of morgen in de cache; de eerste matchen van de week zijn donderdag. Ik kies vandaag nog niets: de enige favoriet die nu alle drempels haalt is Leverkusen–Frankfurt (65%, value 0,975, vijf competitiezeges op rij), maar voor een zaterdagmatch wacht ik op het opstellingsnieuws van donderdag/vrijdag. Bayern (Kane, Musiala, Neuer, Olise weg, Kimmich geschorst) en Inter (3-3 tegen Torino, Chivu spreekt van een moeilijke periode) vallen af; Unibet-promo's kon ik vandaag niet rechtstreeks controleren.",
+ "date": "2026-12-16",
+ "summary": "Geen open bets om af te rekenen en vandaag geen wedstrijden; ClubElo gaf vannacht een time-out, dus de kansen zijn puur marktkansen. Ik kies vandaag niets: Inter mist Calhanoglu en waarschijnlijk Zielinski en Augusto (Bastoni twijfel, Thuram hoogstens invaller) en speelde 3 keer gelijk in 4 matchen, Bayern verloor twee keer op rij (Hoffenheim 3-1, Slavia Praag 5-3) en Bournemouth verloor 2 van zijn laatste 5. Leverkusen–Frankfurt en NEC–ADO blijven kandidaten voor donderdag/vrijdag, na het ploegnieuws; Unibet-promo's kon ik vandaag niet opnieuw controleren.",
  "adjustments": {},
  "match_notes": {
-  "93366399c3dcfe51628430ae56bb543d": "Leverkusen won zondag 0-3 in Bremen (Kofane, Moreira, Tillman), vijfde competitiezege op rij, nu 2e op 2 punten van Dortmund; Schick werd daar enkel uit voorzorg gespaard (Archysport, 13/12). Frankfurt speelde 2-2 in Gladbach na twee keer achterstand en is 6e; eerder ook gelijk in Stuttgart (Flashscore). Leverkusen 1,50, value 0,975: kandidaat-pick, beslissing donderdag/vrijdag na het ploegnieuws.",
-  "026080c40e97796947786400a5843ec9": "Bayern verloor zaterdag 3-1 in Hoffenheim, eerste nederlaag van het seizoen. Lange afwezigen Kane, Musiala, Neuer, Laimer en Saibari, Olise met voetblessure, Kimmich geschorst tot na 2026 (Flashscore). Thuisfavoriet aan value 0,957 met veel afwezige basisspelers: geen pick.",
-  "2d1953b6e59e78fc4fa48b33501f0ed4": "Inter speelde 3-3 thuis tegen Torino en kwam drie keer terug; Chivu sprak van een moeilijke periode met spelers die herstellen en te weinig concentratie, Inter kreeg in 5 van 15 competitiematchen 3 tegengoals (inter.it, primeheadline, 13/12). Value 0,967 zonder duidelijke plus: geen pick.",
-  "f39ad3b2d7ee539f8c661ce41b931a29": "Real Madrid won 4-2 bij Arsenal in de Champions League en 5-0 tegen Osasuna; Mendy is terug in de selectie (Archysport, 13/12). Uitfavoriet aan value 0,961: enkel met duidelijke plus en max €10, opnieuw bekijken vrijdag.",
-  "62a071dd8ec7c330800083b0cec9f74c": "Arsenal won zondag 4-1 tegen Bournemouth na vier competitiegelijke spelen op rij en staat zes punten los (TSN). Thuisfavoriet aan value 0,953: geen pick.",
-  "bfcd460f28a448ec83a6fc205ec7164d": "Vorm volgens Sports Mole: Go Ahead LWWLL, Ajax WLWWD. Ajax 1,61 (59%), value 0,945: onder de 60%-grens, geen pick."
+  "2d1953b6e59e78fc4fa48b33501f0ed4": "Inter: Calhanoglu out (herstel tot eind 2026), Carlos Augusto traint apart en mist Lecce waarschijnlijk, Zielinski twijfelachtig (voetprobleem), Bastoni twijfel en zo ja niet in de basis, Thuram hoogstens invaller; Bisseck terug (Pianeta Lecce / Sky via PassioneInter, 15/12). Inter speelde 3 keer gelijk in de laatste 4 (3-3 tegen Torino), Lecce verloor 1-0 bij Sassuolo maar won eerder deze maand in Napels (The Stats Zone). Meerdere basisspelers weg bij de favoriet: geen pick.",
+  "026080c40e97796947786400a5843ec9": "Bayern verloor 3-1 in Hoffenheim en 5-3 tegen Slavia Praag in de Champions League, Kane nog afwezig (The Stats Zone, 15/12; eerder ook Musiala, Neuer, Olise weg en Kimmich geschorst). Bremen verloor 0-3 van Leverkusen en won 1 van zijn laatste 5. Twee nederlagen op rij bij de favoriet en thuisvalue 0,948: geen pick.",
+  "f5e520d67f4c776f3b24ba967e835d4c": "Vorm Bournemouth LLDWW (1-4 bij Arsenal, 0-2 tegen Hull), Coventry LLWLW (0-6 tegen Villa); bij Bournemouth ontbreken Juanlu, Toth en Araujo, bij Coventry Awoniyi, Eccles, Woolfenden en Wright (Squawka, 14/12). Twee nederlagen in de laatste 5 bij de favoriet: geen pick.",
+  "cfd920b2d2ab74a4aca0d260556fd330": "Vorm NEC WWWLW (o.a. 0-1 winst bij AZ op 13/12, wel 1-4 tegen PSV), ADO DDLLW (0-0 bij Willem II, 3-0 verlies bij Ajax) (Sports Mole). Geen verse blessures gevonden, enkel lange afwezigen bij beide ploegen (FCUpdate). NEC 1,51, value 0,972 (thuis, net boven 0,97, Eredivisie te volgen): kandidaat voor een kleine inzet, beslissing vrijdag.",
+  "93366399c3dcfe51628430ae56bb543d": "Leverkusen won vijf competitiematchen op rij (laatst 0-3 in Bremen), Frankfurt speelde 2-2 in Gladbach (zie 15/12). Over Schick verschenen berichten over een spierblessure, maar ik kon de datum niet bevestigen; dit eerst nakijken voor een pick. Thuisvalue 0,964 nu onder 0,97: voorlopig geen pick."
  },
- "community": {},
- "alerts": [],
+ "community": {
+  "2d1953b6e59e78fc4fa48b33501f0ed4": [
+   {
+    "outcome": "away",
+    "note": "Tipt Inter-winst en minder dan 3,5 goals, al stijgt de druk op Chivu.",
+    "source": "The Stats Zone",
+    "url": "https://www.thestatszone.com/lecce-vs-inter-preview-team-news-prediction-251210"
+   }
+  ],
+  "026080c40e97796947786400a5843ec9": [
+   {
+    "outcome": "home",
+    "note": "Tipt Bayern-winst met beide ploegen scoren: Bayerns defensie oogt kwetsbaar.",
+    "source": "The Stats Zone",
+    "url": "https://www.thestatszone.com/bayern-munich-vs-werder-bremen-preview-team-news-prediction-251201"
+   }
+  ],
+  "f5e520d67f4c776f3b24ba967e835d4c": [
+   {
+    "outcome": "home",
+    "note": "Voorspelt 2-1 voor Bournemouth en raadt beide ploegen scoren aan.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/"
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "tag": "BLESSURE",
+   "time": "07:55",
+   "title": "Inter met lange ziekenboeg naar Lecce",
+   "body": "Calhanoglu out, Augusto en Zielinski wellicht niet fit, Bastoni twijfel en Thuram hoogstens invaller. Inter staat op 1,32; geen bet aangeraden.",
+   "url": "https://www.passioneinter.com/inter-news/inter-infermeria-lecce-supercoppa-infortunati/"
+  }
+ ],
  "results": {
   "dce7c3c907eb304c1884dc9f87ecda2f": {
    "home": 6,
