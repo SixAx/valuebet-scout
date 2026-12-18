@@ -1,65 +1,48 @@
 {
- "date": "2026-12-17",
- "summary": "Geen open bets om af te rekenen (de eerste aftrap is vrijdag) en de odds-update van vanochtend liep nog niet, dus de odds zijn die van gisteren 16u56. Ik kies vandaag niets: de enige favorieten boven de valuegrens hebben een rood licht in het onderzoek (Rayo verloor 2 van zijn laatste 5, Inter mist nog Calhanoglu, Augusto en wellicht Zielinski) en Real Madrid (0,964, uit) mist Valverde en Rodrygo. Brighton (WDDLL) en Leverkusen/NEC blijven onder 0,97 als thuisfavoriet; vrijdag en in het weekend kijk ik opnieuw, Unibet-promo's kon ik vandaag niet controleren.",
+ "date": "2026-12-18",
+ "summary": "De odds-update van vanochtend liep niet: de odds zijn die van gisteren 12u38, en er zijn nog geen open bets om af te rekenen (eerste aftrap vanavond). Ik kies vandaag niets: geen enkele favoriet met ≥ 60% kans haalt de valuegrens met een schoon onderzoek. Real Madrid (uit, 0,969) mist Rodrygo, Asencio en wellicht Valverde, Rayo (0,972) verloor 2 van zijn laatste 5 en Málaga heeft een nieuwe trainer, Inter (0,964) mist Calhanoglu, Zielinski en Augusto; zaterdag en zondag kijk ik opnieuw met verse odds en opstellingen.",
  "adjustments": {},
  "match_notes": {
-  "2d1953b6e59e78fc4fa48b33501f0ed4": "Inter: Thuram hersteld (in de selectie, start onzeker), Bastoni kan misschien bijten, Calhanoglu en Carlos Augusto nog out, Zielinski wordt wellicht niet geriskeerd met de Supercoppa op 22/12 in het achterhoofd (TuttoMercatoWeb, 15/12). Inter speelde 3 keer gelijk in de laatste 4. Value 0,972 maar meerdere basisspelers weg en het oog op de Supercoppa: geen pick.",
-  "026080c40e97796947786400a5843ec9": "Bayern verloor 3-1 in Hoffenheim en 5-3 tegen Slavia Praag in de Champions League, Kane nog afwezig (The Stats Zone, 15/12; eerder ook Musiala, Neuer, Olise weg en Kimmich geschorst). Bremen verloor 0-3 van Leverkusen en won 1 van zijn laatste 5. Twee nederlagen op rij bij de favoriet en thuisvalue 0,948: geen pick.",
-  "f5e520d67f4c776f3b24ba967e835d4c": "Vorm Bournemouth LLDWW (1-4 bij Arsenal, 0-2 tegen Hull), Coventry LLWLW (0-6 tegen Villa); bij Bournemouth ontbreken Juanlu, Toth en Araujo, bij Coventry Awoniyi, Eccles, Woolfenden en Wright (Squawka, 14/12). Twee nederlagen in de laatste 5 bij de favoriet: geen pick.",
-  "cfd920b2d2ab74a4aca0d260556fd330": "Vorm NEC WWWLW (o.a. 0-1 winst bij AZ op 13/12, wel 1-4 tegen PSV), ADO DDLLW (0-0 bij Willem II, 3-0 verlies bij Ajax) (Sports Mole). Geen verse blessures gevonden, enkel lange afwezigen bij beide ploegen (FCUpdate). NEC 1,51, value 0,972 (thuis, net boven 0,97, Eredivisie te volgen): kandidaat voor een kleine inzet, beslissing vrijdag.",
-  "93366399c3dcfe51628430ae56bb543d": "Leverkusen won vijf competitiematchen op rij (laatst 0-3 in Bremen), Frankfurt speelde 2-2 in Gladbach (zie 15/12). Over Schick verschenen berichten over een spierblessure, maar ik kon de datum niet bevestigen; dit eerst nakijken voor een pick. Thuisvalue 0,964 nu onder 0,97: voorlopig geen pick.",
-  "28bfbdee12aebdbb2d7447d3b355f1ef": "Vorm Rayo (alle competities, recentste eerst): W 2-0 Villarreal, V 5-0 bij Athletic, W 1-2 bij Levante, G 4-4 tegen CE Europa (beker, uitgeschakeld na strafschoppen), V 0-1 tegen Betis (ESPN). Bij Rayo zijn Batalla en Luiz Felipe out, Lejeune geblesseerd en Pedro Díaz geschorst; Málaga (laatste, 5 punten) mist o.a. Dani Lorenzo, Dotor en Lobete en de geschorste Carlos Puga (Comuniate). Twee nederlagen in 5 bij de favoriet: geen pick.",
-  "f39ad3b2d7ee539f8c661ce41b931a29": "Vorm Real Madrid: W 0-5 in Osasuna, W 4-2 tegen Arsenal (CL), G 1-1 tegen Athletic, W 4-0 tegen Real Sociedad, V 2-1 in Alavés (ESPN). Valverde (achilles), Rodrygo en Asencio geblesseerd; Tchouameni zat zijn schorsing uit tegen Osasuna (Sports Mole, 11/12). Uitvalue 0,964 vraagt een duidelijke plus, en er ontbreken 2 basisspelers: geen pick.",
-  "e659a79df5633ddadf312a6330fbc67b": "Vorm Brighton WDDLL (2-1 Everton, 0-0 bij Forest en Bournemouth, 0-1 Newcastle, 2-0 verlies bij Hull); Ipswich LLLDL. Brighton mist Dunk, Mitoma, Ferguson, Yalcouyé en Yohanna, Chema Andrés geschorst; bij Ipswich enkel Palacios out (Squawka, 16/12). Thuisvalue 0,963 en 2 nederlagen in 5: geen pick."
+  "2d1953b6e59e78fc4fa48b33501f0ed4": "Vorm Inter (competitie) DWDWD, laatst 3-3 tegen Torino; in de CL verlies tegen Dortmund. Calhanoglu, Zielinski en Carlos Augusto out, Diouf viel uit met een spierprobleem; Thuram en Bastoni terug op training. Lecce LDLLWL, geen punten in de laatste 5 thuismatchen, mist Ilic, Gandelman en Pierotti (Sports Mole, 16/12). Uitvalue 0,964 en 3 basisspelers weg: geen pick.",
+  "f39ad3b2d7ee539f8c661ce41b931a29": "Real Madrid mist Asencio (beenbreuk) en Rodrygo (knie), Valverde (achilles) is twijfelachtig; Real speelde midweek beker, dus rotatie is mogelijk (Starting11, 16/12). Stats Insider geeft Real maar 68,1% (markt 76%). Uitvalue 0,969 zonder duidelijke plus en met afwezige basisspelers: geen pick.",
+  "28bfbdee12aebdbb2d7447d3b355f1ef": "Rayo (14e, thuis 4W-1G-3V) mist Batalla, Luiz Felipe, Lejeune en de geschorste Pedro Díaz; Málaga (laatste, 0 uitzeges) mist o.a. Dani Lorenzo, Dotor, Lobete, Rafita, Ochoa en de geschorste Carlos Puga, maar stelde net Paco López aan als trainer (Comuniate). Rayo verloor 2 van zijn laatste 5 en een trainerswissel bij de tegenstander maakt het onvoorspelbaarder: geen pick.",
+  "986482be02b11ae3818dd624e2463771": "Telstar mist Owusu en Caschili, Valk, Seedorf en Demircan zijn terug; Telstar liet punten liggen tegen PEC Zwolle en Excelsior, Willem II pakte 5 op 9 onder Streppel (NH Nieuws, 16/12). Willem II (risico, 4,75) heeft geen vers nieuws dat niet in de odds zit: geen pick.",
+  "cfd920b2d2ab74a4aca0d260556fd330": "NEC staat nu op 1,50 (thuisvalue 0,964, onder 0,97); vorm NEC WWWLW, ADO DDLLW (zie 17/12). Geen pick.",
+  "93366399c3dcfe51628430ae56bb543d": "Leverkusen won 5 competitiematchen op rij, maar thuisvalue 0,963 blijft onder 0,97; Schick-nieuws niet met datum bevestigd. Geen pick.",
+  "89ba6600a4435ce9f3105249d817181f": "Augsburg heeft value 0,983 maar slechts 58,5% winkans (onder de 60%-grens voor favorieten): geen pick."
  },
  "community": {
   "2d1953b6e59e78fc4fa48b33501f0ed4": [
    {
     "outcome": "away",
-    "note": "Tipt Inter-winst en minder dan 3,5 goals, al stijgt de druk op Chivu.",
-    "source": "The Stats Zone",
-    "url": "https://www.thestatszone.com/lecce-vs-inter-preview-team-news-prediction-251210"
+    "note": "Voorspelt een 0-3-zege voor Inter tegen een Lecce dat thuis al 5 keer op rij puntloos bleef.",
+    "source": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
    }
   ],
-  "026080c40e97796947786400a5843ec9": [
+  "f39ad3b2d7ee539f8c661ce41b931a29": [
    {
     "outcome": "home",
-    "note": "Tipt Bayern-winst met beide ploegen scoren: Bayerns defensie oogt kwetsbaar.",
-    "source": "The Stats Zone",
-    "url": "https://www.thestatszone.com/bayern-munich-vs-werder-bremen-preview-team-news-prediction-251201"
-   }
-  ],
-  "f5e520d67f4c776f3b24ba967e835d4c": [
-   {
-    "outcome": "home",
-    "note": "Voorspelt 2-1 voor Bournemouth en raadt beide ploegen scoren aan.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/"
-   }
-  ],
-  "e659a79df5633ddadf312a6330fbc67b": [
-   {
-    "outcome": "home",
-    "note": "Voorspelt 2-0 voor Brighton met minder dan 2,5 goals; Ipswich verloor 4 van zijn laatste 5.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/"
+    "note": "Model geeft Real 68% (onder de markt) en ziet value in een Deportivo-zege aan 8,50 en minder dan 2,5 goals.",
+    "source": "Stats Insider",
+    "url": "https://www.statsinsider.com.au/news/deportivo-la-coruna-vs-real-madrid-prediction-and-tips-21-december-2026"
    }
   ]
  },
  "alerts": [
   {
    "tag": "BLESSURE",
-   "time": "07:58",
-   "title": "Inter zonder Calhanoglu en Augusto naar Lecce",
-   "body": "Thuram is terug in de selectie, Bastoni twijfel, Zielinski wellicht gespaard voor de Supercoppa van 22/12. Inter staat op 1,32; geen bet aangeraden.",
-   "url": "https://tuttomercatoweb.com/serie-a/inter-recupera-lecce-supercoppa-bastoni-rientro-2304035"
+   "time": "07:42",
+   "title": "Real Madrid zonder Rodrygo en Asencio in A Coruña",
+   "body": "Rodrygo (knie) en Asencio (beenbreuk) zijn out, Valverde twijfelachtig, en na de midweekse bekermatch kan Real roteren. Real staat op 1,27; geen bet aangeraden.",
+   "url": "https://starting11.com/fixtures/deportivo-la-coruna-vs-real-madrid"
   },
   {
-   "tag": "BLESSURE",
-   "time": "07:58",
-   "title": "Real Madrid mist Valverde en Rodrygo in A Coruña",
-   "body": "Valverde (achilles), Rodrygo en Asencio zijn geblesseerd; Real staat op 1,27 en de value (0,964) is te krap voor een pick.",
-   "url": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/news/real-madrid-injury-suspension-list-and-return-dates-vs-osasuna-aurelien-tchouameni-rodrygo-updates_610978.html"
+   "tag": "NIEUWS",
+   "time": "07:42",
+   "title": "Nieuwe trainer bij Málaga voor Rayo-uit",
+   "body": "Málaga stelde Paco López aan als trainer en mist daarnaast een rits spelers en de geschorste Puga; Rayo (1,62) verloor wel 2 van zijn laatste 5. Geen bet aangeraden.",
+   "url": "https://www.comuniate.com/partido/8/17/rayo-vallecano-malaga"
   }
  ],
  "results": {
