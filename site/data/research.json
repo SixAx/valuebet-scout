@@ -1,169 +1,69 @@
 {
- "date": "2026-12-18",
- "summary": "De odds-update van vanochtend liep niet: de odds zijn die van gisteren 12u38, en er zijn nog geen open bets om af te rekenen (eerste aftrap vanavond). Ik kies vandaag niets: geen enkele favoriet met ≥ 60% kans haalt de valuegrens met een schoon onderzoek. Real Madrid (uit, 0,969) mist Rodrygo, Asencio en wellicht Valverde, Rayo (0,972) verloor 2 van zijn laatste 5 en Málaga heeft een nieuwe trainer, Inter (0,964) mist Calhanoglu, Zielinski en Augusto; zaterdag en zondag kijk ik opnieuw met verse odds en opstellingen.",
+ "date": "2026-12-19",
+ "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 12u14. Gisteren won Bayern 2-0 van Werder, Inter 1-5 in Lecce en Telstar 2-0 van Willem II. Ik kies vandaag niets: alle favorieten met ≥ 60% kans zijn thuisfavorieten onder de valuegrens 0,97 (City 0,956, Brighton 0,963, Bournemouth 0,960, Leverkusen 0,955, Arsenal 0,937), en de enige uitfavoriet (Real Madrid, 0,961) mist Rodrygo, Asencio en Huijsen; promo's van Unibet België kon ik vandaag niet bevestigen.",
  "adjustments": {},
  "match_notes": {
-  "2d1953b6e59e78fc4fa48b33501f0ed4": "Vorm Inter (competitie) DWDWD, laatst 3-3 tegen Torino; in de CL verlies tegen Dortmund. Calhanoglu, Zielinski en Carlos Augusto out, Diouf viel uit met een spierprobleem; Thuram en Bastoni terug op training. Lecce LDLLWL, geen punten in de laatste 5 thuismatchen, mist Ilic, Gandelman en Pierotti (Sports Mole, 16/12). Uitvalue 0,964 en 3 basisspelers weg: geen pick.",
-  "f39ad3b2d7ee539f8c661ce41b931a29": "Real Madrid mist Asencio (beenbreuk) en Rodrygo (knie), Valverde (achilles) is twijfelachtig; Real speelde midweek beker, dus rotatie is mogelijk (Starting11, 16/12). Stats Insider geeft Real maar 68,1% (markt 76%). Uitvalue 0,969 zonder duidelijke plus en met afwezige basisspelers: geen pick.",
-  "28bfbdee12aebdbb2d7447d3b355f1ef": "Rayo (14e, thuis 4W-1G-3V) mist Batalla, Luiz Felipe, Lejeune en de geschorste Pedro Díaz; Málaga (laatste, 0 uitzeges) mist o.a. Dani Lorenzo, Dotor, Lobete, Rafita, Ochoa en de geschorste Carlos Puga, maar stelde net Paco López aan als trainer (Comuniate). Rayo verloor 2 van zijn laatste 5 en een trainerswissel bij de tegenstander maakt het onvoorspelbaarder: geen pick.",
-  "986482be02b11ae3818dd624e2463771": "Telstar mist Owusu en Caschili, Valk, Seedorf en Demircan zijn terug; Telstar liet punten liggen tegen PEC Zwolle en Excelsior, Willem II pakte 5 op 9 onder Streppel (NH Nieuws, 16/12). Willem II (risico, 4,75) heeft geen vers nieuws dat niet in de odds zit: geen pick.",
-  "cfd920b2d2ab74a4aca0d260556fd330": "NEC staat nu op 1,50 (thuisvalue 0,964, onder 0,97); vorm NEC WWWLW, ADO DDLLW (zie 17/12). Geen pick.",
-  "93366399c3dcfe51628430ae56bb543d": "Leverkusen won 5 competitiematchen op rij, maar thuisvalue 0,963 blijft onder 0,97; Schick-nieuws niet met datum bevestigd. Geen pick.",
-  "89ba6600a4435ce9f3105249d817181f": "Augsburg heeft value 0,983 maar slechts 58,5% winkans (onder de 60%-grens voor favorieten): geen pick."
+  "071f9e0e91b0a046d4ea64ceb0634310": "City won 5-0 tegen Bradford in de League Cup maar speelde 4 van de laatste 5 competitiematchen gelijk; enkel Kovacic out. Hull won 4 van zijn laatste 5 (o.a. 2-0 tegen Tottenham) maar mist McBurnie, Morita, Iroegbunam, Matazo, Stroud en wellicht Targett en Giles (Sports Mole/RotoWire, 18/12). Thuisvalue 0,956 < 0,97: geen pick.",
+  "f39ad3b2d7ee539f8c661ce41b931a29": "Vorm Real LWDWW, Depor LLWWD. Real mist Rodrygo (knie), Asencio (been) en Huijsen (knie); bij Depor is Gimenez geschorst, Ede out en Yeremay en Eddahchouri twijfelachtig (Sports Mole, 18/12). Uitvalue 0,961 en meerdere basisspelers weg bij de favoriet: geen pick.",
+  "e659a79df5633ddadf312a6330fbc67b": "Vorm Brighton LLDDW, Ipswich LDLLL (9 competitiematchen zonder zege). Dunk out en Struijk twijfelachtig bij Brighton; Ipswich mist Palacios en Furlong en heeft ziekte in de groep (Football Whispers, 18/12). Thuisvalue 0,963 < 0,97: geen pick.",
+  "62a071dd8ec7c330800083b0cec9f74c": "Vorm Arsenal DDDDW, United LLLWL. Saka wellicht out, Zubimendi twijfel; United mist Baleba, Sesko, Yoro en Ugarte, De Ligt, Cunha en Martínez twijfelachtig (Sports Mole, 18/12). Thuisvalue 0,937: geen pick.",
+  "f5e520d67f4c776f3b24ba967e835d4c": "Bournemouth verloor zijn laatste 2 (4-1 bij Arsenal, 0-2 tegen Hull), vorm LLDWW; mist Araujo, Toth en Juanlu. Coventry verloor 0-6 tegen Villa en mist Awoniyi, Eccles, Woolfenden en Wright (Squawka, 18/12). 2 nederlagen in 5 en value 0,960: geen pick.",
+  "93366399c3dcfe51628430ae56bb543d": "Leverkusen won 5 competitiematchen op rij (7 op 8 in alle competities); Frankfurt is 8 matchen ongeslagen (Bundesliga.com, 16/12). Sterke tegenstander en thuisvalue 0,955: geen pick."
  },
  "community": {
-  "2d1953b6e59e78fc4fa48b33501f0ed4": [
+  "071f9e0e91b0a046d4ea64ceb0634310": [
    {
-    "outcome": "away",
-    "note": "Voorspelt een 0-3-zege voor Inter tegen een Lecce dat thuis al 5 keer op rij puntloos bleef.",
-    "source": "Sports Mole",
-    "url": "https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
+    "outcome": "home",
+    "note": "Voorspelt 2-0 voor City, maar waarschuwt dat de recente gelijke spelen het moeilijker maken dan de odds suggereren.",
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/article/manchester-city-vs-hull-city-prediction-predicted-lineups-team-news-152011"
    }
   ],
   "f39ad3b2d7ee539f8c661ce41b931a29": [
    {
+    "outcome": "away",
+    "note": "Voorspelt een 1-3-zege voor Real Madrid ondanks de afwezigen.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/deportivo-vs-real-madrid-prediction-team-news-lineups_611468.html"
+   }
+  ],
+  "e659a79df5633ddadf312a6330fbc67b": [
+   {
     "outcome": "home",
-    "note": "Model geeft Real 68% (onder de markt) en ziet value in een Deportivo-zege aan 8,50 en minder dan 2,5 goals.",
-    "source": "Stats Insider",
-    "url": "https://www.statsinsider.com.au/news/deportivo-la-coruna-vs-real-madrid-prediction-and-tips-21-december-2026"
+    "note": "Voorspelt 2-0 voor Brighton tegen een Ipswich zonder zege in 9 matchen; hoofdtip is wel under 2,5 goals.",
+    "source": "Football Whispers",
+    "url": "https://footballwhispers.com/blog/brighton-hove-albion-vs-ipswich-town-prediction-20-12-2026/"
+   }
+  ],
+  "62a071dd8ec7c330800083b0cec9f74c": [
+   {
+    "outcome": "home",
+    "note": "Voorspelt 3-1 voor Arsenal tegen een United dat 4 van zijn laatste 5 verloor.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html"
+   }
+  ],
+  "f5e520d67f4c776f3b24ba967e835d4c": [
+   {
+    "outcome": "home",
+    "note": "Model geeft Bournemouth 67% en voorspelt 2-1.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/"
    }
   ]
  },
- "alerts": [
-  {
-   "tag": "BLESSURE",
-   "time": "07:42",
-   "title": "Real Madrid zonder Rodrygo en Asencio in A Coruña",
-   "body": "Rodrygo (knie) en Asencio (beenbreuk) zijn out, Valverde twijfelachtig, en na de midweekse bekermatch kan Real roteren. Real staat op 1,27; geen bet aangeraden.",
-   "url": "https://starting11.com/fixtures/deportivo-la-coruna-vs-real-madrid"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "07:42",
-   "title": "Nieuwe trainer bij Málaga voor Rayo-uit",
-   "body": "Málaga stelde Paco López aan als trainer en mist daarnaast een rits spelers en de geschorste Puga; Rayo (1,62) verloor wel 2 van zijn laatste 5. Geen bet aangeraden.",
-   "url": "https://www.comuniate.com/partido/8/17/rayo-vallecano-malaga"
-  }
- ],
+ "alerts": [],
  "results": {
-  "dce7c3c907eb304c1884dc9f87ecda2f": {
-   "home": 6,
-   "away": 1
+  "026080c40e97796947786400a5843ec9": {
+   "home": 2,
+   "away": 0
   },
-  "e14f8c52d44db0f33abb0c108145fb09": {
-   "home": 3,
-   "away": 1
-  },
-  "afc6d69dfe736e86d3cab235f91c2c27": {
+  "2d1953b6e59e78fc4fa48b33501f0ed4": {
    "home": 1,
-   "away": 1
-  },
-  "87632464088d5ba058a6778feb2dc1a7": {
-   "home": 3,
    "away": 5
   },
-  "0e4ac9baa85b97d437b08b2f6a66e633": {
-   "home": 4,
-   "away": 2
-  },
-  "c9c3058395e023c35505d79c505f7c23": {
-   "home": 0,
-   "away": 0
-  },
-  "c37eddcccf96c6e365db48d92361243e": {
-   "home": 1,
-   "away": 1
-  },
-  "2f13c5da1a2d2a94e4ceb59feca66992": {
+  "986482be02b11ae3818dd624e2463771": {
    "home": 2,
-   "away": 1
-  },
-  "be2b45def43d95fa2344420b4290e22c": {
-   "home": 2,
-   "away": 1
-  },
-  "02ef18ded1d7ed2c53c83802f1b260a4": {
-   "home": 0,
-   "away": 3
-  },
-  "8742d72bd33f03a724809542a766f7d4": {
-   "home": 0,
-   "away": 0
-  },
-  "035ff956c73ea2a9700fef5aaa880268": {
-   "home": 2,
-   "away": 1
-  },
-  "2de9daab886f1298c62e23c7439b5a81": {
-   "home": 0,
-   "away": 1
-  },
-  "90941f0ac4b961cf3e119d5dce65ccfa": {
-   "home": 2,
-   "away": 4
-  },
-  "30e99708798a975dc6d3c7ae8f72062f": {
-   "home": 1,
-   "away": 1
-  },
-  "d4ac366d8f949adc772695474ea5487e": {
-   "home": 1,
-   "away": 2
-  },
-  "a0b196dc9126e2ff5b24e07f0b7cbad1": {
-   "home": 4,
-   "away": 0
-  },
-  "1acb765b628f5ee04071df556d5fe842": {
-   "home": 2,
-   "away": 2
-  },
-  "125a811d4892638eccd0ef01051664c9": {
-   "home": 4,
-   "away": 0
-  },
-  "d62405187df08a62c8248b1e99618f92": {
-   "home": 2,
-   "away": 3
-  },
-  "41c7087b2fc732932a7f4fb1fbe9c949": {
-   "home": 2,
-   "away": 2
-  },
-  "e0e928315b7daa85f25d40219a120598": {
-   "home": 3,
-   "away": 2
-  },
-  "1d860010d70f018a5ea87b50f00d44de": {
-   "home": 6,
-   "away": 1
-  },
-  "6e75fd0183488ce2a880e4f6d750f38a": {
-   "home": 3,
-   "away": 3
-  },
-  "47bfe91f9fbf172b58a05ba2416f2f32": {
-   "home": 0,
-   "away": 0
-  },
-  "52a005e23716872fc40b6471bdfcc80f": {
-   "home": 1,
-   "away": 1
-  },
-  "2b8890e5bd604e0c0a81a306d2e26db5": {
-   "home": 2,
-   "away": 1
-  },
-  "477b0a9ba4b6f391f91e097122a1a0bf": {
-   "home": 0,
-   "away": 4
-  },
-  "0fd25d85589a571a7fa15bd76f9f6c2a": {
-   "home": 2,
-   "away": 1
-  },
-  "b0e098cb07f4916a905fbc0863b15492": {
-   "home": 5,
    "away": 0
   }
  },
