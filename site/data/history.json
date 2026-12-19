@@ -8815,13 +8815,15 @@
    "ev": 0.1239,
    "score": 8.3,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.222,
-   "clv": -0.0904
+   "clv": -0.0904,
+   "result": "2-0",
+   "settled_at": "2026-12-19T06:43:25Z"
   },
   {
    "key": "026080c40e97796947786400a5843ec9|home",
@@ -8836,13 +8838,15 @@
    "ev": -0.0463,
    "score": 4.2,
    "tipped_at": "2026-12-11T21:54:36Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.399,
-   "clv": -0.0705
+   "clv": -0.0705,
+   "result": "2-0",
+   "settled_at": "2026-12-19T06:43:25Z"
   },
   {
    "key": "2d1953b6e59e78fc4fa48b33501f0ed4|away",
@@ -8857,13 +8861,15 @@
    "ev": -0.0517,
    "score": 4.0,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.346,
-   "clv": -0.0345
+   "clv": -0.0345,
+   "result": "1-5",
+   "settled_at": "2026-12-19T06:43:25Z"
   },
   {
    "key": "592b678b0f51776333175cc4990ca4fd|away",
@@ -9172,13 +9178,15 @@
    "ev": -0.0278,
    "score": 3.9,
    "tipped_at": "2026-12-13T19:52:47Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.743,
-   "clv": -0.0019
+   "clv": -0.0019,
+   "result": "2-0",
+   "settled_at": "2026-12-19T06:43:25Z"
   },
   {
    "key": "62a071dd8ec7c330800083b0cec9f74c|home",
