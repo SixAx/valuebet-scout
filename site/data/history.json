@@ -8911,7 +8911,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.267,
-   "clv": -0.0453
+   "clv": -0.0453,
+   "pick_odds": 1.22,
+   "pick_p": 0.789,
+   "pick_ev": -0.0375,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 79% winkans, value −3,8% bij odds 1,22.",
+   "pick_auto": true
   },
   {
    "key": "4e063d889e9d5d8bc623315204500961|home",
@@ -8932,7 +8941,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.508,
-   "clv": 0.0148
+   "clv": 0.0148,
+   "pick_odds": 1.45,
+   "pick_p": 0.6633,
+   "pick_ev": -0.0382,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 66% winkans, value −3,8% bij odds 1,45.",
+   "pick_auto": true
   },
   {
    "key": "93366399c3dcfe51628430ae56bb543d|home",
@@ -8953,7 +8971,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.502,
-   "clv": -0.001
+   "clv": -0.001,
+   "pick_odds": 1.47,
+   "pick_p": 0.666,
+   "pick_ev": -0.021,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 67% winkans, value −2,1% bij odds 1,47.",
+   "pick_auto": true
   },
   {
    "key": "4803af2228ffc2b4511612e2caea5f11|away",
@@ -9100,7 +9127,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.38,
-   "clv": -0.0001
+   "clv": -0.0001,
+   "pick_odds": 1.34,
+   "pick_p": 0.7246,
+   "pick_ev": -0.0291,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 72% winkans, value −2,9% bij odds 1,34.",
+   "pick_auto": true
   },
   {
    "key": "9900b61fc793825ddc8148f9efeb34ea|away",
@@ -9163,7 +9199,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.616,
-   "clv": 0.0643
+   "clv": 0.0643,
+   "pick_odds": 1.56,
+   "pick_p": 0.6188,
+   "pick_ev": -0.0346,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 62% winkans, value −3,5% bij odds 1,56.",
+   "pick_auto": true
   },
   {
    "key": "986482be02b11ae3818dd624e2463771|home",
@@ -9249,7 +9294,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.664,
-   "clv": -0.0205
+   "clv": -0.0205,
+   "pick_odds": 1.6,
+   "pick_p": 0.6009,
+   "pick_ev": -0.0386,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 60% winkans, value −3,9% bij odds 1,60.",
+   "pick_auto": true
   },
   {
    "key": "2ed4587d76b92c0a250224bcc074fdc9|home",
@@ -9312,7 +9366,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.274,
-   "clv": 0.0201
+   "clv": 0.0201,
+   "pick_odds": 1.23,
+   "pick_p": 0.7847,
+   "pick_ev": -0.0348,
+   "claude_pick": true,
+   "pick_week": "2026-W51",
+   "pick_stake": 10.0,
+   "pick_at": "2026-12-19T12:58:16Z",
+   "pick_reason": "Automatisch aangevuld: 78% winkans, value −3,5% bij odds 1,23.",
+   "pick_auto": true
   },
   {
    "key": "31348cffd76312794d62f735906f8617|away",
