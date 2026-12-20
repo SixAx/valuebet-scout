@@ -8884,13 +8884,15 @@
    "ev": 0.0767,
    "score": 7.2,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.534,
-   "clv": 0.3018
+   "clv": 0.3018,
+   "result": "2-2",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "071f9e0e91b0a046d4ea64ceb0634310|home",
@@ -8905,7 +8907,7 @@
    "ev": -0.0431,
    "score": 4.6,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
@@ -8920,7 +8922,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-12-19T12:58:16Z",
    "pick_reason": "Automatisch aangevuld: 79% winkans, value −3,8% bij odds 1,22.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "2-1",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "4e063d889e9d5d8bc623315204500961|home",
@@ -8935,7 +8939,7 @@
    "ev": -0.0406,
    "score": 3.8,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
@@ -8950,7 +8954,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-12-19T12:58:16Z",
    "pick_reason": "Automatisch aangevuld: 66% winkans, value −3,8% bij odds 1,45.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "4-0",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "93366399c3dcfe51628430ae56bb543d|home",
@@ -8965,7 +8971,7 @@
    "ev": -0.0253,
    "score": 4.3,
    "tipped_at": "2026-12-14T22:25:37Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
@@ -8980,7 +8986,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-12-19T12:58:16Z",
    "pick_reason": "Automatisch aangevuld: 67% winkans, value −2,1% bij odds 1,47.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "4-1",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "4803af2228ffc2b4511612e2caea5f11|away",
@@ -8995,13 +9003,15 @@
    "ev": -0.0386,
    "score": 3.7,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.848,
-   "clv": -0.1016
+   "clv": -0.1016,
+   "result": "1-3",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "f5e520d67f4c776f3b24ba967e835d4c|home",
@@ -9016,13 +9026,15 @@
    "ev": -0.0372,
    "score": 4.1,
    "tipped_at": "2026-12-13T19:52:47Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.476,
-   "clv": -0.0309
+   "clv": -0.0309,
+   "result": "1-1",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "28a04266220d03cc0b3885aff45d3750|home",
@@ -9037,13 +9049,15 @@
    "ev": -0.0983,
    "score": 2.5,
    "tipped_at": "2026-12-12T20:40:58Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 2.244,
-   "clv": -0.2869
+   "clv": -0.2869,
+   "result": "1-1",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "4803af2228ffc2b4511612e2caea5f11|home",
@@ -9058,13 +9072,15 @@
    "ev": 0.1065,
    "score": 8.0,
    "tipped_at": "2026-12-13T19:52:47Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.568,
-   "clv": 0.0726
+   "clv": 0.0726,
+   "result": "1-3",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "2ed4587d76b92c0a250224bcc074fdc9|away",
@@ -9193,7 +9209,7 @@
    "ev": -0.0038,
    "score": 4.6,
    "tipped_at": "2026-12-14T22:25:37Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
@@ -9208,7 +9224,9 @@
    "pick_stake": 10.0,
    "pick_at": "2026-12-19T12:58:16Z",
    "pick_reason": "Automatisch aangevuld: 62% winkans, value −3,5% bij odds 1,56.",
-   "pick_auto": true
+   "pick_auto": true,
+   "result": "3-2",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "986482be02b11ae3818dd624e2463771|home",
@@ -9432,13 +9450,15 @@
    "ev": 0.0513,
    "score": 6.3,
    "tipped_at": "2026-12-16T15:56:25Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 6.835,
-   "clv": -0.1222
+   "clv": -0.1222,
+   "result": "4-0",
+   "settled_at": "2026-12-20T06:43:15Z"
   },
   {
    "key": "62a071dd8ec7c330800083b0cec9f74c|draw",
@@ -9516,13 +9536,15 @@
    "ev": -0.0193,
    "score": 4.1,
    "tipped_at": "2026-12-19T10:43:00Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.795,
-   "clv": -0.0193
+   "clv": -0.0193,
+   "result": "1-1",
+   "settled_at": "2026-12-20T06:43:15Z"
   }
  ],
  "reports": {
