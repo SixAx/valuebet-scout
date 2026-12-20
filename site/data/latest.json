@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:43:15Z",
+ "generated_at": "2026-12-20T09:50:00Z",
  "fetched_at": "2026-12-19T10:43:00Z",
  "research_date": "2026-12-20",
  "odds_remaining": "314",
@@ -85,7 +85,7 @@
     "Real Madrid is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Real Madrid wint ongeveer 78%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,23; een eerlijke odds voor die kans is 1,27. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,5% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,30 terug als het lukt (winst €2,30). In ongeveer 22% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Real Madrid WWWDW (5-0 Osasuna, 4-2 bij Arsenal), Deportivo WDWWL. Madrid mist Huijsen, Asencio en Rodrygo; Mbappé, Bellingham en Tchouaméni zitten in de selectie. Bij Deportivo is Giménez geschorst, Carrillo en wellicht Ede out (SI, realmadrid.com)."
+    "Nieuws: Vorm Real Madrid WWWDW (5-0 Osasuna, 4-2 bij Arsenal), Deportivo WDWWL. Madrid mist Huijsen, Asencio en Rodrygo; Mbappé, Bellingham en Tchouaméni zitten in de selectie. Bij Deportivo is Giménez geschorst, Carrillo en wellicht Ede out (SI, realmadrid.com). Update 10u50: Yeremay twijfelachtig na een kleine kwetsuur in de beker (Comuniate, 17/12); Khel Now meldt ook Ede en Giménez afwezig."
    ],
    "claude_pick": true,
    "pick_reason": "Automatisch aangevuld: 78% winkans, value −3,5% bij odds 1,23."
@@ -647,7 +647,7 @@
     "Rayo Vallecano is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Rayo Vallecano wint ongeveer 60%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,60; een eerlijke odds voor die kans is 1,66. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,00 terug als het lukt (winst €6,00). In ongeveer 40% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Rayo LWWLL, Málaga LLLLL. Rayo mist Pedro Díaz (geschorst), Isi Palazón (6 matchen schorsing) en doelman Batalla (gebroken been); Málaga mist Puga (geschorst) en zes geblesseerden, onder wie Dani Lorenzo en Lobete (Squawka, 18/12)."
+    "Nieuws: Vorm Rayo LWWLL, Málaga LLLLL. Rayo mist Pedro Díaz (geschorst), Isi Palazón (6 matchen schorsing) en doelman Batalla (gebroken been); Málaga mist Puga (geschorst) en zes geblesseerden, onder wie Dani Lorenzo en Lobete (Squawka, 18/12). Update 10u50: Unai López terug van schorsing; Málaga mist ook Dotor, Murillo, Ochoa en Rafita (Sports Mole, 18/12)."
    ],
    "claude_pick": true,
    "pick_reason": "Automatisch aangevuld: 60% winkans, value −3,9% bij odds 1,60."
@@ -792,7 +792,7 @@
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 69%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,36, terwijl een eerlijke odds voor die kans 1,44 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,60 terug als het lukt (winst €3,60). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Arsenal WDDDD (4 gelijke spelen op rij), Man United WLLLD. Saka out (dij), Zubimendi twijfelachtig; bij United geen nieuwe afwezigen (Squawka). Value 0,942 < 0,97: geen pick."
+    "Nieuws: Vorm Arsenal WDDDD (4 gelijke spelen op rij), Man United WLLLD. Saka out (dij), Zubimendi twijfelachtig; bij United geen nieuwe afwezigen (Squawka). Value 0,942 < 0,97: geen pick. Update 10u50: Zubimendi wellicht terug in de selectie; bij United out: Baleba, Sesko, Yoro, Ugarte; twijfel: De Ligt, Cunha, Lisandro Martínez (Sports Mole, 18/12)."
    ]
   },
   {
@@ -1518,9 +1518,30 @@
    "title": "Mbappé en Bellingham terug bij Real Madrid voor Riazor",
    "body": "Beiden staan in de selectie voor Deportivo–Real Madrid (21u); Huijsen, Asencio en Rodrygo ontbreken. Raakt de weekkeuze Real Madrid (1,30): eerder een plus.",
    "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-deportivo-19-12-2026"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:50",
+   "title": "Weekkeuze Real Madrid: Yeremay twijfel bij Deportivo",
+   "body": "Deportivo's Yeremay hield een kleine kwetsuur over aan de bekermatch tegen Mirandés en is onzeker; Giménez en Ede ontbreken. Bij Madrid ontbreken Asencio en Rodrygo. Eerder een plus voor de weekkeuze Real Madrid (1,30). Odds zijn nog die van gisteren, dus geen check op een aanpassing door Unibet.",
+   "url": "https://www.comuniate.com/noticias/39780/yeremay-estara-disponible-ante-el-real-madrid"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:50",
+   "title": "Man United met lange ziekenboeg naar Arsenal",
+   "body": "Bij United zijn Baleba, Sesko, Yoro en Ugarte out, De Ligt, Cunha en Lisandro Martínez twijfelachtig; bij Arsenal is Saka wellicht out maar Zubimendi waarschijnlijk terug in de selectie. Arsenal blijft onder de valuegrens (0,942): geen bet.",
+   "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:50",
+   "title": "Weekkeuze Rayo: Unai López terug, Málaga zwaar gehavend",
+   "body": "Unai López is terug na schorsing (Pedro Díaz wel geschorst, Batalla en Luiz Felipe out); Málaga mist Dotor, Lobete, Murillo, Ochoa, Rafita en de geschorste Puga. Sports Mole voorspelt 1-0. Geen wijziging voor de weekkeuze Rayo (1,63).",
+   "url": "https://sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
   }
  ],
- "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 11u43. Gisteren wonnen alle 4 automatisch aangevulde weekbets van zaterdag (City 2-1 Hull, Sevilla 4-0 Racing, Leverkusen 4-1 Frankfurt, Augsburg 3-2 Paderborn); Bournemouth en Elversberg speelden 1-1. Week 51 staat zo op +€17 met nog 3 bets open. Ik kies vandaag niets extra: Brighton, Rayo en Real Madrid staan al in de weekportefeuille, en de andere favorieten met ≥ 60% kans zijn thuisfavorieten onder de valuegrens 0,97 (Arsenal 0,942, PSV 0,941, NEC 0,944, STVV 0,935); Unibet-promo's kon ik niet bevestigen.",
+ "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 11u43. Gisteren wonnen alle 4 automatisch aangevulde weekbets van zaterdag (City 2-1 Hull, Sevilla 4-0 Racing, Leverkusen 4-1 Frankfurt, Augsburg 3-2 Paderborn); Bournemouth en Elversberg speelden 1-1. Week 51 staat zo op +€17 met nog 3 bets open. Ik kies vandaag niets extra: Brighton, Rayo en Real Madrid staan al in de weekportefeuille, en de andere favorieten met ≥ 60% kans zijn thuisfavorieten onder de valuegrens 0,97 (Arsenal 0,942, PSV 0,941, NEC 0,944, STVV 0,935); Unibet-promo's kon ik niet bevestigen. Weekendronde 10u50: opstellingen zijn nog niet bekend; Yeremay twijfelt bij Deportivo en United mist vier spelers tegen Arsenal. Geen nieuwe keuzes (week 7 bets, €70); de odds zijn nog die van gisteren, dus een odds-achterstand bij Unibet kon ik niet controleren.",
  "portfolio": {
   "weeks": [
    {
