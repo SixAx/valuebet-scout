@@ -9100,8 +9100,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 6.826,
-   "clv": -0.1503
+   "last_fair_odds": 6.662,
+   "clv": -0.1294
   },
   {
    "key": "28bfbdee12aebdbb2d7447d3b355f1ef|away",
@@ -9121,8 +9121,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 5.666,
-   "clv": -0.0116
+   "last_fair_odds": 6.545,
+   "clv": -0.1443
   },
   {
    "key": "e659a79df5633ddadf312a6330fbc67b|home",
@@ -9142,8 +9142,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.38,
-   "clv": -0.0001,
+   "last_fair_odds": 1.355,
+   "clv": 0.0183,
    "pick_odds": 1.34,
    "pick_p": 0.7246,
    "pick_ev": -0.0291,
@@ -9172,8 +9172,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 3.125,
-   "clv": -0.008
+   "last_fair_odds": 3.385,
+   "clv": -0.0843
   },
   {
    "key": "cfd920b2d2ab74a4aca0d260556fd330|home",
@@ -9193,8 +9193,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.556,
-   "clv": -0.0041
+   "last_fair_odds": 1.608,
+   "clv": -0.0361
   },
   {
    "key": "89ba6600a4435ce9f3105249d817181f|home",
@@ -9259,18 +9259,18 @@
    "match": "Arsenal – Manchester United",
    "pick": "Arsenal",
    "outcome": "home",
-   "odds": 1.45,
-   "p": 0.6607,
-   "ev": -0.042,
-   "score": 3.9,
-   "tipped_at": "2026-12-13T19:52:47Z",
+   "odds": 1.38,
+   "p": 0.6983,
+   "ev": -0.0364,
+   "score": 4.2,
+   "tipped_at": "2026-12-20T10:46:01Z",
    "status": "open",
-   "tracked": false,
+   "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.444,
-   "clv": 0.0044
+   "last_fair_odds": 1.432,
+   "clv": -0.0363
   },
   {
    "key": "bfcd460f28a448ec83a6fc205ec7164d|away",
@@ -9290,8 +9290,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.719,
-   "clv": -0.052
+   "last_fair_odds": 1.605,
+   "clv": 0.0155
   },
   {
    "key": "28bfbdee12aebdbb2d7447d3b355f1ef|home",
@@ -9301,18 +9301,18 @@
    "match": "Rayo Vallecano – Málaga",
    "pick": "Rayo Vallecano",
    "outcome": "home",
-   "odds": 1.63,
-   "p": 0.5782,
-   "ev": -0.0575,
-   "score": 3.2,
-   "tipped_at": "2026-12-13T19:52:47Z",
+   "odds": 1.53,
+   "p": 0.6365,
+   "ev": -0.0261,
+   "score": 4.2,
+   "tipped_at": "2026-12-20T10:46:01Z",
    "status": "open",
-   "tracked": false,
+   "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.664,
-   "clv": -0.0205,
+   "last_fair_odds": 1.571,
+   "clv": -0.0262,
    "pick_odds": 1.6,
    "pick_p": 0.6009,
    "pick_ev": -0.0386,
@@ -9341,8 +9341,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.498,
-   "clv": -0.0452
+   "last_fair_odds": 1.518,
+   "clv": -0.0581
   },
   {
    "key": "bfcd460f28a448ec83a6fc205ec7164d|home",
@@ -9362,8 +9362,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 4.866,
-   "clv": 0.048
+   "last_fair_odds": 5.583,
+   "clv": -0.0866
   },
   {
    "key": "f39ad3b2d7ee539f8c661ce41b931a29|away",
@@ -9383,8 +9383,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.274,
-   "clv": 0.0201,
+   "last_fair_odds": 1.248,
+   "clv": 0.0414,
    "pick_odds": 1.23,
    "pick_p": 0.7847,
    "pick_ev": -0.0348,
@@ -9413,8 +9413,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.532,
-   "clv": -0.0797
+   "last_fair_odds": 1.517,
+   "clv": -0.0707
   },
   {
    "key": "a93e4f2c350026246c0a25c01fc0ee76|home",
@@ -9434,8 +9434,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.495,
-   "clv": -0.1303
+   "last_fair_odds": 1.492,
+   "clv": -0.1287
   },
   {
    "key": "4e063d889e9d5d8bc623315204500961|away",
@@ -9478,8 +9478,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 5.718,
-   "clv": 0.0494
+   "last_fair_odds": 5.734,
+   "clv": 0.0464
   },
   {
    "key": "f899fb2ee707e3a74b06585d50c49aab|home",
@@ -9499,8 +9499,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 2.746,
-   "clv": 0.0195
+   "last_fair_odds": 2.796,
+   "clv": 0.0013
   },
   {
    "key": "99bda48fd8bed04e7157ac15a1b50a9a|away",
@@ -9520,8 +9520,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 3.542,
-   "clv": 0.0304
+   "last_fair_odds": 3.525,
+   "clv": 0.0355
   },
   {
    "key": "49b6a52e56428849ae93399bf72cae75|home",
@@ -9545,6 +9545,27 @@
    "clv": -0.0193,
    "result": "1-1",
    "settled_at": "2026-12-20T06:43:15Z"
+  },
+  {
+   "key": "680ffa7384c1137e4ff2049506e55af2|away",
+   "match_id": "680ffa7384c1137e4ff2049506e55af2",
+   "league": "Premier League",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "match": "Hull City – Liverpool",
+   "pick": "Liverpool",
+   "outcome": "away",
+   "odds": 1.64,
+   "p": 0.6048,
+   "ev": -0.0081,
+   "score": 4.5,
+   "tipped_at": "2026-12-20T10:46:01Z",
+   "status": "open",
+   "tracked": true,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.653,
+   "clv": -0.0081
   }
  ],
  "reports": {
