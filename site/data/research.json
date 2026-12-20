@@ -1,98 +1,106 @@
 {
-  "date": "2026-12-19",
-  "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 12u14. Gisteren won Bayern 2-0 van Werder, Inter 1-5 in Lecce en Telstar 2-0 van Willem II. Ik kies vandaag niets: alle favorieten met ≥ 60% kans zijn thuisfavorieten onder de valuegrens 0,97 (City 0,956, Brighton 0,963, Bournemouth 0,960, Leverkusen 0,955, Arsenal 0,937), en de enige uitfavoriet (Real Madrid, 0,961) mist Rodrygo, Asencio en Huijsen; promo's van Unibet België kon ik vandaag niet bevestigen. Weekendronde 10u50: geen nieuwe keuzes; Barça mist Yamal en De Jong, City heeft enkel Kovacic out, en Liverpool en Spurs missen elk 6 spelers. De odds zijn nog altijd die van gisteren, dus een odds-achterstand kon ik niet vaststellen.",
-  "adjustments": {},
-  "match_notes": {
-    "071f9e0e91b0a046d4ea64ceb0634310": "City won 5-0 tegen Bradford in de League Cup maar speelde 4 van de laatste 5 competitiematchen gelijk; enkel Kovacic out. Hull won 4 van zijn laatste 5 (o.a. 2-0 tegen Tottenham) maar mist McBurnie, Morita, Iroegbunam, Matazo, Stroud en wellicht Targett en Giles (Sports Mole/RotoWire, 18/12). Thuisvalue 0,956 < 0,97: geen pick. Update 10u50: Maresca bevestigt dat enkel Kovacic ontbreekt; Semenyo en O'Reilly zijn terug (mancity.com).",
-    "f39ad3b2d7ee539f8c661ce41b931a29": "Vorm Real LWDWW, Depor LLWWD. Real mist Rodrygo (knie), Asencio (been) en Huijsen (knie); bij Depor is Gimenez geschorst, Ede out en Yeremay en Eddahchouri twijfelachtig (Sports Mole, 18/12). Uitvalue 0,961 en meerdere basisspelers weg bij de favoriet: geen pick.",
-    "e659a79df5633ddadf312a6330fbc67b": "Vorm Brighton LLDDW, Ipswich LDLLL (9 competitiematchen zonder zege). Dunk out en Struijk twijfelachtig bij Brighton; Ipswich mist Palacios en Furlong en heeft ziekte in de groep (Football Whispers, 18/12). Thuisvalue 0,963 < 0,97: geen pick.",
-    "62a071dd8ec7c330800083b0cec9f74c": "Vorm Arsenal DDDDW, United LLLWL. Saka wellicht out, Zubimendi twijfel; United mist Baleba, Sesko, Yoro en Ugarte, De Ligt, Cunha en Martínez twijfelachtig (Sports Mole, 18/12). Thuisvalue 0,937: geen pick.",
-    "f5e520d67f4c776f3b24ba967e835d4c": "Bournemouth verloor zijn laatste 2 (4-1 bij Arsenal, 0-2 tegen Hull), vorm LLDWW; mist Araujo, Toth en Juanlu. Coventry verloor 0-6 tegen Villa en mist Awoniyi, Eccles, Woolfenden en Wright (Squawka, 18/12). 2 nederlagen in 5 en value 0,960: geen pick.",
-    "93366399c3dcfe51628430ae56bb543d": "Leverkusen won 5 competitiematchen op rij (7 op 8 in alle competities); Frankfurt is 8 matchen ongeslagen (Bundesliga.com, 16/12). Sterke tegenstander en thuisvalue 0,955: geen pick. Update 10u50: Leverkusen mist Andrich en Terrier, Frankfurt mist Koch (Sports Mole, 17/12). Nog steeds geen pick (thuisvalue < 0,97).",
-    "c12d606772a0fb6a8391f1fb99b89f91": "Vorm Barça WWWWW, Sociedad WLLLL. Barça mist Yamal, De Jong en Bardghji, Christensen twijfel; Pedri en Espart wellicht terug. Sociedad mist Odriozola en Barrenetxea (Sports Mole, 17/12). Odds 1,10: geen pick.",
-    "6a21bda9a4928a268d1cf1c325cc4c2e": "Vorm Liverpool WDWLD, Spurs WWDDL. Liverpool mist Van Dijk, Gravenberch, Ekitike, Bradley, Endo, Leoni; Spurs mist Adarabioyo, Van Hecke, Simons, Mudryk, Savio, Odobert (Sports Mole, 18/12).",
-    "4e063d889e9d5d8bc623315204500961": "Vorm Sevilla DDWWD, Racing WWWLD. Sevilla mist Alfon, Peque, Isaac Romero, Carmona, Marcao en Sierra; Racing mist Mantilla, Andrés Martín, Gueye, Pablo García en Pablo Ramón (Sports Mole, 17/12). Thuisvalue 0,951 < 0,97: geen pick.",
-    "609b2e14389497dc5d19d823b8afba64": "Vorm Roma LLWWW, Juve LWLWD. Gasperini geschorst langs de lijn; Roma mist Molina, Wesley, Mancini, Pellegrini, Rensch twijfel. Juve mist Thuram, Grabara, Locatelli, Cabal; Kolo Muani en Yildiz terug (Sports Mole, 18/12)."
-  },
-  "community": {
-    "071f9e0e91b0a046d4ea64ceb0634310": [
-      {
-        "outcome": "home",
-        "note": "Voorspelt 2-0 voor City, maar waarschuwt dat de recente gelijke spelen het moeilijker maken dan de odds suggereren.",
-        "source": "RotoWire",
-        "url": "https://www.rotowire.com/soccer/article/manchester-city-vs-hull-city-prediction-predicted-lineups-team-news-152011"
-      }
-    ],
-    "f39ad3b2d7ee539f8c661ce41b931a29": [
-      {
-        "outcome": "away",
-        "note": "Voorspelt een 1-3-zege voor Real Madrid ondanks de afwezigen.",
-        "source": "Sports Mole",
-        "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/deportivo-vs-real-madrid-prediction-team-news-lineups_611468.html"
-      }
-    ],
-    "e659a79df5633ddadf312a6330fbc67b": [
-      {
-        "outcome": "home",
-        "note": "Voorspelt 2-0 voor Brighton tegen een Ipswich zonder zege in 9 matchen; hoofdtip is wel under 2,5 goals.",
-        "source": "Football Whispers",
-        "url": "https://footballwhispers.com/blog/brighton-hove-albion-vs-ipswich-town-prediction-20-12-2026/"
-      }
-    ],
-    "62a071dd8ec7c330800083b0cec9f74c": [
-      {
-        "outcome": "home",
-        "note": "Voorspelt 3-1 voor Arsenal tegen een United dat 4 van zijn laatste 5 verloor.",
-        "source": "Sports Mole",
-        "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html"
-      }
-    ],
-    "f5e520d67f4c776f3b24ba967e835d4c": [
-      {
-        "outcome": "home",
-        "note": "Model geeft Bournemouth 67% en voorspelt 2-1.",
-        "source": "Squawka",
-        "url": "https://www.squawka.com/us/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/"
-      }
-    ]
-  },
-  "alerts": [
-    {
-      "tag": "BLESSURE",
-      "time": "10:50",
-      "title": "Barcelona zonder Yamal en De Jong tegen Real Sociedad",
-      "body": "Lamine Yamal, Frenkie de Jong en Bardghji zijn out, Christensen twijfelachtig; Pedri keert wellicht terug. Barça won wel zijn laatste 5, Sociedad verloor 4 van zijn laatste 5. Unibet 1,10 (odds van gisteren): geen bet, wel iets om te volgen.",
-      "url": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html"
-    },
-    {
-      "tag": "NIEUWS",
-      "time": "10:50",
-      "title": "City fit op Kovacic na; Semenyo en O'Reilly terug",
-      "body": "Maresca: 'apart from Mateo Kovačić, we are all fit'. Hull mist een reeks spelers (zie notitie). Thuisvalue blijft 0,956 < 0,97, dus geen pick.",
-      "url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-enzo-maresca-provides-injury-update-63933183"
-    },
-    {
-      "tag": "BLESSURE",
-      "time": "10:50",
-      "title": "Liverpool–Spurs: Van Dijk en Gravenberch out, ook Spurs gehavend",
-      "body": "Liverpool mist Van Dijk, Gravenberch, Ekitike, Bradley, Endo en Leoni; Spurs mist Adarabioyo, Van Hecke (ziek), Xavi Simons, Mudryk, Savio en Odobert. Liverpool 1,87 (51% markt) is geen favoriet ≥ 60%: geen bet.",
-      "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html"
-    }
+ "date": "2026-12-20",
+ "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 11u43. Gisteren wonnen alle 4 automatisch aangevulde weekbets van zaterdag (City 2-1 Hull, Sevilla 4-0 Racing, Leverkusen 4-1 Frankfurt, Augsburg 3-2 Paderborn); Bournemouth en Elversberg speelden 1-1. Week 51 staat zo op +€17 met nog 3 bets open. Ik kies vandaag niets extra: Brighton, Rayo en Real Madrid staan al in de weekportefeuille, en de andere favorieten met ≥ 60% kans zijn thuisfavorieten onder de valuegrens 0,97 (Arsenal 0,942, PSV 0,941, NEC 0,944, STVV 0,935); Unibet-promo's kon ik niet bevestigen.",
+ "adjustments": {},
+ "match_notes": {
+  "e659a79df5633ddadf312a6330fbc67b": "Vorm Brighton LLDDW (laatste: 2-1 tegen Everton), Ipswich LDLLL (0-3 tegen Newcastle). Brighton mist Dunk, Mitoma, Ferguson, Yalcouyé en Yohanna, Chema Andrés geschorst; bij Ipswich is enkel Palacios out (Squawka).",
+  "62a071dd8ec7c330800083b0cec9f74c": "Vorm Arsenal WDDDD (4 gelijke spelen op rij), Man United WLLLD. Saka out (dij), Zubimendi twijfelachtig; bij United geen nieuwe afwezigen (Squawka). Value 0,942 < 0,97: geen pick.",
+  "28bfbdee12aebdbb2d7447d3b355f1ef": "Vorm Rayo LWWLL, Málaga LLLLL. Rayo mist Pedro Díaz (geschorst), Isi Palazón (6 matchen schorsing) en doelman Batalla (gebroken been); Málaga mist Puga (geschorst) en zes geblesseerden, onder wie Dani Lorenzo en Lobete (Squawka, 18/12).",
+  "f39ad3b2d7ee539f8c661ce41b931a29": "Vorm Real Madrid WWWDW (5-0 Osasuna, 4-2 bij Arsenal), Deportivo WDWWL. Madrid mist Huijsen, Asencio en Rodrygo; Mbappé, Bellingham en Tchouaméni zitten in de selectie. Bij Deportivo is Giménez geschorst, Carrillo en wellicht Ede out (SI, realmadrid.com).",
+  "14ae68bd710391eadfb3b79640bfd3c5": "Topper: Club Brugge zonder Diakhon en reservedoelman De Corte in de selectie, reden onbekend (Voetbalkrant).",
+  "071f9e0e91b0a046d4ea64ceb0634310": "Uitslag: City 2-1 Hull (Haaland 2x).",
+  "4e063d889e9d5d8bc623315204500961": "Uitslag: Sevilla 4-0 Racing.",
+  "93366399c3dcfe51628430ae56bb543d": "Uitslag: Leverkusen 4-1 Frankfurt.",
+  "89ba6600a4435ce9f3105249d817181f": "Uitslag: Augsburg 3-2 Paderborn."
+ },
+ "community": {
+  "e659a79df5633ddadf312a6330fbc67b": [
+   {
+    "outcome": "home",
+    "note": "Squawka voorspelt Brighton 2-0 met minder dan 2,5 goals; hun model geeft Brighton ±74%.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/"
+   }
   ],
-  "results": {
-    "026080c40e97796947786400a5843ec9": {
-      "home": 2,
-      "away": 0
-    },
-    "2d1953b6e59e78fc4fa48b33501f0ed4": {
-      "home": 1,
-      "away": 5
-    },
-    "986482be02b11ae3818dd624e2463771": {
-      "home": 2,
-      "away": 0
-    }
+  "62a071dd8ec7c330800083b0cec9f74c": [
+   {
+    "outcome": "home",
+    "note": "Squawka tipt Arsenal 2-0, under 2,5 en 'beide scoren: nee'; model 73% Arsenal.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-manchester-united-20-12-26-premier-league/"
+   }
+  ],
+  "28bfbdee12aebdbb2d7447d3b355f1ef": [
+   {
+    "outcome": "home",
+    "note": "Rayo-winst als drie-sterrentip (8/13), voorspelling 2-0 tegen een Málaga dat vijf keer op rij verloor.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-betting-tips-20-12-26/"
+   }
+  ],
+  "f39ad3b2d7ee539f8c661ce41b931a29": [
+   {
+    "outcome": "away",
+    "note": "SI voorspelt 1-3 voor Real Madrid en raadt 'Madrid meer dan 1,5 goals' aan.",
+    "source": "SI",
+    "url": "https://www.si.com/es-us/pronostico-deportivo-vs-real-madrid-probabilidades-estadisticas-bajas-y-prediccion-ia-20-12-2026"
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "tag": "BLESSURE",
+   "time": "07:42",
+   "title": "Arsenal zonder Saka tegen Man United",
+   "body": "Saka is out met een dijblessure, Zubimendi twijfelachtig; Arsenal speelde 4 keer op rij gelijk voor de 4-1 tegen Bournemouth. Unibet 1,36 (odds van gisteren): geen bet.",
+   "url": "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-manchester-united-20-12-26-premier-league/"
   },
-  "picks": [],
-  "urgent": false
+  {
+   "tag": "NIEUWS",
+   "time": "07:42",
+   "title": "Mbappé en Bellingham terug bij Real Madrid voor Riazor",
+   "body": "Beiden staan in de selectie voor Deportivo–Real Madrid (21u); Huijsen, Asencio en Rodrygo ontbreken. Raakt de weekkeuze Real Madrid (1,30): eerder een plus.",
+   "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-deportivo-19-12-2026"
+  }
+ ],
+ "results": {
+  "592b678b0f51776333175cc4990ca4fd": {
+   "home": 2,
+   "away": 2
+  },
+  "071f9e0e91b0a046d4ea64ceb0634310": {
+   "home": 2,
+   "away": 1
+  },
+  "4e063d889e9d5d8bc623315204500961": {
+   "home": 4,
+   "away": 0
+  },
+  "93366399c3dcfe51628430ae56bb543d": {
+   "home": 4,
+   "away": 1
+  },
+  "4803af2228ffc2b4511612e2caea5f11": {
+   "home": 1,
+   "away": 3
+  },
+  "f5e520d67f4c776f3b24ba967e835d4c": {
+   "home": 1,
+   "away": 1
+  },
+  "28a04266220d03cc0b3885aff45d3750": {
+   "home": 1,
+   "away": 1
+  },
+  "89ba6600a4435ce9f3105249d817181f": {
+   "home": 3,
+   "away": 2
+  },
+  "49b6a52e56428849ae93399bf72cae75": {
+   "home": 1,
+   "away": 1
+  }
+ },
+ "picks": [],
+ "urgent": false
 }
