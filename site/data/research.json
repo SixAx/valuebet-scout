@@ -1,128 +1,62 @@
 {
- "date": "2026-12-20",
- "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 11u43. Gisteren wonnen alle 4 automatisch aangevulde weekbets van zaterdag (City 2-1 Hull, Sevilla 4-0 Racing, Leverkusen 4-1 Frankfurt, Augsburg 3-2 Paderborn); Bournemouth en Elversberg speelden 1-1. Week 51 staat zo op +€17 met nog 3 bets open. Ik kies vandaag niets extra: Brighton, Rayo en Real Madrid staan al in de weekportefeuille, en de andere favorieten met ≥ 60% kans zijn thuisfavorieten onder de valuegrens 0,97 (Arsenal 0,942, PSV 0,941, NEC 0,944, STVV 0,935); Unibet-promo's kon ik niet bevestigen. Weekendronde 10u50: opstellingen zijn nog niet bekend; Yeremay twijfelt bij Deportivo en United mist vier spelers tegen Arsenal. Geen nieuwe keuzes (week 7 bets, €70); de odds zijn nog die van gisteren, dus een odds-achterstand bij Unibet kon ik niet controleren.",
+ "date": "2026-12-21",
+ "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 11u46. Week 51 sloot perfect af: alle 8 bets wonnen (o.a. Brighton 4-0 Ipswich, Arsenal 3-2 United, Rayo 3-2 Málaga, Deportivo 0-3 Real Madrid), €80 ingezet, +€32,50. Vandaag kies ik niets: de enige favoriet met ≥ 60% kans en value ≥ 0,97 is Liverpool in Hull (26/12), maar Liverpool verloor 2 van zijn laatste 5, Araujo is geschorst en Van Dijk nog geblesseerd; Porto, Benfica, Sporting en Braga zitten ruim onder de valuegrens (0,90–0,92). Kalibratie: de uitzondering voor favorieten met value 0,94–0,97 vervalt (−11,9% over 123 bets); voorstel: AUTOFILL_MIN_EV in de engine van −4% naar −3% zetten. Unibet-promo's van vandaag kon ik niet bevestigen.",
  "adjustments": {},
  "match_notes": {
-  "e659a79df5633ddadf312a6330fbc67b": "Vorm Brighton LLDDW (laatste: 2-1 tegen Everton), Ipswich LDLLL (0-3 tegen Newcastle). Brighton mist Dunk, Mitoma, Ferguson, Yalcouyé en Yohanna, Chema Andrés geschorst; bij Ipswich is enkel Palacios out (Squawka).",
-  "62a071dd8ec7c330800083b0cec9f74c": "Vorm Arsenal WDDDD (4 gelijke spelen op rij), Man United WLLLD. Saka out (dij), Zubimendi twijfelachtig; bij United geen nieuwe afwezigen (Squawka). Value 0,942 < 0,97: geen pick. Update 10u50: Zubimendi wellicht terug in de selectie; bij United out: Baleba, Sesko, Yoro, Ugarte; twijfel: De Ligt, Cunha, Lisandro Martínez (Sports Mole, 18/12).",
-  "28bfbdee12aebdbb2d7447d3b355f1ef": "Vorm Rayo LWWLL, Málaga LLLLL. Rayo mist Pedro Díaz (geschorst), Isi Palazón (6 matchen schorsing) en doelman Batalla (gebroken been); Málaga mist Puga (geschorst) en zes geblesseerden, onder wie Dani Lorenzo en Lobete (Squawka, 18/12). Update 10u50: Unai López terug van schorsing; Málaga mist ook Dotor, Murillo, Ochoa en Rafita (Sports Mole, 18/12).",
-  "f39ad3b2d7ee539f8c661ce41b931a29": "Vorm Real Madrid WWWDW (5-0 Osasuna, 4-2 bij Arsenal), Deportivo WDWWL. Madrid mist Huijsen, Asencio en Rodrygo; Mbappé, Bellingham en Tchouaméni zitten in de selectie. Bij Deportivo is Giménez geschorst, Carrillo en wellicht Ede out (SI, realmadrid.com). Update 10u50: Yeremay twijfelachtig na een kleine kwetsuur in de beker (Comuniate, 17/12); Khel Now meldt ook Ede en Giménez afwezig.",
-  "14ae68bd710391eadfb3b79640bfd3c5": "Topper: Club Brugge zonder Diakhon en reservedoelman De Corte in de selectie, reden onbekend (Voetbalkrant). Union mist Chambaere, Biondic, Mac Allister en Ordoñez (bet365 News, 18/12).",
-  "071f9e0e91b0a046d4ea64ceb0634310": "Uitslag: City 2-1 Hull (Haaland 2x).",
-  "4e063d889e9d5d8bc623315204500961": "Uitslag: Sevilla 4-0 Racing.",
-  "93366399c3dcfe51628430ae56bb543d": "Uitslag: Leverkusen 4-1 Frankfurt.",
-  "89ba6600a4435ce9f3105249d817181f": "Uitslag: Augsburg 3-2 Paderborn.",
-  "b66543da02810bcf145615b084e14172": "Standard mist Ayensa, Mortensen, Fossey, Hautekiet en Homawoo; Anderlecht mist Bentayeb, Camara en Hey (bet365 News, 18/12)."
+  "680ffa7384c1137e4ff2049506e55af2": "Vorm Liverpool WWDLL volgens ESPN (2-1 Spurs, 4-2 Bournemouth in de League Cup, 0-0 Leeds, 1-2 Porto in de CL, 0-3 Chelsea). Araujo geschorst (vijfde gele kaart) en Van Dijk nog out; Gomez en Jacquet wellicht centraal (liverpool.com via NewsBreak). Hull verloor 2-1 bij City na 5 competitiematchen zonder nederlaag; McBurnie out, Giles wellicht terug (The False 9). Geen pick: 2 nederlagen in de laatste 5 en twee afwezige basisverdedigers.",
+  "99bda48fd8bed04e7157ac15a1b50a9a": "Chelsea mist Emegha, Reece James, Hato en Anselmino; João Pedro twijfelachtig (75%). Villa mist Goretzka, Lindelöf en Onana, Garnacho mag niet spelen (huurling van Chelsea); Villa verloor sinds 12/9 geen competitiematch meer (laatst 6-0 in Coventry). Geen favoriet ≥ 60%: geen pick (The False 9, 21/12).",
+  "31348cffd76312794d62f735906f8617": "Porto 1,36 tegen marktkans 66%: value 0,90, ruim onder de grens. Geen pick, geen apart nieuws opgezocht."
  },
- "community": {
-  "e659a79df5633ddadf312a6330fbc67b": [
-   {
-    "outcome": "home",
-    "note": "Squawka voorspelt Brighton 2-0 met minder dan 2,5 goals; hun model geeft Brighton ±74%.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/"
-   }
-  ],
-  "62a071dd8ec7c330800083b0cec9f74c": [
-   {
-    "outcome": "home",
-    "note": "Squawka tipt Arsenal 2-0, under 2,5 en 'beide scoren: nee'; model 73% Arsenal.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-manchester-united-20-12-26-premier-league/"
-   }
-  ],
-  "28bfbdee12aebdbb2d7447d3b355f1ef": [
-   {
-    "outcome": "home",
-    "note": "Rayo-winst als drie-sterrentip (8/13), voorspelling 2-0 tegen een Málaga dat vijf keer op rij verloor.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-betting-tips-20-12-26/"
-   }
-  ],
-  "f39ad3b2d7ee539f8c661ce41b931a29": [
-   {
-    "outcome": "away",
-    "note": "SI voorspelt 1-3 voor Real Madrid en raadt 'Madrid meer dan 1,5 goals' aan.",
-    "source": "SI",
-    "url": "https://www.si.com/es-us/pronostico-deportivo-vs-real-madrid-probabilidades-estadisticas-bajas-y-prediccion-ia-20-12-2026"
-   }
-  ]
- },
+ "community": {},
  "alerts": [
   {
-   "tag": "BLESSURE",
-   "time": "07:42",
-   "title": "Arsenal zonder Saka tegen Man United",
-   "body": "Saka is out met een dijblessure, Zubimendi twijfelachtig; Arsenal speelde 4 keer op rij gelijk voor de 4-1 tegen Bournemouth. Unibet 1,36 (odds van gisteren): geen bet.",
-   "url": "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-manchester-united-20-12-26-premier-league/"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "07:42",
-   "title": "Mbappé en Bellingham terug bij Real Madrid voor Riazor",
-   "body": "Beiden staan in de selectie voor Deportivo–Real Madrid (21u); Huijsen, Asencio en Rodrygo ontbreken. Raakt de weekkeuze Real Madrid (1,30): eerder een plus.",
-   "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-deportivo-19-12-2026"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "10:50",
-   "title": "Weekkeuze Real Madrid: Yeremay twijfel bij Deportivo",
-   "body": "Deportivo's Yeremay hield een kleine kwetsuur over aan de bekermatch tegen Mirandés en is onzeker; Giménez en Ede ontbreken. Bij Madrid ontbreken Asencio en Rodrygo. Eerder een plus voor de weekkeuze Real Madrid (1,30). Odds zijn nog die van gisteren, dus geen check op een aanpassing door Unibet.",
-   "url": "https://www.comuniate.com/noticias/39780/yeremay-estara-disponible-ante-el-real-madrid"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "10:50",
-   "title": "Man United met lange ziekenboeg naar Arsenal",
-   "body": "Bij United zijn Baleba, Sesko, Yoro en Ugarte out, De Ligt, Cunha en Lisandro Martínez twijfelachtig; bij Arsenal is Saka wellicht out maar Zubimendi waarschijnlijk terug in de selectie. Arsenal blijft onder de valuegrens (0,942): geen bet.",
-   "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html"
-  },
-  {
-   "tag": "NIEUWS",
-   "time": "10:50",
-   "title": "Weekkeuze Rayo: Unai López terug, Málaga zwaar gehavend",
-   "body": "Unai López is terug na schorsing (Pedro Díaz wel geschorst, Batalla en Luiz Felipe out); Málaga mist Dotor, Lobete, Murillo, Ochoa, Rafita en de geschorste Puga. Sports Mole voorspelt 1-0. Geen wijziging voor de weekkeuze Rayo (1,63).",
-   "url": "https://sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
+   "tag": "SCHORSING",
+   "time": "07:50",
+   "title": "Liverpool zonder Araujo en Van Dijk in Hull",
+   "body": "Araujo is geschorst na zijn vijfde gele kaart, Van Dijk is nog niet hersteld. De bet Liverpool (1,64) op 26/12 staat in de lijst, maar valt door vorm en afwezigen buiten de weekportefeuille.",
+   "url": "https://www.newsbreak.com/liverpool-com-1900785/5080408918025-liverpool-dealt-fresh-selection-blow-for-hull-city-clash-after-win-over-tottenham"
   }
  ],
  "results": {
-  "592b678b0f51776333175cc4990ca4fd": {
-   "home": 2,
-   "away": 2
-  },
-  "071f9e0e91b0a046d4ea64ceb0634310": {
-   "home": 2,
-   "away": 1
-  },
-  "4e063d889e9d5d8bc623315204500961": {
-   "home": 4,
-   "away": 0
-  },
-  "93366399c3dcfe51628430ae56bb543d": {
-   "home": 4,
-   "away": 1
-  },
-  "4803af2228ffc2b4511612e2caea5f11": {
-   "home": 1,
-   "away": 3
-  },
-  "f5e520d67f4c776f3b24ba967e835d4c": {
-   "home": 1,
-   "away": 1
-  },
-  "28a04266220d03cc0b3885aff45d3750": {
-   "home": 1,
-   "away": 1
-  },
-  "89ba6600a4435ce9f3105249d817181f": {
+  "28bfbdee12aebdbb2d7447d3b355f1ef": {
    "home": 3,
    "away": 2
   },
-  "49b6a52e56428849ae93399bf72cae75": {
-   "home": 1,
+  "2ed4587d76b92c0a250224bcc074fdc9": {
+   "home": 5,
    "away": 1
+  },
+  "e659a79df5633ddadf312a6330fbc67b": {
+   "home": 4,
+   "away": 0
+  },
+  "9900b61fc793825ddc8148f9efeb34ea": {
+   "home": 1,
+   "away": 4
+  },
+  "cfd920b2d2ab74a4aca0d260556fd330": {
+   "home": 3,
+   "away": 0
+  },
+  "62a071dd8ec7c330800083b0cec9f74c": {
+   "home": 3,
+   "away": 2
+  },
+  "bfcd460f28a448ec83a6fc205ec7164d": {
+   "home": 0,
+   "away": 0
+  },
+  "f39ad3b2d7ee539f8c661ce41b931a29": {
+   "home": 0,
+   "away": 3
+  },
+  "f899fb2ee707e3a74b06585d50c49aab": {
+   "home": 1,
+   "away": 2
   }
  },
  "picks": [],
- "urgent": false
+ "urgent": false,
+ "report_week": "2026-W51",
+ "weekly_report": "Week 51 was de beste tot nu toe: 8 van 8 raak, €80 ingezet, €112,50 terug, +€32,50 (+41%). Ik koos zelf niets; alle acht bets vulde de engine aan met favorieten aan odds 1,22–1,60 (Premier League 3, LaLiga 3, Bundesliga 2), en ook de krappe zeges (Arsenal 3-2 United, Rayo 3-2 Málaga, Augsburg 3-2 Paderborn) vielen deze keer de goede kant op. Eerlijk: dat is voor een groot deel geluk, want verwacht was ±69% raak en de value lag rond −3 tot −4%. Over alle weken blijven de automatisch aangevulde favorieten licht positief (+5,5% over 41) en mijn eigen keuzes zwak (3 op 13). Kalibratie: de uitzondering voor favorieten met value tussen 0,94 en 0,97 vervalt, omdat die groep −11,9% haalt over 123 bets; de aparte thuisregel gaat daarin op (verschil thuis/uit nog 5,5 punt). Deze week (kerst en Boxing Day) kies ik enkel favorieten met value ≥ 0,97 en een schoon onderzoek."
 }
