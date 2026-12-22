@@ -1,20 +1,31 @@
 {
- "date": "2026-12-21",
- "summary": "De odds-update van vanochtend liep (nog) niet: de odds zijn die van gisteren 11u46. Week 51 sloot perfect af: alle 8 bets wonnen (o.a. Brighton 4-0 Ipswich, Arsenal 3-2 United, Rayo 3-2 Málaga, Deportivo 0-3 Real Madrid), €80 ingezet, +€32,50. Vandaag kies ik niets: de enige favoriet met ≥ 60% kans en value ≥ 0,97 is Liverpool in Hull (26/12), maar Liverpool verloor 2 van zijn laatste 5, Araujo is geschorst en Van Dijk nog geblesseerd; Porto, Benfica, Sporting en Braga zitten ruim onder de valuegrens (0,90–0,92). Kalibratie: de uitzondering voor favorieten met value 0,94–0,97 vervalt (−11,9% over 123 bets); voorstel: AUTOFILL_MIN_EV in de engine van −4% naar −3% zetten. Unibet-promo's van vandaag kon ik niet bevestigen.",
+ "date": "2026-12-22",
+ "summary": "De odds zijn nog die van gisteren 13u54 (de odds-update van vanochtend liep nog niet). Uitslagen: Porto won 3-4 in Famalicão (bet Porto raak), Chelsea verloor thuis 0-2 van tien man Aston Villa. Vandaag kies ik niets: Liverpool in Hull is nog altijd de enige favoriet met ≥ 60% kans en value ≥ 0,97, maar blijft uitgesloten door 2 nederlagen in de laatste 5, Araujo geschorst en Van Dijk twijfelachtig; alle Belgische en Portugese favorieten zitten op value 0,88–0,95. Unibet-promo's van vandaag kon ik niet bevestigen.",
  "adjustments": {},
  "match_notes": {
-  "680ffa7384c1137e4ff2049506e55af2": "Vorm Liverpool WWDLL volgens ESPN (2-1 Spurs, 4-2 Bournemouth in de League Cup, 0-0 Leeds, 1-2 Porto in de CL, 0-3 Chelsea). Araujo geschorst (vijfde gele kaart) en Van Dijk nog out; Gomez en Jacquet wellicht centraal (liverpool.com via NewsBreak). Hull verloor 2-1 bij City na 5 competitiematchen zonder nederlaag; McBurnie out, Giles wellicht terug (The False 9). Geen pick: 2 nederlagen in de laatste 5 en twee afwezige basisverdedigers.",
-  "99bda48fd8bed04e7157ac15a1b50a9a": "Chelsea mist Emegha, Reece James, Hato en Anselmino; João Pedro twijfelachtig (75%). Villa mist Goretzka, Lindelöf en Onana, Garnacho mag niet spelen (huurling van Chelsea); Villa verloor sinds 12/9 geen competitiematch meer (laatst 6-0 in Coventry). Geen favoriet ≥ 60%: geen pick (The False 9, 21/12).",
-  "31348cffd76312794d62f735906f8617": "Porto 1,36 tegen marktkans 66%: value 0,90, ruim onder de grens. Geen pick, geen apart nieuws opgezocht."
+  "680ffa7384c1137e4ff2049506e55af2": "Van Dijk (gezwollen knie, 3 matchen out) twijfelachtig voor Hull volgens premierleaguenewsnow (21/12); Araujo geschorst, Leoni pas terug op 30/12; Gomez en Jacquet wellicht centraal. Hull mist spits McBurnie 3 à 5 weken (quadriceps, Yahoo 18/12). Vorm Liverpool WWDLL (ESPN): geen pick volgens regel 3b.",
+  "31348cffd76312794d62f735906f8617": "Uitslag: Famalicão 3-4 FC Porto (zerozero, 21/12). Porto overwintert als alleenleider.",
+  "99bda48fd8bed04e7157ac15a1b50a9a": "Uitslag: Chelsea 0-2 Aston Villa (ESPN, 21/12); Villa won met tien man en blijft 12 matchen ongeslagen. Relevant voor Coventry–Chelsea (27/12): Chelsea zakt naar de 10e plaats.",
+  "35e5fdddd98872b3c4efe4a58ce46563": "Chelsea (1,73, kans 57%) blijft onder de 60%-grens; na de 0-2 tegen Villa en de lange blessurelijst (Reece James, Emegha, Hato, Anselmino) geen pick.",
+  "a93e4f2c350026246c0a25c01fc0ee76": "Braga 1,33 tegen marktkans 67%: value 0,89, ruim onder de grens. Geen pick, geen apart nieuws gevonden."
  },
- "community": {},
+ "community": {
+  "680ffa7384c1137e4ff2049506e55af2": [
+   {
+    "outcome": "home",
+    "note": "3 van de 4 tipsters op OLBG kiezen Hull: ongeslagen in 7 thuismatchen in de Premier League, Liverpool in zwakke vorm.",
+    "source": "OLBG",
+    "url": "https://www.olbg.com/betting-tips/Football/UK/England_Premier_League/Hull_v_Liverpool/1?event_id=2052321"
+   }
+  ]
+ },
  "alerts": [
   {
-   "tag": "SCHORSING",
-   "time": "07:50",
-   "title": "Liverpool zonder Araujo en Van Dijk in Hull",
-   "body": "Araujo is geschorst na zijn vijfde gele kaart, Van Dijk is nog niet hersteld. De bet Liverpool (1,64) op 26/12 staat in de lijst, maar valt door vorm en afwezigen buiten de weekportefeuille.",
-   "url": "https://www.newsbreak.com/liverpool-com-1900785/5080408918025-liverpool-dealt-fresh-selection-blow-for-hull-city-clash-after-win-over-tottenham"
+   "tag": "BLESSURE",
+   "time": "07:55",
+   "title": "Van Dijk twijfelachtig voor Hull–Liverpool",
+   "body": "Van Dijk mist al drie matchen met een gezwollen knie; Iraola hoopt hem terug te hebben, maar starten is onzeker. Samen met de schorsing van Araujo raakt dit de bet Liverpool (1,60) op 26/12, die buiten de weekportefeuille blijft.",
+   "url": "https://premierleaguenewsnow.com/2026/12/21/van-dijk-injury-return-date-hull-liverpool/"
   }
  ],
  "results": {
@@ -53,10 +64,16 @@
   "f899fb2ee707e3a74b06585d50c49aab": {
    "home": 1,
    "away": 2
+  },
+  "31348cffd76312794d62f735906f8617": {
+   "home": 3,
+   "away": 4
+  },
+  "99bda48fd8bed04e7157ac15a1b50a9a": {
+   "home": 0,
+   "away": 2
   }
  },
  "picks": [],
- "urgent": false,
- "report_week": "2026-W51",
- "weekly_report": "Week 51 was de beste tot nu toe: 8 van 8 raak, €80 ingezet, €112,50 terug, +€32,50 (+41%). Ik koos zelf niets; alle acht bets vulde de engine aan met favorieten aan odds 1,22–1,60 (Premier League 3, LaLiga 3, Bundesliga 2), en ook de krappe zeges (Arsenal 3-2 United, Rayo 3-2 Málaga, Augsburg 3-2 Paderborn) vielen deze keer de goede kant op. Eerlijk: dat is voor een groot deel geluk, want verwacht was ±69% raak en de value lag rond −3 tot −4%. Over alle weken blijven de automatisch aangevulde favorieten licht positief (+5,5% over 41) en mijn eigen keuzes zwak (3 op 13). Kalibratie: de uitzondering voor favorieten met value tussen 0,94 en 0,97 vervalt, omdat die groep −11,9% haalt over 123 bets; de aparte thuisregel gaat daarin op (verschil thuis/uit nog 5,5 punt). Deze week (kerst en Boxing Day) kies ik enkel favorieten met value ≥ 0,97 en een schoon onderzoek."
+ "urgent": false
 }
