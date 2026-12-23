@@ -9605,8 +9605,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.599,
-   "clv": 0.0253
+   "last_fair_odds": 1.605,
+   "clv": 0.022
   },
   {
    "key": "5b74cd66d034e40568553b0e702b69f1|away",
@@ -9626,8 +9626,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 3.397,
-   "clv": 0.0451
+   "last_fair_odds": 3.434,
+   "clv": 0.0338
   },
   {
    "key": "35e5fdddd98872b3c4efe4a58ce46563|away",
@@ -9647,8 +9647,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.729,
-   "clv": 0.0008
+   "last_fair_odds": 1.728,
+   "clv": 0.0012
   },
   {
    "key": "a9308d139486c3c9767c76add61aada4|away",
@@ -9668,8 +9668,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.785,
-   "clv": -0.003
+   "last_fair_odds": 1.765,
+   "clv": 0.0087
   },
   {
    "key": "66cb0f1b125af7ca4659af3183762b24|away",
@@ -9689,8 +9689,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.518,
-   "clv": -0.0447
+   "last_fair_odds": 1.508,
+   "clv": -0.0384
   },
   {
    "key": "e5f81612089ea2b792405e98633bc293|home",
@@ -9710,8 +9710,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.478,
-   "clv": -0.0798
+   "last_fair_odds": 1.48,
+   "clv": -0.0809
   },
   {
    "key": "ef33d9bf7ff5f3c06cca2b6781dd096d|home",
@@ -9731,8 +9731,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.448,
-   "clv": -0.1021
+   "last_fair_odds": 1.446,
+   "clv": -0.1008
   },
   {
    "key": "569dbddc1d73b986d8446260d3da387e|away",
@@ -9752,8 +9752,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.62,
-   "clv": -0.0741
+   "last_fair_odds": 1.619,
+   "clv": -0.0736
   },
   {
    "key": "8e03f0fcdadeb3b84faedaf069b4bad5|home",
@@ -9773,8 +9773,8 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.784,
-   "clv": -0.103
+   "last_fair_odds": 1.786,
+   "clv": -0.1043
   },
   {
    "key": "7064340b123ba9c9621fc6e531258efa|away",
@@ -9794,8 +9794,8 @@
    "category": "risky",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 4.735,
-   "clv": 0.0349
+   "last_fair_odds": 4.769,
+   "clv": 0.0275
   },
   {
    "key": "85f79b3f855635cf843b25a46139b0d8|away",
@@ -9815,8 +9815,50 @@
    "category": "safe",
    "fixture_id": null,
    "promo": null,
-   "last_fair_odds": 1.656,
-   "clv": -0.0762
+   "last_fair_odds": 1.752,
+   "clv": -0.1268
+  },
+  {
+   "key": "bcbe960e6a5b39536305f784e72be6c9|away",
+   "match_id": "bcbe960e6a5b39536305f784e72be6c9",
+   "league": "Premier League",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "match": "Everton – Manchester City",
+   "pick": "Manchester City",
+   "outcome": "away",
+   "odds": 1.72,
+   "p": 0.5674,
+   "ev": -0.024,
+   "score": 4.0,
+   "tipped_at": "2026-12-23T12:14:39Z",
+   "status": "open",
+   "tracked": true,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.762,
+   "clv": -0.0241
+  },
+  {
+   "key": "f5387f42bf1e682bd490c4fd05c42f4b|home",
+   "match_id": "f5387f42bf1e682bd490c4fd05c42f4b",
+   "league": "Primeira Liga",
+   "kickoff": "2026-12-29T20:45:00Z",
+   "match": "Benfica – Sporting Lisbon",
+   "pick": "Benfica",
+   "outcome": "home",
+   "odds": 1.6,
+   "p": 0.5525,
+   "ev": -0.116,
+   "score": 2.4,
+   "tipped_at": "2026-12-23T12:14:39Z",
+   "status": "open",
+   "tracked": false,
+   "category": "safe",
+   "fixture_id": null,
+   "promo": null,
+   "last_fair_odds": 1.81,
+   "clv": -0.116
   }
  ],
  "reports": {
