@@ -1,15 +1,34 @@
 {
- "date": "2026-12-22",
- "summary": "De odds zijn nog die van gisteren 13u54 (de odds-update van vanochtend liep nog niet). Uitslagen: Porto won 3-4 in Famalicão (bet Porto raak), Chelsea verloor thuis 0-2 van tien man Aston Villa. Vandaag kies ik niets: Liverpool in Hull is nog altijd de enige favoriet met ≥ 60% kans en value ≥ 0,97, maar blijft uitgesloten door 2 nederlagen in de laatste 5, Araujo geschorst en Van Dijk twijfelachtig; alle Belgische en Portugese favorieten zitten op value 0,88–0,95. Unibet-promo's van vandaag kon ik niet bevestigen.",
+ "date": "2026-12-23",
+ "summary": "Braga won gisteren 3-2 van Académico de Viseu (bet Braga raak). Vandaag kies ik niets: geen enkele favoriet haalt ≥ 60% kans én value ≥ 0,97 (Arsenal in Palace 0,955, Liverpool in Hull 0,963 en uitgesloten door slechte vorm, Club Brugge 0,90 met 3 nederlagen in 5). De odds zijn nog die van gisteren 13u37; Unibet-promo's van vandaag kon ik niet bevestigen. Ik wacht op opstellingsnieuws donderdag/vrijdag.",
  "adjustments": {},
  "match_notes": {
-  "680ffa7384c1137e4ff2049506e55af2": "Van Dijk (gezwollen knie, 3 matchen out) twijfelachtig voor Hull volgens premierleaguenewsnow (21/12); Araujo geschorst, Leoni pas terug op 30/12; Gomez en Jacquet wellicht centraal. Hull mist spits McBurnie 3 à 5 weken (quadriceps, Yahoo 18/12). Vorm Liverpool WWDLL (ESPN): geen pick volgens regel 3b.",
-  "31348cffd76312794d62f735906f8617": "Uitslag: Famalicão 3-4 FC Porto (zerozero, 21/12). Porto overwintert als alleenleider.",
-  "99bda48fd8bed04e7157ac15a1b50a9a": "Uitslag: Chelsea 0-2 Aston Villa (ESPN, 21/12); Villa won met tien man en blijft 12 matchen ongeslagen. Relevant voor Coventry–Chelsea (27/12): Chelsea zakt naar de 10e plaats.",
-  "35e5fdddd98872b3c4efe4a58ce46563": "Chelsea (1,73, kans 57%) blijft onder de 60%-grens; na de 0-2 tegen Villa en de lange blessurelijst (Reece James, Emegha, Hato, Anselmino) geen pick.",
-  "a93e4f2c350026246c0a25c01fc0ee76": "Braga 1,33 tegen marktkans 67%: value 0,89, ruim onder de grens. Geen pick, geen apart nieuws gevonden."
+  "a93e4f2c350026246c0a25c01fc0ee76": "Uitslag: Braga 3-2 Académico de Viseu (22/12; Gabriel Silva 44', Pau Víctor 76' pen., Orta 90' pen.; sport.ua).",
+  "66cb0f1b125af7ca4659af3183762b24": "Vorm Arsenal (alle comp.): W 3-2 United, W 4-1 Bournemouth, L 2-4 Real Madrid, D Spurs, D Brentford (ESPN/OG) en kreeg in 8 matchen telkens een tegengoal. Saka (quadriceps) nog out, Zubimendi terug. Palace 18e: 2-2 in Sunderland, 2-1 tegen United; mist Q. Timber, Ahanor, Riad en Sarr, Mateta/Mitchell/Chilwell twijfelachtig. Sterke papieren, maar value 0,955 < 0,97: geen pick (regel 1).",
+  "680ffa7384c1137e4ff2049506e55af2": "Iraola (19/12): Van Dijk 'niet ver weg', hoopt hem tegen Hull terug te hebben; Araujo geschorst; Endo, Bradley, Ekitike out. Persconferentie vandaag 15u. Vorm WWDLL blijft: geen pick (regel 3b), value 0,963.",
+  "ea74062cacb8d0c5b9267b578f2c63db": "Newcastle mist Wissa (geschorst, 5e gele) en Livramento; Burn en Dedic twijfelachtig (SportsJOE 21/12). Vorm Newcastle WWLWW, City DWDDW. City 51,6% kans: onder de 60%-grens.",
+  "e5f81612089ea2b792405e98633bc293": "Vorm Club Brugge (ESPN): 2-2 Union, 2-1 W Westerlo, 2-1 L Napoli, 3-1 L Standard, 0-3 L Liverpool = 3 nederlagen in 5. Charleroi verloor de laatste 2 (2-3 Genk, 3-0 Anderlecht). Geen pick: vorm (regel 3b) en value 0,90.",
+  "35e5fdddd98872b3c4efe4a58ce46563": "Chelsea 57,9% kans, onder de 60%-grens; na 0-2 tegen Villa en lange blessurelijst geen pick.",
+  "569dbddc1d73b986d8446260d3da387e": "Union 61,7% aan 1,50: value 0,93, onder de grens. Geen apart nieuws gevonden.",
+  "ef33d9bf7ff5f3c06cca2b6781dd096d": "Genk 1,30 tegen 69%: value 0,90. Geen pick."
  },
  "community": {
+  "ea74062cacb8d0c5b9267b578f2c63db": [
+   {
+    "outcome": "away",
+    "note": "Squawka tipt een 2-1-zege van City: meer punten (31 tegen 25) en Haaland met 15 goals.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-manchester-city-26-12-26-premier-league/"
+   }
+  ],
+  "e5f81612089ea2b792405e98633bc293": [
+   {
+    "outcome": "home",
+    "note": "Voetbalwedden.eu kiest Club Brugge-zege en ziet ook beide ploegen scoren en meer dan 2,5 goals.",
+    "source": "voetbalwedden.eu",
+    "url": "https://voetbalwedden.eu/voorbeschouwingen/club-brugge-charleroi/"
+   }
+  ],
   "680ffa7384c1137e4ff2049506e55af2": [
    {
     "outcome": "home",
@@ -21,11 +40,18 @@
  },
  "alerts": [
   {
-   "tag": "BLESSURE",
-   "time": "07:55",
-   "title": "Van Dijk twijfelachtig voor Hull–Liverpool",
-   "body": "Van Dijk mist al drie matchen met een gezwollen knie; Iraola hoopt hem terug te hebben, maar starten is onzeker. Samen met de schorsing van Araujo raakt dit de bet Liverpool (1,60) op 26/12, die buiten de weekportefeuille blijft.",
-   "url": "https://premierleaguenewsnow.com/2026/12/21/van-dijk-injury-return-date-hull-liverpool/"
+   "tag": "NIEUWS",
+   "time": "07:40",
+   "title": "Club Brugge: 3 nederlagen in de laatste 5",
+   "body": "Brugge verloor van Liverpool, Standard en Napoli en speelde 2-2 bij Union. De bet Club Brugge tegen Charleroi (1,33, 26/12) blijft daarom buiten de weekportefeuille.",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401878906/royal-charleroi-sc-club-brugge"
+  },
+  {
+   "tag": "SCHORSING",
+   "time": "07:40",
+   "title": "Wissa geschorst bij Newcastle tegen City",
+   "body": "Newcastle mist Wissa (5e gele kaart) en Livramento; Burn en Dedic twijfelachtig. Raakt Newcastle–City (26/12); City blijft onder de 60%-grens.",
+   "url": "https://www.sportsjoe.ie/football/newcastle-man-city-wissa-burn-367812"
   }
  ],
  "results": {
@@ -71,6 +97,10 @@
   },
   "99bda48fd8bed04e7157ac15a1b50a9a": {
    "home": 0,
+   "away": 2
+  },
+  "a93e4f2c350026246c0a25c01fc0ee76": {
+   "home": 3,
    "away": 2
   }
  },
