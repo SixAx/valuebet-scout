@@ -9462,13 +9462,15 @@
    "ev": -0.0991,
    "score": 3.1,
    "tipped_at": "2026-12-16T01:05:22Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.52,
-   "clv": -0.1446
+   "clv": -0.1446,
+   "result": "3-2",
+   "settled_at": "2026-12-23T06:37:51Z"
   },
   {
    "key": "4e063d889e9d5d8bc623315204500961|away",
