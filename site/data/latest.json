@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T14:40:25Z",
+ "generated_at": "2026-12-24T06:37:28Z",
  "fetched_at": "2026-12-23T12:14:39Z",
- "research_date": "2026-12-23",
+ "research_date": "2026-12-24",
  "odds_remaining": "297",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -141,12 +141,19 @@
    "p_elo": null,
    "fair_odds": 1.76,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Squawka verwacht een krappe 1-2-zege van Brentford tegen een Ipswich in vrije val.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-brentford-26-12-26-premier-league/"
+    }
+   ],
    "why": [
     "Brentford is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brentford wint ongeveer 57%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,71; een eerlijke odds voor die kans is 1,76. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,1% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,10 terug als het lukt (winst €7,10). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Squawka (23/12): Ipswich verloor 4 van de laatste 5 (0-4 Brighton, 0-3 Newcastle), mist Palacios en Furlong. Brentford (W-D-D-W-L) mist doelman Kelleher (geschorst), Wilson, Collins en Henry. Brentford 56,7%: onder de 60%-grens."
    ]
   },
   {
@@ -209,12 +216,19 @@
    "p_elo": null,
    "fair_odds": 1.51,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Squawka voorspelt 1-2 voor Arsenal (±63% winkans) met goals aan beide kanten.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
+    }
+   ],
    "why": [
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 66%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,43, terwijl een eerlijke odds voor die kans 1,51 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,30 terug als het lukt (winst €4,30). In ongeveer 34% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Arsenal (alle comp.): W 3-2 United, W 4-1 Bournemouth, L 2-4 Real Madrid, D Spurs, D Brentford (ESPN/OG) en kreeg in 8 matchen telkens een tegengoal. Saka (quadriceps) nog out, Zubimendi terug. Palace 18e: 2-2 in Sunderland, 2-1 tegen United; mist Q. Timber, Ahanor, Riad en Sarr, Mateta/Mitchell/Chilwell twijfelachtig. Sterke papieren, maar value 0,955 < 0,97: geen pick (regel 1)."
+    "Nieuws: Squawka (23/12): Palace mist Riad, Ahanor, Q. Timber, Sarr, Mitchell en Doucouré; Benítez, Mateta en Canvot twijfelachtig. Arsenal mist enkel Saka. Vorm Palace (comp.) D-W-D-L-L, Arsenal W-W-D-D-D. Niets nieuws sinds gisteren; value 0,948 < 0,97: geen pick."
    ]
   },
   {
@@ -282,7 +296,7 @@
     "Chelsea is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Chelsea wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,65, terwijl een eerlijke odds voor die kans 1,73 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,50 terug als het lukt (winst €6,50). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nieuws: Chelsea 57,9% kans, onder de 60%-grens; na 0-2 tegen Villa en lange blessurelijst geen pick."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -345,12 +359,19 @@
    "p_elo": null,
    "fair_odds": 1.6,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Squawka tipt Liverpool-zege (8/15) en voorspelt 1-2: Liverpool won 4 van 7 uitmatchen.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/en/news/previews/hull-vs-liverpool-predictions-betting-tips-26-12-26/"
+    }
+   ],
    "why": [
     "Liverpool is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 62%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,51, terwijl een eerlijke odds voor die kans 1,60 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,10 terug als het lukt (winst €5,10). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nieuws: Iraola (19/12): Van Dijk 'niet ver weg', hoopt hem tegen Hull terug te hebben; Araujo geschorst; Endo, Bradley, Ekitike out. Persconferentie vandaag 15u. Vorm WWDLL blijft: geen pick (regel 3b), value 0,963."
+    "Nieuws: Squawka/Independent (22–23/12): Van Dijk (knie) nog niet terug op training, Araujo geschorst, Endo, Gravenberch en Ekitiké out. Hull mist o.a. Giles, Stroud, Iroegbunam, Morita; vorm Hull W-D-W-W-L. Liverpool D-W-L-D-W. Value 0,941 en onzekere verdediging: geen pick."
    ]
   },
   {
@@ -486,7 +507,7 @@
     "Union Saint-Gilloise is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Union Saint-Gilloise wint ongeveer 62%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,50, terwijl een eerlijke odds voor die kans 1,62 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,00 terug als het lukt (winst €5,00). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nieuws: Union 61,7% aan 1,50: value 0,93, onder de grens. Geen apart nieuws gevonden."
+    "Nieuws: Voetbalkrant (21/12): Standard mist Ayensa (hamstring, wellicht pas in 2027); Zeqiri (adductoren) en Casper Nielsen (voet) onzeker. Nieuws ouder dan 24 u en al in de markt; value 0,926: geen pick."
    ]
   },
   {
@@ -561,7 +582,7 @@
     "Club Brugge is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Club Brugge wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,35, terwijl een eerlijke odds voor die kans 1,48 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,50 terug als het lukt (winst €3,50). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nieuws: Vorm Club Brugge (ESPN): 2-2 Union, 2-1 W Westerlo, 2-1 L Napoli, 3-1 L Standard, 0-3 L Liverpool = 3 nederlagen in 5. Charleroi verloor de laatste 2 (2-3 Genk, 3-0 Anderlecht). Geen pick: vorm (regel 3b) en value 0,90."
+    "Nieuws: Geen nieuw ploegnieuws gevonden. Club Brugge blijft 3 nederlagen in 5 (zie 23/12); value 0,912: geen pick."
    ]
   },
   {
@@ -988,23 +1009,8 @@
   }
  ],
  "promos": [],
- "alerts": [
-  {
-   "tag": "NIEUWS",
-   "time": "07:40",
-   "title": "Club Brugge: 3 nederlagen in de laatste 5",
-   "body": "Brugge verloor van Liverpool, Standard en Napoli en speelde 2-2 bij Union. De bet Club Brugge tegen Charleroi (1,33, 26/12) blijft daarom buiten de weekportefeuille.",
-   "url": "https://www.espn.co.uk/football/match/_/gameId/401878906/royal-charleroi-sc-club-brugge"
-  },
-  {
-   "tag": "SCHORSING",
-   "time": "07:40",
-   "title": "Wissa geschorst bij Newcastle tegen City",
-   "body": "Newcastle mist Wissa (5e gele kaart) en Livramento; Burn en Dedic twijfelachtig. Raakt Newcastle–City (26/12); City blijft onder de 60%-grens.",
-   "url": "https://www.sportsjoe.ie/football/newcastle-man-city-wissa-burn-367812"
-  }
- ],
- "summary": "Braga won gisteren 3-2 van Académico de Viseu (bet Braga raak). Vandaag kies ik niets: geen enkele favoriet haalt ≥ 60% kans én value ≥ 0,97 (Arsenal in Palace 0,955, Liverpool in Hull 0,963 en uitgesloten door slechte vorm, Club Brugge 0,90 met 3 nederlagen in 5). De odds zijn nog die van gisteren 13u37; Unibet-promo's van vandaag kon ik niet bevestigen. Ik wacht op opstellingsnieuws donderdag/vrijdag.",
+ "alerts": [],
+ "summary": "Kerstavond: geen nieuwe uitslagen af te rekenen en geen picks. Geen enkele favoriet haalt ≥ 60% kans én value ≥ 0,97 (Arsenal in Palace 0,948, Liverpool in Hull 0,941, Union in Standard 0,926, Club Brugge 0,912, Genk 0,899), en er is geen vers nieuws (< 24 u) over basisspelers dat een correctie rechtvaardigt. De odds zijn nog die van 23/12 12u14; Unibet-promo's van vandaag kon ik niet bevestigen. Voor week 52 staan nog 0 eigen keuzes: in het weekend vult de engine enkel aan met favorieten die aan de drempels voldoen.",
  "portfolio": {
   "weeks": [
    {
