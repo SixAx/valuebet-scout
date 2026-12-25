@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T14:40:09Z",
+ "generated_at": "2026-12-25T06:42:31Z",
  "fetched_at": "2026-12-24T12:22:52Z",
- "research_date": "2026-12-24",
+ "research_date": "2026-12-25",
  "odds_remaining": "294",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -357,7 +357,7 @@
     "Brentford is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Brentford wint ongeveer 57%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,71; een eerlijke odds voor die kans is 1,77. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,3% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,10 terug als het lukt (winst €7,10). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nieuws: Squawka (23/12): Ipswich verloor 4 van de laatste 5 (0-4 Brighton, 0-3 Newcastle), mist Palacios en Furlong. Brentford (W-D-D-W-L) mist doelman Kelleher (geschorst), Wilson, Collins en Henry. Brentford 56,7%: onder de 60%-grens."
+    "Nieuws: Brentford 56,6%: onder de 60%-grens (zie notitie 24/12)."
    ]
   },
   {
@@ -432,7 +432,7 @@
     "Liverpool is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 62%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,54, terwijl een eerlijke odds voor die kans 1,61 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,40 terug als het lukt (winst €5,40). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nieuws: Squawka/Independent (22–23/12): Van Dijk (knie) nog niet terug op training, Araujo geschorst, Endo, Gravenberch en Ekitiké out. Hull mist o.a. Giles, Stroud, Iroegbunam, Morita; vorm Hull W-D-W-W-L. Liverpool D-W-L-D-W. Value 0,941 en onzekere verdediging: geen pick."
+    "Nieuws: The False 9 (25/12): Araujo geschorst, Van Dijk (knie) 25% kans, Gravenberch wellicht out, Bradley/Ekitiké/Endo out. Hull mist Coyle, McBurnie, Stroud, Targett, Iroegbunam, Matazo, Morita; Giles twijfel. Hull verloor 2-1 bij City na 5 ongeslagen. Value 0,94 en verzwakte verdediging: geen pick."
    ]
   },
   {
@@ -495,12 +495,19 @@
    "p_elo": null,
    "fair_odds": 1.73,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Squawka voorspelt 1-2 voor Chelsea (52% winkans) met beide ploegen scoren en meer dan 2,5 goals.",
+     "source": "Squawka",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
+    }
+   ],
    "why": [
     "Chelsea is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Chelsea wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,65, terwijl een eerlijke odds voor die kans 1,73 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,50 terug als het lukt (winst €6,50). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Squawka (23/12): Chelsea vorm L-W-W-D-L (2 nederlagen in 5), mist James, Hato, Anselmino, Emegha; Gittens twijfel. Coventry L-W-L-L-D, mist Awoniyi, Eccles, Wright. Chelsea 57,9% (< 60%): geen pick."
    ]
   },
   {
@@ -575,7 +582,7 @@
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 66%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,42, terwijl een eerlijke odds voor die kans 1,51 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,7% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,20 terug als het lukt (winst €4,20). In ongeveer 34% van de gevallen verlies je je inzet.",
-    "Nieuws: Squawka (23/12): Palace mist Riad, Ahanor, Q. Timber, Sarr, Mitchell en Doucouré; Benítez, Mateta en Canvot twijfelachtig. Arsenal mist enkel Saka. Vorm Palace (comp.) D-W-D-L-L, Arsenal W-W-D-D-D. Niets nieuws sinds gisteren; value 0,948 < 0,97: geen pick."
+    "Nieuws: DAZN (23/12): Mateta (hamstring) zeker out bij Palace, Strand Larsen (enkel) twijfelachtig maar positief; Palace mist verder o.a. Riad, Ahanor, Sarr, Mitchell. Arsenal mist enkel Saka. Nieuws > 24 u oud; value 0,94 < 0,97: geen pick."
    ]
   },
   {
@@ -650,7 +657,7 @@
     "Club Brugge is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Club Brugge wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,32, terwijl een eerlijke odds voor die kans 1,47 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 10,3% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,20 terug als het lukt (winst €3,20). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nieuws: Geen nieuw ploegnieuws gevonden. Club Brugge blijft 3 nederlagen in 5 (zie 23/12); value 0,912: geen pick."
+    "Nieuws: Lokaalnieuws (25/12): Ordóñez out (middenvoetsbeentje) bij Club; Nzita out bij Charleroi. Club verloor 4 op rij vóór 2-1 tegen Westerlo en 2-2 tegen Union: slechte vorm, value 0,90: geen pick."
    ]
   },
   {
@@ -718,7 +725,7 @@
     "Genk is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Genk wint ongeveer 69%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,30, terwijl een eerlijke odds voor die kans 1,45 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 10,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,00 terug als het lukt (winst €3,00). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nieuws: Genk 1,30 tegen 69%: value 0,90. Geen pick."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -786,7 +793,7 @@
     "Union Saint-Gilloise is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Union Saint-Gilloise wint ongeveer 62%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,45, terwijl een eerlijke odds voor die kans 1,61 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 10,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,50 terug als het lukt (winst €4,50). In ongeveer 38% van de gevallen verlies je je inzet.",
-    "Nieuws: Voetbalkrant (21/12): Standard mist Ayensa (hamstring, wellicht pas in 2027); Zeqiri (adductoren) en Casper Nielsen (voet) onzeker. Nieuws ouder dan 24 u en al in de markt; value 0,926: geen pick."
+    "Nieuws: L'Avenir (23/12): Standard mist Zeqiri, Ayensa en Fossey, Karamoko twijfelachtig. Al in de markt; value 0,90: geen pick."
    ]
   },
   {
@@ -1273,7 +1280,7 @@
  ],
  "promos": [],
  "alerts": [],
- "summary": "Kerstavond: geen nieuwe uitslagen af te rekenen en geen picks. Geen enkele favoriet haalt ≥ 60% kans én value ≥ 0,97 (Arsenal in Palace 0,948, Liverpool in Hull 0,941, Union in Standard 0,926, Club Brugge 0,912, Genk 0,899), en er is geen vers nieuws (< 24 u) over basisspelers dat een correctie rechtvaardigt. De odds zijn nog die van 23/12 12u14; Unibet-promo's van vandaag kon ik niet bevestigen. Voor week 52 staan nog 0 eigen keuzes: in het weekend vult de engine enkel aan met favorieten die aan de drempels voldoen.",
+ "summary": "Kerstdag: geen open bets af te rekenen en geen picks. De odds zijn nog die van 24/12 (de update van vanochtend staat er nog niet), en geen enkele favoriet haalt ≥ 60% kans én value ≥ 0,97 (Arsenal in Palace 0,94, Liverpool in Hull 0,94, Union in Standard 0,90, Club Brugge 0,90, Genk 0,90); het nieuws (Mateta out bij Palace, Van Dijk 25% fit, Ordóñez out bij Club) is ouder of al in de markt, dus geen correcties. Unibet-promo's van vandaag kon ik niet bevestigen; week 52 heeft nog 0 eigen keuzes, in het weekend vult de engine enkel aan met favorieten die aan de drempels voldoen.",
  "portfolio": {
   "weeks": [
    {
