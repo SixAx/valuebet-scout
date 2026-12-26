@@ -1,116 +1,26 @@
 {
- "date": "2026-12-25",
- "summary": "Kerstdag: geen open bets af te rekenen en geen picks. De odds zijn nog die van 24/12 (de update van vanochtend staat er nog niet), en geen enkele favoriet haalt ≥ 60% kans én value ≥ 0,97 (Arsenal in Palace 0,94, Liverpool in Hull 0,94, Union in Standard 0,90, Club Brugge 0,90, Genk 0,90); het nieuws (Mateta out bij Palace, Van Dijk 25% fit, Ordóñez out bij Club) is ouder of al in de markt, dus geen correcties. Unibet-promo's van vandaag kon ik niet bevestigen; week 52 heeft nog 0 eigen keuzes, in het weekend vult de engine enkel aan met favorieten die aan de drempels voldoen.",
- "adjustments": {},
- "match_notes": {
-  "66cb0f1b125af7ca4659af3183762b24": "DAZN (23/12): Mateta (hamstring) zeker out bij Palace, Strand Larsen (enkel) twijfelachtig maar positief; Palace mist verder o.a. Riad, Ahanor, Sarr, Mitchell. Arsenal mist enkel Saka. Nieuws > 24 u oud; value 0,94 < 0,97: geen pick.",
-  "680ffa7384c1137e4ff2049506e55af2": "The False 9 (25/12): Araujo geschorst, Van Dijk (knie) 25% kans, Gravenberch wellicht out, Bradley/Ekitiké/Endo out. Hull mist Coyle, McBurnie, Stroud, Targett, Iroegbunam, Matazo, Morita; Giles twijfel. Hull verloor 2-1 bij City na 5 ongeslagen. Value 0,94 en verzwakte verdediging: geen pick.",
-  "e5f81612089ea2b792405e98633bc293": "Lokaalnieuws (25/12): Ordóñez out (middenvoetsbeentje) bij Club; Nzita out bij Charleroi. Club verloor 4 op rij vóór 2-1 tegen Westerlo en 2-2 tegen Union: slechte vorm, value 0,90: geen pick.",
-  "569dbddc1d73b986d8446260d3da387e": "L'Avenir (23/12): Standard mist Zeqiri, Ayensa en Fossey, Karamoko twijfelachtig. Al in de markt; value 0,90: geen pick.",
-  "35e5fdddd98872b3c4efe4a58ce46563": "Squawka (23/12): Chelsea vorm L-W-W-D-L (2 nederlagen in 5), mist James, Hato, Anselmino, Emegha; Gittens twijfel. Coventry L-W-L-L-D, mist Awoniyi, Eccles, Wright. Chelsea 57,9% (< 60%): geen pick.",
-  "a9308d139486c3c9767c76add61aada4": "Brentford 56,6%: onder de 60%-grens (zie notitie 24/12)."
- },
- "community": {
-  "680ffa7384c1137e4ff2049506e55af2": [
-   {
-    "outcome": "away",
-    "note": "Squawka tipt Liverpool-zege (8/15) en voorspelt 1-2: Liverpool won 4 van 7 uitmatchen.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/en/news/previews/hull-vs-liverpool-predictions-betting-tips-26-12-26/"
-   }
+  "date": "2026-12-26",
+  "summary": "Boxing Day: geen open bets af te rekenen (de eerste aftrap is vandaag 13u30) en geen eigen picks. De odds in de app zijn nog die van gisteren 13u (de update van vandaag liep nog niet); enkel Liverpool in Hull (62%, value 0,97) en Fulham–Arsenal op 30/12 (60%, 0,98) halen de drempels, maar Liverpool mist Araújo (geschorst), Gravenberch, Bradley, Ekitiké en wellicht Van Dijk, en Opta geeft Liverpool maar 43%, dus die sla ik over; Fulham–Arsenal bekijk ik maandag met vers nieuws. Unibet België-promo's van vandaag kon ik niet bevestigen; week 52 heeft 0 eigen keuzes, de engine vult in het weekend enkel aan met favorieten die aan de drempels voldoen.",
+  "adjustments": {},
+  "match_notes": {
+    "680ffa7384c1137e4ff2049506e55af2": "LFC.com/The Analyst (23–25/12): Araújo geschorst (5e geel), Gravenberch (hiel), Bradley, Endo en Ekitiké out; Van Dijk (knie) twijfel, miste de laatste 4 wedstrijden; Szoboszlai mogelijk terug na ziekte. Hull mist McBurnie, Stroud, Targett, Morita, Iroegbunam, Matazo, Giles; Hull is 9e en verloor 2-1 bij City na 6 ongeslagen. Liverpool won 2-1 van Spurs maar verloor in december 3-0 bij Chelsea en van Porto. Opta: Liverpool 43%, gelijk 25%, Hull 32% (markt 62%). Meerdere basisspelers weg: geen pick.",
+    "66cb0f1b125af7ca4659af3183762b24": "Squawka (24/12): Palace mist o.a. Ahanor, Sarr, Mitchell, Doucouré; twijfel over Mateta en Benítez. Arsenal mist enkel Saka. Vorm Arsenal 2W 3D in 5 (o.a. 1-1 bij Spurs en Brentford), Palace 1W 2D 2L. Value 0,95 < 0,97: geen pick.",
+    "e5f81612089ea2b792405e98633bc293": "DH/Belga (24/12): Club (2e) moet winnen om Union (4 punten voor, ongeslagen) bij te houden; Ordóñez out (zie 25/12). Value 0,90: geen pick.",
+    "569dbddc1d73b986d8446260d3da387e": "DH/Belga (24/12): Union ongeslagen (12W 3D) maar won sinds augustus 2023 niet meer op Sclessin; Standard verloor 3 keer op rij (incl. beker) en mist twee spitsen, Karamoko twijfel. Value 0,90: geen pick.",
+    "dd26c58d8d16d61459d2f466db206ed5": "Arsenal (30/12) haalt 60% en value 0,98; nog te vroeg voor ploegnieuws, opnieuw bekijken op 28–29/12."
+  },
+  "community": {
+    "680ffa7384c1137e4ff2049506e55af2": [
+      {"outcome": "home", "note": "Sporting Life tipt Hull aan 5/1: Hull speelt diep en op de counter, wat past tegen het hoge pressing van een verzwakt Liverpool.", "source": "Sporting Life", "url": "https://www.sportinglife.com/football/news/hull-vs-liverpool-tips-boxing-day-predictions-best-bets-and-premier-league-preview/236196"}
+    ],
+    "66cb0f1b125af7ca4659af3183762b24": [
+      {"outcome": "away", "note": "Squawka voorspelt 1-2 voor Arsenal (±63% winkans) en ziet over 2,5 goals als bijkomende tip.", "source": "Squawka", "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"}
+    ]
+  },
+  "alerts": [
+    {"tag": "BLESSURE", "time": "07:40", "title": "Liverpool in Hull met een gehavende verdediging", "body": "Araújo geschorst, Gravenberch, Bradley en Ekitiké out, Van Dijk twijfelachtig. Opta geeft Liverpool slechts 43% tegenover ±62% in de markt; de favorietenbet op Liverpool (1,56) is dus riskanter dan de cijfers in de app tonen.", "url": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"}
   ],
-  "66cb0f1b125af7ca4659af3183762b24": [
-   {
-    "outcome": "away",
-    "note": "Squawka voorspelt 1-2 voor Arsenal (±63% winkans) met goals aan beide kanten.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
-   }
-  ],
-  "a9308d139486c3c9767c76add61aada4": [
-   {
-    "outcome": "away",
-    "note": "Squawka verwacht een krappe 1-2-zege van Brentford tegen een Ipswich in vrije val.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-brentford-26-12-26-premier-league/"
-   }
-  ],
-  "ea74062cacb8d0c5b9267b578f2c63db": [
-   {
-    "outcome": "away",
-    "note": "Squawka tipt een 2-1-zege van City: meer punten (31 tegen 25) en Haaland met 15 goals.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-manchester-city-26-12-26-premier-league/"
-   }
-  ],
-  "e5f81612089ea2b792405e98633bc293": [
-   {
-    "outcome": "home",
-    "note": "Voetbalwedden.eu kiest Club Brugge-zege en ziet ook beide ploegen scoren en meer dan 2,5 goals.",
-    "source": "voetbalwedden.eu",
-    "url": "https://voetbalwedden.eu/voorbeschouwingen/club-brugge-charleroi/"
-   }
-  ],
-  "35e5fdddd98872b3c4efe4a58ce46563": [
-   {
-    "outcome": "away",
-    "note": "Squawka voorspelt 1-2 voor Chelsea (52% winkans) met beide ploegen scoren en meer dan 2,5 goals.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
-   }
-  ]
- },
- "alerts": [],
- "results": {
-  "28bfbdee12aebdbb2d7447d3b355f1ef": {
-   "home": 3,
-   "away": 2
-  },
-  "2ed4587d76b92c0a250224bcc074fdc9": {
-   "home": 5,
-   "away": 1
-  },
-  "e659a79df5633ddadf312a6330fbc67b": {
-   "home": 4,
-   "away": 0
-  },
-  "9900b61fc793825ddc8148f9efeb34ea": {
-   "home": 1,
-   "away": 4
-  },
-  "cfd920b2d2ab74a4aca0d260556fd330": {
-   "home": 3,
-   "away": 0
-  },
-  "62a071dd8ec7c330800083b0cec9f74c": {
-   "home": 3,
-   "away": 2
-  },
-  "bfcd460f28a448ec83a6fc205ec7164d": {
-   "home": 0,
-   "away": 0
-  },
-  "f39ad3b2d7ee539f8c661ce41b931a29": {
-   "home": 0,
-   "away": 3
-  },
-  "f899fb2ee707e3a74b06585d50c49aab": {
-   "home": 1,
-   "away": 2
-  },
-  "31348cffd76312794d62f735906f8617": {
-   "home": 3,
-   "away": 4
-  },
-  "99bda48fd8bed04e7157ac15a1b50a9a": {
-   "home": 0,
-   "away": 2
-  },
-  "a93e4f2c350026246c0a25c01fc0ee76": {
-   "home": 3,
-   "away": 2
-  }
- },
- "picks": [],
- "urgent": false
+  "results": {},
+  "picks": [],
+  "urgent": false
 }
