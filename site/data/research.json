@@ -1,24 +1,48 @@
 {
   "date": "2026-12-26",
-  "summary": "Boxing Day: geen open bets af te rekenen (de eerste aftrap is vandaag 13u30) en geen eigen picks. De odds in de app zijn nog die van gisteren 13u (de update van vandaag liep nog niet); enkel Liverpool in Hull (62%, value 0,97) en Fulham–Arsenal op 30/12 (60%, 0,98) halen de drempels, maar Liverpool mist Araújo (geschorst), Gravenberch, Bradley, Ekitiké en wellicht Van Dijk, en Opta geeft Liverpool maar 43%, dus die sla ik over; Fulham–Arsenal bekijk ik maandag met vers nieuws. Unibet België-promo's van vandaag kon ik niet bevestigen; week 52 heeft 0 eigen keuzes, de engine vult in het weekend enkel aan met favorieten die aan de drempels voldoen.",
+  "summary": "Boxing Day: geen open bets af te rekenen (de eerste aftrap is vandaag 13u30) en geen eigen picks. De odds in de app zijn nog die van gisteren 13u (de update van vandaag liep nog niet); enkel Liverpool in Hull (62%, value 0,97) en Fulham–Arsenal op 30/12 (60%, 0,98) halen de drempels, maar Liverpool mist Araújo (geschorst), Gravenberch, Bradley, Ekitiké en wellicht Van Dijk, en Opta geeft Liverpool maar 43%, dus die sla ik over; Fulham–Arsenal bekijk ik maandag met vers nieuws. Unibet België-promo's van vandaag kon ik niet bevestigen; week 52 heeft 0 eigen keuzes, de engine vult in het weekend enkel aan met favorieten die aan de drempels voldoen. Weekendronde (10u50): geen nieuw opstellingsnieuws voor Liverpool (Van Dijk blijft twijfel), Brentford mist doelman Kelleher in Ipswich; de odds in de app dateren nog van gisteren, dus een odds-achterstand kon ik niet vaststellen. Geen nieuwe picks.",
   "adjustments": {},
   "match_notes": {
-    "680ffa7384c1137e4ff2049506e55af2": "LFC.com/The Analyst (23–25/12): Araújo geschorst (5e geel), Gravenberch (hiel), Bradley, Endo en Ekitiké out; Van Dijk (knie) twijfel, miste de laatste 4 wedstrijden; Szoboszlai mogelijk terug na ziekte. Hull mist McBurnie, Stroud, Targett, Morita, Iroegbunam, Matazo, Giles; Hull is 9e en verloor 2-1 bij City na 6 ongeslagen. Liverpool won 2-1 van Spurs maar verloor in december 3-0 bij Chelsea en van Porto. Opta: Liverpool 43%, gelijk 25%, Hull 32% (markt 62%). Meerdere basisspelers weg: geen pick.",
+    "680ffa7384c1137e4ff2049506e55af2": "LFC.com/The Analyst (23–25/12): Araújo geschorst (5e geel), Gravenberch (hiel), Bradley, Endo en Ekitiké out; Van Dijk (knie) twijfel, miste de laatste 4 wedstrijden; Szoboszlai mogelijk terug na ziekte. Hull mist McBurnie, Stroud, Targett, Morita, Iroegbunam, Matazo, Giles; Hull is 9e en verloor 2-1 bij City na 6 ongeslagen. Liverpool won 2-1 van Spurs maar verloor in december 3-0 bij Chelsea en van Porto. Opta: Liverpool 43%, gelijk 25%, Hull 32% (markt 62%). Meerdere basisspelers weg: geen pick. Weekendronde 10u50: geen nieuwer nieuws gevonden dan 23/12; officiële opstelling pas ±1u voor aftrap. Van Dijk blijft grote twijfel.",
     "66cb0f1b125af7ca4659af3183762b24": "Squawka (24/12): Palace mist o.a. Ahanor, Sarr, Mitchell, Doucouré; twijfel over Mateta en Benítez. Arsenal mist enkel Saka. Vorm Arsenal 2W 3D in 5 (o.a. 1-1 bij Spurs en Brentford), Palace 1W 2D 2L. Value 0,95 < 0,97: geen pick.",
     "e5f81612089ea2b792405e98633bc293": "DH/Belga (24/12): Club (2e) moet winnen om Union (4 punten voor, ongeslagen) bij te houden; Ordóñez out (zie 25/12). Value 0,90: geen pick.",
-    "569dbddc1d73b986d8446260d3da387e": "DH/Belga (24/12): Union ongeslagen (12W 3D) maar won sinds augustus 2023 niet meer op Sclessin; Standard verloor 3 keer op rij (incl. beker) en mist twee spitsen, Karamoko twijfel. Value 0,90: geen pick.",
-    "dd26c58d8d16d61459d2f466db206ed5": "Arsenal (30/12) haalt 60% en value 0,98; nog te vroeg voor ploegnieuws, opnieuw bekijken op 28–29/12."
+    "569dbddc1d73b986d8446260d3da387e": "DH/Belga (24/12): Union ongeslagen (12W 3D) maar won sinds augustus 2023 niet meer op Sclessin; Standard verloor 3 keer op rij (incl. beker) en mist twee spitsen, Karamoko twijfel. Value 0,90: geen pick. Sports Mole (25/12): vorm Union DWDWW, Standard LLLWW; hun model geeft Union 55% (markt 62%).",
+    "dd26c58d8d16d61459d2f466db206ed5": "Arsenal (30/12) haalt 60% en value 0,98; nog te vroeg voor ploegnieuws, opnieuw bekijken op 28–29/12.",
+    "a9308d139486c3c9767c76add61aada4": "Brentfordfc.com/Sports Mole (25–26/12): Brentford zonder geschorste doelman Kelleher (Valdimarsson keept) en zonder Collins, Hickey, Henry, Wilson, Schuster; vorm WDDWL. Ipswich ontsloeg O'Neil op 20/12 en heeft geen vaste coach, 10 PL-wedstrijden zonder zege (laatste 4 verloren), Palacios en Furlong out, Davis en Philogene twijfel (ziek). Kans 57% < 60%: geen pick."
   },
   "community": {
     "680ffa7384c1137e4ff2049506e55af2": [
-      {"outcome": "home", "note": "Sporting Life tipt Hull aan 5/1: Hull speelt diep en op de counter, wat past tegen het hoge pressing van een verzwakt Liverpool.", "source": "Sporting Life", "url": "https://www.sportinglife.com/football/news/hull-vs-liverpool-tips-boxing-day-predictions-best-bets-and-premier-league-preview/236196"}
+      {
+        "outcome": "home",
+        "note": "Sporting Life tipt Hull aan 5/1: Hull speelt diep en op de counter, wat past tegen het hoge pressing van een verzwakt Liverpool.",
+        "source": "Sporting Life",
+        "url": "https://www.sportinglife.com/football/news/hull-vs-liverpool-tips-boxing-day-predictions-best-bets-and-premier-league-preview/236196"
+      }
     ],
     "66cb0f1b125af7ca4659af3183762b24": [
-      {"outcome": "away", "note": "Squawka voorspelt 1-2 voor Arsenal (±63% winkans) en ziet over 2,5 goals als bijkomende tip.", "source": "Squawka", "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"}
+      {
+        "outcome": "away",
+        "note": "Squawka voorspelt 1-2 voor Arsenal (±63% winkans) en ziet over 2,5 goals als bijkomende tip.",
+        "source": "Squawka",
+        "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
+      }
     ]
   },
   "alerts": [
-    {"tag": "BLESSURE", "time": "07:40", "title": "Liverpool in Hull met een gehavende verdediging", "body": "Araújo geschorst, Gravenberch, Bradley en Ekitiké out, Van Dijk twijfelachtig. Opta geeft Liverpool slechts 43% tegenover ±62% in de markt; de favorietenbet op Liverpool (1,56) is dus riskanter dan de cijfers in de app tonen.", "url": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"}
+    {
+      "tag": "BLESSURE",
+      "time": "07:40",
+      "title": "Liverpool in Hull met een gehavende verdediging",
+      "body": "Araújo geschorst, Gravenberch, Bradley en Ekitiké out, Van Dijk twijfelachtig. Opta geeft Liverpool slechts 43% tegenover ±62% in de markt; de favorietenbet op Liverpool (1,56) is dus riskanter dan de cijfers in de app tonen.",
+      "url": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+    },
+    {
+      "tag": "SCHORSING",
+      "time": "10:50",
+      "title": "Brentford in Ipswich zonder doelman Kelleher",
+      "body": "Kelleher is geschorst (rood tegen Newcastle), Valdimarsson keept; ook Collins, Hickey, Henry en Wilson ontbreken. Ipswich speelt zonder vaste coach en won 10 PL-matchen niet. Brentford (1,72, 57%) haalt de 60%-drempel niet: geen pick, enkel ter info.",
+      "url": "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026"
+    }
   ],
   "results": {},
   "picks": [],
