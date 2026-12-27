@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:37:25Z",
+ "generated_at": "2026-12-27T09:51:01Z",
  "fetched_at": "2026-12-26T11:38:23Z",
  "research_date": "2026-12-27",
  "odds_remaining": "287",
@@ -357,7 +357,7 @@
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 68%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,40, terwijl een eerlijke odds voor die kans 1,47 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,00 terug als het lukt (winst €4,00). In ongeveer 32% van de gevallen verlies je je inzet.",
-    "Nieuws: Little Big Red Dot (24/12): Palace mist Mateta (hamstring) en Chilwell (kuit), Strand Larsen twijfel maar wellicht inzetbaar; Arsenal heeft enkel Saka nog niet terug (traint nog niet mee). Vorm: Arsenal 11 competitiematchen ongeslagen (7W 4D) maar de laatste 3 uitmatchen gelijk; Palace 3 ongeslagen onder Thomas Frank, wel 5 van 7 thuismatchen verloren en meeste tegengoals. Value 0,95 < 0,97: geen pick."
+    "Nieuws: Little Big Red Dot (24/12): Palace mist Mateta (hamstring) en Chilwell (kuit), Strand Larsen twijfel maar wellicht inzetbaar; Arsenal heeft enkel Saka nog niet terug (traint nog niet mee). Vorm: Arsenal 11 competitiematchen ongeslagen (7W 4D) maar de laatste 3 uitmatchen gelijk; Palace 3 ongeslagen onder Thomas Frank, wel 5 van 7 thuismatchen verloren en meeste tegengoals. Value 0,95 < 0,97: geen pick. Update (VAVEL 26/12): Saka nog niet beschikbaar voor Palace, wellicht wel voor Fulham (30/12)."
    ]
   },
   {
@@ -779,7 +779,7 @@
     "Genk is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Genk wint ongeveer 69%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,33, terwijl een eerlijke odds voor die kans 1,45 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,30 terug als het lukt (winst €3,30). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nieuws: Livetipsportal (26/12): Genk 6e, 3W 1D 1L in de laatste vijf, thuis 5 op 7 gewonnen; Lommel zonder zege in vijf (3D 2L) maar verloor maar één van zeven uitmatchen. Geen blessurenieuws gevonden. Value 0,92: geen pick."
+    "Nieuws: Livetipsportal (26/12): Genk 6e, 3W 1D 1L in de laatste vijf, thuis 5 op 7 gewonnen; Lommel zonder zege in vijf (3D 2L) maar verloor maar één van zeven uitmatchen. Geen blessurenieuws gevonden. Value 0,92: geen pick. Update (Pan Africa Football 26/12): spits Durosinmi heeft last aan de hamstring na de 3-2-zege in Charleroi en traint individueel; coach Simons wil hem zonder risico in de selectie, maar niet volledig fit."
    ]
   },
   {
@@ -1168,9 +1168,30 @@
    "title": "Palace zonder Mateta tegen Arsenal",
    "body": "Topschutter Mateta (hamstring) en Chilwell ontbreken bij Palace; Arsenal mist enkel Saka. Nieuws van 24/12, dus wellicht al in de odds (1,40, value 0,95): geen pick.",
    "url": "https://littlebigreddot.com/crystal-palace-v-arsenal-leaders-visit-selhurst-park-with-saka-close-and-mateta-ruled-out/"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:50",
+   "title": "Genk-spits Durosinmi twijfelachtig tegen Lommel",
+   "body": "Durosinmi heeft hamstringlast en trainde individueel; coach Simons zegt dat hij niet volledig fit is. Raakt Genk-winst (1,33, value 0,92), geen eigen pick. Nieuws van gisteren, odds in de app nog van gisteren.",
+   "url": "https://panafricafootball.com/article/durosinmi-lommel-derby"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:50",
+   "title": "Man United met drie grote twijfels tegen Forest",
+   "body": "De Ligt, Lisandro Martínez en Mbeumo krijgen een test vlak voor de aftrap (17u30); Sesko, Yoro, Baleba en Ugarte zijn out. United-winst (2,08, 46%) is geen keuze; opstelling afwachten.",
+   "url": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
+  },
+  {
+   "tag": "SCHORSING",
+   "time": "10:50",
+   "title": "STVV zonder coach De Roeck in Anderlecht",
+   "body": "De Roeck is geschorst, kapitein Musliu twijfel na een rode kaart; Anderlecht mist Bentayeb, Camara en Hey. Anderlecht-winst 1,72 (51%): onder 60%, geen pick.",
+   "url": "https://www.mightytips.com/football-predictions/anderlecht-vs-sint-truiden-prediction-27-12-2026/"
   }
  ],
- "summary": "Uitslagen van Boxing Day verwerkt: Hull–Liverpool 1-1, Ipswich–Brentford 0-0, Club Brugge–Charleroi 2-2 (drie favorieten die niet wonnen), Standard–Union 0-3, Aston Villa–Leeds 2-0 en Everton–Sunderland 0-2. Geen eigen picks vandaag: geen enkele wedstrijd van vandaag haalt 60% winkans én value ≥ 0,97 (Arsenal in Palace 0,95, Genk 0,92, Chelsea in Coventry 57%), en Fulham–Arsenal (30/12, value 0,98) bekijk ik pas na de match van vandaag met vers blessurenieuws. De odds in de app dateren nog van gisteren 12u38; Unibet België-promo's van vandaag kon ik niet bevestigen. Week 52 sluit zo af zonder eigen keuzes.",
+ "summary": "Uitslagen van Boxing Day verwerkt: Hull–Liverpool 1-1, Ipswich–Brentford 0-0, Club Brugge–Charleroi 2-2 (drie favorieten die niet wonnen), Standard–Union 0-3, Aston Villa–Leeds 2-0 en Everton–Sunderland 0-2. Geen eigen picks vandaag: geen enkele wedstrijd van vandaag haalt 60% winkans én value ≥ 0,97 (Arsenal in Palace 0,95, Genk 0,92, Chelsea in Coventry 57%), en Fulham–Arsenal (30/12, value 0,98) bekijk ik pas na de match van vandaag met vers blessurenieuws. De odds in de app dateren nog van gisteren 12u38; Unibet België-promo's van vandaag kon ik niet bevestigen. Week 52 sluit zo af zonder eigen keuzes. Weekendronde (10:50): geen officiële opstellingen gevonden, wel Durosinmi twijfel bij Genk, drie grote twijfels bij Man United en een geschorste STVV-coach; niets dat een eigen pick rechtvaardigt, dus geen nieuwe keuzes.",
  "portfolio": {
   "weeks": [
    {
