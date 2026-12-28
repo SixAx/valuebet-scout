@@ -145,31 +145,30 @@ dat een favoriet nog sterker maakt.
 
 ## Kalibratie
 
-Laatst bijgewerkt: 2026-12-21 (W44–W51, 54 afgeronde eigen bets, 393 gevolgde bets). Wordt elke maandag bijgewerkt (stap 8d).
+Laatst bijgewerkt: 2026-12-28 (W44–W52, 54 afgeronde eigen bets, 402 gevolgde bets). Wordt elke maandag bijgewerkt (stap 8d).
 
 **Cijfers**
-- Weekresultaat: −€19,9 / −€12,0 / −€15,0 / −€0,6 / −69% / −€4,6 / +€32,5 (W44, W45, W47, W48, W49, W50, W51;
-  W51: 8 op 8 raak, +40,6%, allemaal automatisch aangevulde favorieten). Eigen keuzes: 3 op 13 raak, −63% (te weinig,
-  n < 20). Automatisch aangevulde favorieten: 30 op 41, +5,5%.
-- Favorieten < 1,80 met value ≥ −3%: +6,4% (n=61). Value −3 tot −6%: −11,9% (n=123). Value < −6%: −7,3% (n=70).
-  Gemiddelde over alle favorieten < 1,80: ±−6%. Verschil ≥ −3% tegenover −3..−6%: 18 procentpunt, n ≥ 60 in beide.
-- Thuisfavorieten −7,9% (n=176), uitfavorieten −2,4% (n=78): verschil 5,5 procentpunt (onder 6, regel 4 vervalt
-  als aparte regel; zie regel 1).
+- Weekresultaat: −€19,9 / −€12,0 / −€15,0 / −€0,6 / −69% / −€4,6 / +€32,5 / geen bets (W44, W45, W47, W48, W49, W50,
+  W51, W52; W52: geen enkele bet haalde de drempels). Eigen keuzes: 3 op 13 raak, −63% (te weinig, n < 20).
+  Automatisch aangevulde favorieten: 30 op 41, +5,5%.
+- Favorieten < 1,80 met value ≥ −3%: +3,1% (n=63). Value −3 tot −6%: −11,9% (n=123). Value < −6%: −6,8% (n=74).
+  Gemiddelde over alle favorieten < 1,80: ±−6,8%. Verschil ≥ −3% tegenover −3..−6%: 15 procentpunt, n ≥ 60 in beide.
+- Thuisfavorieten −8,2% (n=178), uitfavorieten −3,7% (n=82): verschil 4,5 procentpunt (onder 8, geen aparte regel).
 - Per competitie (alle favorieten): LaLiga +7,9% (n=32), Bundesliga +7,3% (n=29), Champions League −2,1% (n=27),
-  Serie A −5,1% (n=32), Jupiler Pro League −5,2% (n=21), Premier League −7,4% (n=28), Eredivisie −12,2% (n=24),
-  Europa League −28,0% (n=29). Te volgen (n < 20): Ligue 1 −12% (n=16), Primeira Liga −13% (n=16).
+  Serie A −5,1% (n=32), Jupiler Pro League −7,0% (n=23), Eredivisie −12,2% (n=24), Premier League −13,6% (n=30),
+  Europa League −28,0% (n=29). Te volgen (n < 20): Primeira Liga −8,3% (n=18), Ligue 1 −11,9% (n=16).
 
 **Regels die nu gelden**
-1. Value telt: kies een favoriet alleen met eigen kans × odds ≥ 0,97 (value ≥ −3%), thuis of uit. Nieuw (21/12): de
-   vroegere uitzondering 0,94–0,97 vervalt, want die groep (value −3 tot −6%) haalt −11,9% over 123 bets, 18 punt
-   onder de groep ≥ −3%. De engine vult in het weekend enkel nog aan met ≥ 60% kans en value ≥ −4%.
+1. Value telt: kies een favoriet alleen met eigen kans × odds ≥ 0,97 (value ≥ −3%), thuis of uit. De groep value
+   −3 tot −6% haalt −11,9% over 123 bets, 15 punt onder de groep ≥ −3% (+3,1%, n=63). De engine vult in het weekend
+   enkel nog aan met ≥ 60% kans en value ≥ −4%.
 2. Geen eigen keuzes buiten de favorieten, behalve de ene risicobet van €5 met vers nieuws (stap 8).
 3. Inzet volgt de sterkte: €15–30 alleen bij value ≥ −2% en een schoon onderzoek (vorm oké, geen afwezige
    basisspelers bij de favoriet); anders €5–10.
-4. Bij gelijke value gaat een uitfavoriet voor (thuis −7,9% tegen uit −2,4%; verschil 5,5 punt, te volgen). De
-   aparte thuisregel van 7/12 is opgegaan in regel 1.
-5. Geen eigen keuzes (enkel of in een combi) op Europa League-favorieten: n=29, −28%, ±22 punt onder het gemiddelde
+4. Bij gelijke value gaat een uitfavoriet voor (thuis −8,2% tegen uit −3,7%; verschil 4,5 punt, te volgen).
+5. Geen eigen keuzes (enkel of in een combi) op Europa League-favorieten: n=29, −28%, ±21 punt onder het gemiddelde
    (sinds 14/12).
-6. Te volgen, nog geen regel: Eredivisie-favorieten (n=24, −12,2%, 6 punt onder het gemiddelde: onder de grens van 8),
-   de eigen keuzes in het algemeen (n=13), en LaLiga/Bundesliga als sterkste competities (+8% en +7%; geen reden om
-   drempels te verlagen).
+6. Te volgen, nog geen regel: Premier League-favorieten (n=30, −13,6%, 6,8 punt onder het gemiddelde: net onder de
+   grens van 8; nieuw op 28/12), Eredivisie-favorieten (n=24, −12,2%, 5,4 punt onder het gemiddelde), de eigen
+   keuzes in het algemeen (n=13), en LaLiga/Bundesliga als sterkste competities (+8% en +7%; geen reden om drempels
+   te verlagen).
