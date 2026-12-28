@@ -9623,13 +9623,15 @@
    "ev": 0.0422,
    "score": 5.9,
    "tipped_at": "2026-12-21T12:54:45Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 3.589,
-   "clv": -0.011
+   "clv": -0.011,
+   "result": "2-0",
+   "settled_at": "2026-12-28T06:39:16Z"
   },
   {
    "key": "35e5fdddd98872b3c4efe4a58ce46563|away",
@@ -9644,13 +9646,15 @@
    "ev": -0.0064,
    "score": 4.5,
    "tipped_at": "2026-12-21T12:54:45Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.725,
-   "clv": 0.0029
+   "clv": 0.0029,
+   "result": "1-3",
+   "settled_at": "2026-12-28T06:39:16Z"
   },
   {
    "key": "a9308d139486c3c9767c76add61aada4|away",
@@ -9688,13 +9692,15 @@
    "ev": -0.0536,
    "score": 3.6,
    "tipped_at": "2026-12-21T12:54:45Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.456,
-   "clv": -0.004
+   "clv": -0.004,
+   "result": "1-1",
+   "settled_at": "2026-12-28T06:39:16Z"
   },
   {
    "key": "e5f81612089ea2b792405e98633bc293|home",
@@ -9732,13 +9738,15 @@
    "ev": -0.1021,
    "score": 3.1,
    "tipped_at": "2026-12-22T12:37:42Z",
-   "status": "open",
+   "status": "lost",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.432,
-   "clv": -0.0923
+   "clv": -0.0923,
+   "result": "0-1",
+   "settled_at": "2026-12-28T06:39:16Z"
   },
   {
    "key": "569dbddc1d73b986d8446260d3da387e|away",
@@ -9776,13 +9784,15 @@
    "ev": -0.119,
    "score": 2.4,
    "tipped_at": "2026-12-21T12:54:45Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.72,
-   "clv": -0.0696
+   "clv": -0.0696,
+   "result": "3-0",
+   "settled_at": "2026-12-28T06:39:16Z"
   },
   {
    "key": "7064340b123ba9c9621fc6e531258efa|away",
@@ -9969,13 +9979,15 @@
    "ev": 0.0459,
    "score": 6.2,
    "tipped_at": "2026-12-27T11:44:47Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.258,
-   "clv": 0.0461
+   "clv": 0.0461,
+   "result": "1-3",
+   "settled_at": "2026-12-28T06:39:16Z"
   },
   {
    "key": "abc1f8407d11fdad443f46c5e26ae3ed|away",
@@ -10259,6 +10271,7 @@
   "2026-W48": "Week 48 eindigde op 7 van 10 raak: €100 ingezet, €99,40 terug, −€0,60. Slechts één keuze was echt van mij (Union tegen Lech, 2-2, −€10); de andere negen vulde de engine aan met favorieten, en daarvan wonnen er zeven (Leeds, Inter, Frosinone, Mainz, Athletic, Roma en Barça). De twee nederlagen kwamen zondag: Brighton verloor 0-1 van Newcastle na een vroege strafschop en Hoffenheim ging met tien man (rood na 20') met 0-4 onderuit tegen Augsburg. Serie A (3 op 3) en LaLiga (2 op 2) deden het weer goed; de verliezen zaten bij favorieten met odds rond 1,40–1,70 in evenwichtigere duels. Het blijft zo dat de Unibet-odds op favorieten meestal 2–5% onder de marktprijs liggen; deze week kies ik daarom opnieuw alleen bets waar eigen kans × odds minstens rond 1 ligt of waar vers nieuws de kans duidelijk verhoogt, en neem ik liever geen pick dan een opvuller.",
   "2026-W49": "Week 49 was zwak: van de drie afgeronde keuzes won er één (Milan 1-0 tegen Parma, +€2,40), Bournemouth verloor thuis 0-2 van Hull en Real Madrid speelde 1-1 in Bilbao: €30 ingezet, −€17,60, met Roma–Sporting (€10) nog open. De engine vulde in het weekend niets aan, omdat geen favoriet 60% én value ≥ −4% haalde; daardoor bleef het bij 4 bets en €40, wat ik verkies boven opvulling. Wat niet werkte: Bournemouth was een thuisfavoriet onder de gewone drempel (0,963) die ik via de uitzondering toch nam, en dat soort bets blijft over alle data verlieslatend. Kalibratie: thuisfavorieten staan op −9,2% (n=129) tegenover −0,8% voor uitfavorieten (n=64), dus nieuwe regel 4: voor thuisfavorieten geldt de uitzondering 0,94–0,97 niet meer. Deze week kies ik enkel favorieten met value ≥ −3% en een schoon onderzoek, met voorkeur voor uitfavorieten en CL/Bundesliga, en blijf ik weg van Europa League-favorieten tenzij alles klopt.",
   "2026-W50": "Week 50 telde maar 2 bets: Leverkusen tegen Besiktas (eigen keuze, €10 aan 1,54) won 4-0, en de automatisch aangevulde Atlético–Valencia (€10 aan 1,33) eindigde 2-2. Resultaat: €20 ingezet, €15,40 terug, −€4,60 (−23%). Strengheid werkte in de zin dat ik veel krap geprijsde favorieten liet liggen, maar de ene automatische aanvulling (value −3,9%, en Atlético zonder Julián Álvarez, Sorloth en Lookman) was precies het soort bet dat ik zelf had afgewezen. Na zes weken staan de eigen keuzes op 3 op 13 en de automatische favorieten op 22 op 33 (−3%): favorieten met value ≥ −3% blijven de enige groep in de plus (+2,8%, n=54). Nieuwe regel na de kalibratie: geen eigen keuzes meer op Europa League-favorieten (n=29, −28%). Deze week kies ik pas donderdag en vrijdag, met vers opstellingsnieuws, en enkel favorieten met value ≥ 0,97.",
-  "2026-W51": "Week 51 was de beste tot nu toe: 8 van 8 raak, €80 ingezet, €112,50 terug, +€32,50 (+41%). Ik koos zelf niets; alle acht bets vulde de engine aan met favorieten aan odds 1,22–1,60 (Premier League 3, LaLiga 3, Bundesliga 2), en ook de krappe zeges (Arsenal 3-2 United, Rayo 3-2 Málaga, Augsburg 3-2 Paderborn) vielen deze keer de goede kant op. Eerlijk: dat is voor een groot deel geluk, want verwacht was ±69% raak en de value lag rond −3 tot −4%. Over alle weken blijven de automatisch aangevulde favorieten licht positief (+5,5% over 41) en mijn eigen keuzes zwak (3 op 13). Kalibratie: de uitzondering voor favorieten met value tussen 0,94 en 0,97 vervalt, omdat die groep −11,9% haalt over 123 bets; de aparte thuisregel gaat daarin op (verschil thuis/uit nog 5,5 punt). Deze week (kerst en Boxing Day) kies ik enkel favorieten met value ≥ 0,97 en een schoon onderzoek."
+  "2026-W51": "Week 51 was de beste tot nu toe: 8 van 8 raak, €80 ingezet, €112,50 terug, +€32,50 (+41%). Ik koos zelf niets; alle acht bets vulde de engine aan met favorieten aan odds 1,22–1,60 (Premier League 3, LaLiga 3, Bundesliga 2), en ook de krappe zeges (Arsenal 3-2 United, Rayo 3-2 Málaga, Augsburg 3-2 Paderborn) vielen deze keer de goede kant op. Eerlijk: dat is voor een groot deel geluk, want verwacht was ±69% raak en de value lag rond −3 tot −4%. Over alle weken blijven de automatisch aangevulde favorieten licht positief (+5,5% over 41) en mijn eigen keuzes zwak (3 op 13). Kalibratie: de uitzondering voor favorieten met value tussen 0,94 en 0,97 vervalt, omdat die groep −11,9% haalt over 123 bets; de aparte thuisregel gaat daarin op (verschil thuis/uit nog 5,5 punt). Deze week (kerst en Boxing Day) kies ik enkel favorieten met value ≥ 0,97 en een schoon onderzoek.",
+  "2026-W52": "Week 52 (21–27 december) sloot af zonder één bet: ik koos zelf niets, omdat geen enkele wedstrijd tegelijk 60% winkans en value ≥ 0,97 haalde, en ook de automatische aanvulling vond in het kerstweekend geen favoriet die aan de drempels voldeed. Dat bleek achteraf geen slechte keuze: van de gevolgde favorieten van het weekend wonnen Liverpool (in Hull), Club Brugge, Genk en Arsenal (in Palace) niet, enkel Chelsea en Gent wel. Over de hele periode blijft het beeld hetzelfde: favorieten met value ≥ −3% halen +3,1% (n=63), die met value −3 tot −6% −11,9% (n=123), en mijn eigen keuzes blijven met 3 op 13 te zwak. Deze week (W53) blijf ik streng: enkel favorieten met ≥ 60% en value ≥ 0,97 en een schoon onderzoek; Barcelona in Espanyol is voorlopig de enige kandidaat. Kalibratie: geen regelwijziging; Premier League-favorieten zakken naar −13,6% (n=30), 7 punt onder het gemiddelde, en staan nu bij 'te volgen'."
  }
 }

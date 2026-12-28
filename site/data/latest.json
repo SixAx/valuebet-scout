@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T14:15:25Z",
+ "generated_at": "2026-12-28T06:39:16Z",
  "fetched_at": "2026-12-27T11:44:47Z",
- "research_date": "2026-12-27",
+ "research_date": "2026-12-28",
  "odds_remaining": "281",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -78,7 +78,7 @@
     "Barcelona is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 79%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,24; een eerlijke odds voor die kans is 1,26. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,40 terug als het lukt (winst €2,40). In ongeveer 21% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: FotMob (28/12): vorm Barcelona WWWWW (3-0 Real Sociedad, 3-0 Zaragoza, 6-0 Málaga, 2-1 City, 4-1 Celta); Espanyol WDDDW en volgens El1900 (28/12) acht matchen ongeslagen. Barça: Gerard Martín geschorst, De Jong (kuit) en Christensen onzeker (begin januari), Bardghji out; Joan García brak zijn neus (20/12), Flick hoopt dat hij met masker speelt, anders Livaković. Espanyol mist Expósito, Moscardo en Calatrava. Value 0,98 maar meerdere twijfels bij de favoriet in een derby: nog geen pick, opnieuw bekijken als de status van De Jong en García bekend is (training hervat 29/12)."
    ]
   },
   {
@@ -350,7 +350,7 @@
     "Chelsea is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Chelsea wint ongeveer 57%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,73; een eerlijke odds voor die kans is 1,75. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,2% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,30 terug als het lukt (winst €7,30). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Chelsea won gisteren 1-3 in Coventry (Fox Sports, hattrick João Pedro). Sports Mole (21/12): Colwill en Neto staan op vier gele kaarten. Kans 57% < 60%: geen pick."
    ]
   },
   {
@@ -549,12 +549,25 @@
    "p_elo": null,
    "fair_odds": 1.75,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Tip: zege City (1-2), omdat City veel meer scoort (34 tegen 18) en Everton 14e staat en sukkelt.",
+     "source": "The Football Faithful",
+     "url": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
+    },
+    {
+     "outcome": "away",
+     "note": "Voorspelling 0-2 voor City: Everton is 'far from their best' na drie nederlagen in vier.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+    }
+   ],
    "why": [
     "Manchester City is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 57%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,72; een eerlijke odds voor die kans is 1,75. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 1,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €17,20 terug als het lukt (winst €7,20). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Sports Mole (27/12): vorm Everton DLWLL, City LDWWW. Everton mist Nørgaard (achilles) en Grealish (huurling, mag niet spelen), Garner terug van schorsing. City mist enkel Kovačić; Donnarumma mogelijk gepasseerd voor Rulli. Kans 57% < 60%: geen pick."
    ]
   },
   {
@@ -622,7 +635,7 @@
     "Arsenal is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,51; een eerlijke odds voor die kans is 1,57. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,10 terug als het lukt (winst €5,10). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nieuws: Arsenal (30/12) haalt 60% en value 0,98. Fulham verloor gisteren 0-4 thuis tegen Brighton. Arsenal speelt vandaag eerst in Palace: opnieuw bekijken op 28–29/12 met het nieuws na die match."
+    "Nieuws: Footballdream (23/12): Fulham 17e, vorm LDDLL, zonder Bobb, King en Sessegnon, Larsson twijfel; Robinson en Charles terug na schorsing. Arsenal leider, vorm DDDWW, enkel Saka twijfel. Arsenal speelde gisteren 1-1 in Palace (derde uitgelijkspel op rij). Value 0,96 < 0,97: geen pick."
    ]
   },
   {
@@ -821,19 +834,12 @@
    "p_elo": null,
    "fair_odds": 1.46,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "away",
-     "note": "Squawka voorspelt 1-2 voor Arsenal en ziet over 2,5 goals als bijkomende tip.",
-     "source": "Squawka",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
-    }
-   ],
+   "community": [],
    "why": [
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 69%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,38, terwijl een eerlijke odds voor die kans 1,46 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,80 terug als het lukt (winst €3,80). In ongeveer 31% van de gevallen verlies je je inzet.",
-    "Nieuws: Little Big Red Dot (24/12): Palace mist Mateta (hamstring) en Chilwell (kuit), Strand Larsen twijfel maar wellicht inzetbaar; Arsenal heeft enkel Saka nog niet terug (traint nog niet mee). Vorm: Arsenal 11 competitiematchen ongeslagen (7W 4D) maar de laatste 3 uitmatchen gelijk; Palace 3 ongeslagen onder Thomas Frank, wel 5 van 7 thuismatchen verloren en meeste tegengoals. Value 0,95 < 0,97: geen pick. Update (VAVEL 26/12): Saka nog niet beschikbaar voor Palace, wellicht wel voor Fulham (30/12)."
+    "Nieuws: Uitslag 27/12: Crystal Palace 1-1 Arsenal, Havertz 71', Disasi 80' (theScore)."
    ]
   },
   {
@@ -1100,19 +1106,12 @@
    "p_elo": null,
    "fair_odds": 1.72,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "away",
-     "note": "Football365 tipt een zege van Chelsea nu Palmer en João Pedro terug zijn, o.a. Chelsea wint en beide ploegen scoren.",
-     "source": "Football365",
-     "url": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points"
-    }
-   ],
+   "community": [],
    "why": [
     "Chelsea is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Chelsea wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,62, terwijl een eerlijke odds voor die kans 1,72 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 6,1% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,20 terug als het lukt (winst €6,20). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nieuws: Football365 (26/12): Chelsea zonder geschorste Colwill en zonder James, Hato, Anselmino en Emegha; Palmer en João Pedro terug na ziekte/blessure. Coventry mist Awoniyi en Eccles, Rudoni twijfel. Chelsea speelde recent 3-3 bij City en verloor 0-2 thuis tegen Villa; Coventry verloor 0-6 thuis tegen Villa. Kans 57% < 60%: geen pick."
+    "Nieuws: Uitslag 27/12: Coventry 1-3 Chelsea (Fox Sports)."
    ]
   },
   {
@@ -1243,19 +1242,12 @@
    "p_elo": null,
    "fair_odds": 1.43,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "home",
-     "note": "Livetipsportal kiest Genk-winst (thuis 5 op 7 gewonnen, Lommel zonder zege in vijf).",
-     "source": "Livetipsportal",
-     "url": "https://www.livetipsportal.com/nl/sport-wedtips/krc-genk-vs-lommel-sk-eerste-klasse-12152239/"
-    }
-   ],
+   "community": [],
    "why": [
     "Genk is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Genk wint ongeveer 70%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,30, terwijl een eerlijke odds voor die kans 1,43 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 9,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €13,00 terug als het lukt (winst €3,00). In ongeveer 30% van de gevallen verlies je je inzet.",
-    "Nieuws: Livetipsportal (26/12): Genk 6e, 3W 1D 1L in de laatste vijf, thuis 5 op 7 gewonnen; Lommel zonder zege in vijf (3D 2L) maar verloor maar één van zeven uitmatchen. Geen blessurenieuws gevonden. Value 0,92: geen pick. Update (Pan Africa Football 26/12): spits Durosinmi heeft last aan de hamstring na de 3-2-zege in Charleroi en traint individueel; coach Simons wil hem zonder risico in de selectie, maar niet volledig fit."
+    "Nieuws: Uitslag 27/12: Genk 0-1 Lommel na een strafschop en drie afgekeurde Genk-goals (Sporza, Voetbalkrant)."
    ]
   },
   {
@@ -1391,7 +1383,7 @@
     "Braga is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Braga wint ongeveer 57%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,57, terwijl een eerlijke odds voor die kans 1,74 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 10,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 43% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: MediaPronos (27/12): vorm Marítimo D W L L L, Braga W W L L W; Braga mist Lagerbielke, Barišić, Wind en Tomás Marqués. Kans 57%, value 0,90: geen pick."
    ]
   },
   {
@@ -1459,7 +1451,7 @@
     "Gent is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Gent wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,51, terwijl een eerlijke odds voor die kans 1,72 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 12,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,10 terug als het lukt (winst €5,10). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nieuws: Sports Mole (26/12): vorm Gent LWDWL (laatst 3-2 verlies in Westerlo), Antwerp WDLLD. Twee nederlagen in vijf bij de favoriet en value 0,94: geen pick."
+    "Nieuws: Uitslag 27/12: Gent 3-0 Antwerp, Antwerp met tien na rood voor Mejia (Sporza)."
    ]
   },
   {
@@ -1523,7 +1515,7 @@
     "Dit is een risicobet. De kans dat Coventry City wint is volgens 22 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 19%: zo'n 1 op 5 keer.",
     "Unibet betaalt wel 5,50, terwijl een eerlijke odds 5,26 zou zijn. Daardoor is de x-factor +4,6%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €55,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Football365 (26/12): Chelsea zonder geschorste Colwill en zonder James, Hato, Anselmino en Emegha; Palmer en João Pedro terug na ziekte/blessure. Coventry mist Awoniyi en Eccles, Rudoni twijfel. Chelsea speelde recent 3-3 bij City en verloor 0-2 thuis tegen Villa; Coventry verloor 0-6 thuis tegen Villa. Kans 57% < 60%: geen pick."
+    "Nieuws: Uitslag 27/12: Coventry 1-3 Chelsea (Fox Sports)."
    ]
   },
   {
@@ -2065,42 +2057,14 @@
  "promos": [],
  "alerts": [
   {
-   "tag": "NIEUWS",
-   "time": "07:45",
-   "title": "Boxing Day: drie favorieten blijven steken",
-   "body": "Liverpool (1-1 in Hull), Brentford (0-0 in Ipswich) en Club Brugge (2-2 tegen Charleroi) wonnen niet; Union won wel 0-3 op Sclessin. Geen van deze bets was een eigen keuze.",
-   "url": "https://www.footballwebpages.co.uk/premier-league/20261226"
-  },
-  {
    "tag": "BLESSURE",
-   "time": "07:45",
-   "title": "Palace zonder Mateta tegen Arsenal",
-   "body": "Topschutter Mateta (hamstring) en Chilwell ontbreken bij Palace; Arsenal mist enkel Saka. Nieuws van 24/12, dus wellicht al in de odds (1,40, value 0,95): geen pick.",
-   "url": "https://littlebigreddot.com/crystal-palace-v-arsenal-leaders-visit-selhurst-park-with-saka-close-and-mateta-ruled-out/"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "10:50",
-   "title": "Genk-spits Durosinmi twijfelachtig tegen Lommel",
-   "body": "Durosinmi heeft hamstringlast en trainde individueel; coach Simons zegt dat hij niet volledig fit is. Raakt Genk-winst (1,33, value 0,92), geen eigen pick. Nieuws van gisteren, odds in de app nog van gisteren.",
-   "url": "https://panafricafootball.com/article/durosinmi-lommel-derby"
-  },
-  {
-   "tag": "BLESSURE",
-   "time": "10:50",
-   "title": "Man United met drie grote twijfels tegen Forest",
-   "body": "De Ligt, Lisandro Martínez en Mbeumo krijgen een test vlak voor de aftrap (17u30); Sesko, Yoro, Baleba en Ugarte zijn out. United-winst (2,08, 46%) is geen keuze; opstelling afwachten.",
-   "url": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-  },
-  {
-   "tag": "SCHORSING",
-   "time": "10:50",
-   "title": "STVV zonder coach De Roeck in Anderlecht",
-   "body": "De Roeck is geschorst, kapitein Musliu twijfel na een rode kaart; Anderlecht mist Bentayeb, Camara en Hey. Anderlecht-winst 1,72 (51%): onder 60%, geen pick.",
-   "url": "https://www.mightytips.com/football-predictions/anderlecht-vs-sint-truiden-prediction-27-12-2026/"
+   "time": "07:55",
+   "title": "Barça: doelman en De Jong onzeker voor derby",
+   "body": "Joan García (gebroken neus) en Frenkie de Jong (kuit) zijn twijfelachtig voor Espanyol–Barcelona (2/1), Gerard Martín is geschorst. Espanyol is acht matchen ongeslagen. Raakt de bet Barcelona @1,24.",
+   "url": "https://www.fotmob.com/matches/espanyol-vs-barcelona/2fzuy6"
   }
  ],
- "summary": "Uitslagen van Boxing Day verwerkt: Hull–Liverpool 1-1, Ipswich–Brentford 0-0, Club Brugge–Charleroi 2-2 (drie favorieten die niet wonnen), Standard–Union 0-3, Aston Villa–Leeds 2-0 en Everton–Sunderland 0-2. Geen eigen picks vandaag: geen enkele wedstrijd van vandaag haalt 60% winkans én value ≥ 0,97 (Arsenal in Palace 0,95, Genk 0,92, Chelsea in Coventry 57%), en Fulham–Arsenal (30/12, value 0,98) bekijk ik pas na de match van vandaag met vers blessurenieuws. De odds in de app dateren nog van gisteren 12u38; Unibet België-promo's van vandaag kon ik niet bevestigen. Week 52 sluit zo af zonder eigen keuzes. Weekendronde (10:50): geen officiële opstellingen gevonden, wel Durosinmi twijfel bij Genk, drie grote twijfels bij Man United en een geschorste STVV-coach; niets dat een eigen pick rechtvaardigt, dus geen nieuwe keuzes.",
+ "summary": "Uitslagen van zondag verwerkt: Chelsea won 1-3 in Coventry (hattrick João Pedro), Palace–Arsenal 1-1, Man United–Forest 2-0, Gent–Antwerp 3-0 en Genk verloor thuis 0-1 van Lommel. Geen eigen picks vandaag: van alle wedstrijden deze week haalt enkel Barcelona in Espanyol (2/1) zowel 60% kans als value ≥ 0,97, maar bij Barça zijn De Jong, Christensen en doelman Joan García (gebroken neus) nog onzeker en is Gerard Martín geschorst; dat bekijk ik opnieuw tegen vrijdag. De odds in de app dateren nog van gisteren 12u44 (de update van vandaag liep nog niet) en Unibet België-promo's van vandaag kon ik niet bevestigen.",
  "portfolio": {
   "weeks": [
    {
@@ -2453,13 +2417,13 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 402,
+  "n": 408,
   "rows": [
    {
     "label": "0–30%",
-    "n": 122,
-    "pred": 0.2233,
-    "hit": 0.2623
+    "n": 124,
+    "pred": 0.2236,
+    "hit": 0.2581
    },
    {
     "label": "30–45%",
@@ -2475,15 +2439,15 @@
    },
    {
     "label": "55–65%",
-    "n": 141,
-    "pred": 0.5911,
-    "hit": 0.5957
+    "n": 143,
+    "pred": 0.5907,
+    "hit": 0.6014
    },
    {
     "label": "65–75%",
-    "n": 80,
-    "pred": 0.6941,
-    "hit": 0.675
+    "n": 82,
+    "pred": 0.6936,
+    "hit": 0.6585
    },
    {
     "label": "75–85%",
@@ -2492,10 +2456,10 @@
     "hit": 0.75
    }
   ],
-  "clv": -0.0144,
-  "pred_avg": 0.5084,
-  "hit_avg": 0.5075,
-  "brier": 0.2127
+  "clv": -0.0145,
+  "pred_avg": 0.5081,
+  "hit_avg": 0.5049,
+  "brier": 0.213
  },
  "settings": {
   "min_value": 0.03,
