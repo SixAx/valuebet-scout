@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T17:31:27Z",
+ "generated_at": "2026-12-29T06:37:56Z",
  "fetched_at": "2026-12-28T14:09:04Z",
- "research_date": "2026-12-28",
+ "research_date": "2026-12-29",
  "odds_remaining": "276",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -146,7 +146,7 @@
     "Liverpool is de favoriet. Volgens 19 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 76%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,29; een eerlijke odds voor die kans is 1,32. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,6% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,90 terug als het lukt (winst €2,90). In ongeveer 24% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Footballdream (26/12): Liverpool mist Gravenberch (voet), Ekitiké (achilles), Bradley (knie), Endo en Jaroš; Van Dijk (knie) en Leoni twijfel; Araujo terug na schorsing. Coventry mist Wright, Awoniyi, Eccles en Woolfenden, Rudoni twijfel. Vorm Liverpool DWLDW, Coventry LWLLD. Value 0,97 maar meerdere basisspelers weg bij de favoriet, en eerst nog Villa uit op 30/12: geen pick."
    ]
   },
   {
@@ -694,16 +694,16 @@
     },
     {
      "outcome": "away",
-     "note": "Voorspelling 0-2 voor City: Everton is 'far from their best' na drie nederlagen in vier.",
-     "source": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+     "note": "Tip: zege City, want City staat 2e met 34 punten en won 3 van de laatste 5, Everton (14e) verloor er 3.",
+     "source": "ToffeeWeb",
+     "url": "https://www.toffeeweb.com/everton-v-manchester-city-betting-tips-premier-league-29-12-2026/"
     }
    ],
    "why": [
     "Manchester City is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 59%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,64; een eerlijke odds voor die kans is 1,71. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €16,40 terug als het lukt (winst €6,40). In ongeveer 41% van de gevallen verlies je je inzet.",
-    "Nieuws: Sports Mole (27/12): vorm Everton DLWLL, City LDWWW. Everton mist Nørgaard (achilles) en Grealish (huurling, mag niet spelen), Garner terug van schorsing. City mist enkel Kovačić; Donnarumma mogelijk gepasseerd voor Rulli. Kans 57% < 60%: geen pick."
+    "Nieuws: Sports Mole (bijgewerkt 28/12): vorm Everton (alle comp.) LDLWLL, drie competitienederlagen op rij en zeven zonder zege; City (alle comp.) DLDWWW, drie competitiezeges op rij. Everton mist Nørgaard en Grealish (huurling), Garner terug. City mist enkel Kovačić; Rulli mogelijk in doel i.p.v. Donnarumma. Kans 59% < 60%: geen pick."
    ]
   },
   {
@@ -1378,12 +1378,19 @@
    "p_elo": null,
    "fair_odds": 1.8,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Voorspelling 2-1 voor Benfica: 12 thuiszeges op rij tegen een Sporting dat het lastig heeft tegen de grote drie.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
+    }
+   ],
    "why": [
     "Benfica is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Benfica wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,67, terwijl een eerlijke odds voor die kans 1,80 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,2% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,70 terug als het lukt (winst €6,70). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Sports Mole (27/12): Benfica zes zeges op rij in alle competities en 12 thuiszeges op rij; Rafa Silva en Jhon Durán twijfel, Barreiro terug. Sporting 5 zeges en 1 nederlaag in de laatste zes competitiematchen, Maxi Araújo terug na schorsing. Kans 56% < 60%: geen pick."
    ]
   },
   {
@@ -1519,7 +1526,7 @@
     "Braga is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Braga wint ongeveer 59%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,55, terwijl een eerlijke odds voor die kans 1,70 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 9,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,50 terug als het lukt (winst €5,50). In ongeveer 41% van de gevallen verlies je je inzet.",
-    "Nieuws: MediaPronos (27/12): vorm Marítimo D W L L L, Braga W W L L W; Braga mist Lagerbielke, Barišić, Wind en Tomás Marqués. Kans 57%, value 0,90: geen pick."
+    "Nieuws: Uitslag 28/12: Marítimo 0-2 Braga, Gabriel Silva 53' en 58' (Sofascore)."
    ]
   },
   {
@@ -2258,13 +2265,20 @@
  "alerts": [
   {
    "tag": "BLESSURE",
+   "time": "07:50",
+   "title": "Liverpool met lange ziekenboeg naar Villa en Coventry",
+   "body": "Gravenberch, Ekitiké, Bradley en Endo zijn out, Van Dijk is twijfelachtig (Footballdream, 26/12). Raakt Liverpool–Coventry @1,29 (2/1) en Villa–Liverpool (30/12).",
+   "url": "https://www.footballdream.in/blog/liverpool-vs-coventry-city-gw19-premier-league-2026-27"
+  },
+  {
+   "tag": "BLESSURE",
    "time": "07:55",
    "title": "Barça: doelman en De Jong onzeker voor derby",
    "body": "Joan García (gebroken neus) en Frenkie de Jong (kuit) zijn twijfelachtig voor Espanyol–Barcelona (2/1), Gerard Martín is geschorst. Espanyol is acht matchen ongeslagen. Raakt de bet Barcelona @1,24.",
    "url": "https://www.fotmob.com/matches/espanyol-vs-barcelona/2fzuy6"
   }
  ],
- "summary": "Uitslagen van zondag verwerkt: Chelsea won 1-3 in Coventry (hattrick João Pedro), Palace–Arsenal 1-1, Man United–Forest 2-0, Gent–Antwerp 3-0 en Genk verloor thuis 0-1 van Lommel. Geen eigen picks vandaag: van alle wedstrijden deze week haalt enkel Barcelona in Espanyol (2/1) zowel 60% kans als value ≥ 0,97, maar bij Barça zijn De Jong, Christensen en doelman Joan García (gebroken neus) nog onzeker en is Gerard Martín geschorst; dat bekijk ik opnieuw tegen vrijdag. De odds in de app dateren nog van gisteren 12u44 (de update van vandaag liep nog niet) en Unibet België-promo's van vandaag kon ik niet bevestigen.",
+ "summary": "Braga won zondag 0-2 op Marítimo (twee keer Gabriel Silva, Sofascore). Geen eigen picks vandaag: Barcelona in Espanyol zakte naar value 0,97 net onder de drempel (1,21 × 80%), en Liverpool–Coventry haalt wel 0,97 maar Liverpool mist Gravenberch, Ekitiké, Bradley en Endo en Van Dijk is twijfelachtig. De odds in de app dateren nog van gisteren 15u09 (de update van vandaag liep nog niet) en Unibet België-promo's van vandaag kon ik niet bevestigen.",
  "portfolio": {
   "weeks": [
    {
@@ -2617,7 +2631,7 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 408,
+  "n": 409,
   "rows": [
    {
     "label": "0–30%",
@@ -2639,9 +2653,9 @@
    },
    {
     "label": "55–65%",
-    "n": 143,
+    "n": 144,
     "pred": 0.5907,
-    "hit": 0.6014
+    "hit": 0.6042
    },
    {
     "label": "65–75%",
@@ -2656,10 +2670,10 @@
     "hit": 0.75
    }
   ],
-  "clv": -0.0145,
-  "pred_avg": 0.5081,
-  "hit_avg": 0.5049,
-  "brier": 0.213
+  "clv": -0.0147,
+  "pred_avg": 0.5084,
+  "hit_avg": 0.5061,
+  "brier": 0.2129
  },
  "settings": {
   "min_value": 0.03,
