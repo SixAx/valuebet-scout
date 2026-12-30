@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T15:38:22Z",
+ "generated_at": "2026-12-30T06:37:59Z",
  "fetched_at": "2026-12-29T13:28:35Z",
- "research_date": "2026-12-29",
+ "research_date": "2026-12-30",
  "odds_remaining": "271",
  "errors": [
   "Fout bij http://api.clubelo.com/Fixtures: <urlopen error timed out>"
@@ -78,7 +78,7 @@
     "Barcelona is de favoriet. Volgens 18 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 81%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,21; een eerlijke odds voor die kans is 1,24. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,4% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,10 terug als het lukt (winst €2,10). In ongeveer 19% van de gevallen verlies je je inzet.",
-    "Nieuws: FotMob (28/12): vorm Barcelona WWWWW (3-0 Real Sociedad, 3-0 Zaragoza, 6-0 Málaga, 2-1 City, 4-1 Celta); Espanyol WDDDW en volgens El1900 (28/12) acht matchen ongeslagen. Barça: Gerard Martín geschorst, De Jong (kuit) en Christensen onzeker (begin januari), Bardghji out; Joan García brak zijn neus (20/12), Flick hoopt dat hij met masker speelt, anders Livaković. Espanyol mist Expósito, Moscardo en Calatrava. Value 0,98 maar meerdere twijfels bij de favoriet in een derby: nog geen pick, opnieuw bekijken als de status van De Jong en García bekend is (training hervat 29/12)."
+    "Nieuws: World Soccer Talk (29/12): Joan García trainde dinsdag met masker, nog onduidelijk of hij zaterdag mag spelen; De Jong en Christensen trainden niet mee (blessure). Gerard Martín geschorst. Vorm Barça WWWWW, Espanyol WDDDW en acht matchen ongeslagen (FotMob/El1900, 28/12). Value 0,98 maar meerdere twijfels bij de favoriet in een derby: geen pick tot er duidelijkheid is."
    ]
   },
   {
@@ -214,7 +214,7 @@
     "Liverpool is de favoriet. Volgens 20 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 76%: zo'n 8 op 10 keer.",
     "Unibet betaalt 1,28; een eerlijke odds voor die kans is 1,32. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,2% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €12,80 terug als het lukt (winst €2,80). In ongeveer 24% van de gevallen verlies je je inzet.",
-    "Nieuws: Footballdream (26/12): Liverpool mist Gravenberch (voet), Ekitiké (achilles), Bradley (knie), Endo en Jaroš; Van Dijk (knie) en Leoni twijfel; Araujo terug na schorsing. Coventry mist Wright, Awoniyi, Eccles en Woolfenden, Rudoni twijfel. Vorm Liverpool DWLDW, Coventry LWLLD. Value 0,97 maar meerdere basisspelers weg bij de favoriet, en eerst nog Villa uit op 30/12: geen pick."
+    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
    ]
   },
   {
@@ -549,12 +549,19 @@
    "p_elo": null,
    "fair_odds": 1.56,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Voorspelling 0-2 voor Arsenal: Fulham zit defensief in de problemen en Arsenal is bijna volledig.",
+     "source": "Sports Mole",
+     "url": "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
+    }
+   ],
    "why": [
     "Arsenal is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Arsenal wint ongeveer 64%: zo'n 6 op 10 keer.",
     "Unibet betaalt 1,50; een eerlijke odds voor die kans is 1,56. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €15,00 terug als het lukt (winst €5,00). In ongeveer 36% van de gevallen verlies je je inzet.",
-    "Nieuws: Footballdream (23/12): Fulham 17e, vorm LDDLL, zonder Bobb, King en Sessegnon, Larsson twijfel; Robinson en Charles terug na schorsing. Arsenal leider, vorm DDDWW, enkel Saka twijfel. Arsenal speelde gisteren 1-1 in Palace (derde uitgelijkspel op rij). Value 0,96 < 0,97: geen pick."
+    "Nieuws: Sports Mole (29/12): Fulham drie competitienederlagen op rij zonder goal (0-4 Brighton, 0-3 Leeds, 0-2 Brentford), zonder Sessegnon, Bobb, King en Lecomte; Robinson en Charles terug. Arsenal (D W W D D) mist Mosquera en Kepa, Saka (dij) kleine kans; vier uitgelijkspelen op rij. Value 0,96 < 0,97: geen pick."
    ]
   },
   {
@@ -889,12 +896,19 @@
    "p_elo": null,
    "fair_odds": 1.65,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "home",
+     "note": "Voorspelling 2-0 voor United: Sunderland won sinds 2014 niet meer op Old Trafford en mist veel spelers.",
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+    }
+   ],
    "why": [
     "Manchester United is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester United wint ongeveer 61%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,57, terwijl een eerlijke odds voor die kans 1,65 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 4,9% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €15,70 terug als het lukt (winst €5,70). In ongeveer 39% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Sports Mole (29/12): United zonder Ugarte, Šeško, Baleba, Yoro en De Ligt; Cunha, Dorgu en Lisandro Martínez twijfel. Competitievorm United L W L L W (2 nederlagen in de laatste 5). Sunderland mist Angulo (geschorst), Xhaka, Brobbey, Meunier, Talbi en Browne. Value 0,95 en twee nederlagen in vijf: geen pick."
    ]
   },
   {
@@ -1025,12 +1039,19 @@
    "p_elo": null,
    "fair_odds": 1.69,
    "kelly": 0.0,
-   "community": [],
+   "community": [
+    {
+     "outcome": "away",
+     "note": "Voorspelling 1-2 voor Chelsea: Ipswich scoort amper, Palmer, Rogers en Pedro Neto moeten het verschil maken.",
+     "source": "Sports Mole",
+     "url": "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+    }
+   ],
    "why": [
     "Chelsea is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Chelsea wint ongeveer 59%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,61, terwijl een eerlijke odds voor die kans 1,69 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,10 terug als het lukt (winst €6,10). In ongeveer 41% van de gevallen verlies je je inzet.",
-    "Nieuws: Chelsea won gisteren 1-3 in Coventry (Fox Sports, hattrick João Pedro). Sports Mole (21/12): Colwill en Neto staan op vier gele kaarten. Kans 57% < 60%: geen pick."
+    "Nieuws: Sports Mole: Ipswich 11 matchen zonder zege en scoorde niet in vier van de laatste vijf; Emersonn out. Chelsea mist James, Hato, Anselmino en Emegha, João Pedro (knie) late test, Colwill terug na schorsing. Kans 59% < 60%: geen pick."
    ]
   },
   {
@@ -1433,25 +1454,12 @@
    "p_elo": null,
    "fair_odds": 1.72,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "away",
-     "note": "Tip: zege City (1-2), omdat City veel meer scoort (34 tegen 18) en Everton 14e staat en sukkelt.",
-     "source": "The Football Faithful",
-     "url": "https://thefootballfaithful.com/everton-vs-manchester-city-prediction-odds-29-12-2026/"
-    },
-    {
-     "outcome": "away",
-     "note": "Tip: zege City, want City staat 2e met 34 punten en won 3 van de laatste 5, Everton (14e) verloor er 3.",
-     "source": "ToffeeWeb",
-     "url": "https://www.toffeeweb.com/everton-v-manchester-city-betting-tips-premier-league-29-12-2026/"
-    }
-   ],
+   "community": [],
    "why": [
     "Manchester City is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Manchester City wint ongeveer 58%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,60, terwijl een eerlijke odds voor die kans 1,72 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,00 terug als het lukt (winst €6,00). In ongeveer 42% van de gevallen verlies je je inzet.",
-    "Nieuws: Sports Mole (bijgewerkt 28/12): vorm Everton (alle comp.) LDLWLL, drie competitienederlagen op rij en zeven zonder zege; City (alle comp.) DLDWWW, drie competitiezeges op rij. Everton mist Nørgaard en Grealish (huurling), Garner terug. City mist enkel Kovačić; Rulli mogelijk in doel i.p.v. Donnarumma. Kans 59% < 60%: geen pick."
+    "Nieuws: Uitslag 29/12: Everton 0-0 Manchester City, Rulli in doel bij City (Sky Sports, ESPN)."
    ]
   },
   {
@@ -1582,19 +1590,12 @@
    "p_elo": null,
    "fair_odds": 1.78,
    "kelly": 0.0,
-   "community": [
-    {
-     "outcome": "home",
-     "note": "Voorspelling 2-1 voor Benfica: 12 thuiszeges op rij tegen een Sporting dat het lastig heeft tegen de grote drie.",
-     "source": "Sports Mole",
-     "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
-    }
-   ],
+   "community": [],
    "why": [
     "Benfica is de favoriet. Volgens 16 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Benfica wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,63, terwijl een eerlijke odds voor die kans 1,78 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 8,4% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,30 terug als het lukt (winst €6,30). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nieuws: Sports Mole (27/12): Benfica zes zeges op rij in alle competities en 12 thuiszeges op rij; Rafa Silva en Jhon Durán twijfel, Barreiro terug. Sporting 5 zeges en 1 nederlaag in de laatste zes competitiematchen, Maxi Araújo terug na schorsing. Kans 56% < 60%: geen pick."
+    "Nieuws: Uitslag 29/12: Benfica 3-1 Sporting, Zalazar 5' (0-1), Pavlidis 25', Prestianni 34', Lukébakio 90+1' (beIN Sports)."
    ]
   },
   {
@@ -1726,7 +1727,7 @@
     "Dit is een risicobet. De kans dat Everton wint is volgens 22 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 19%: zo'n 1 op 5 keer.",
     "Unibet betaalt wel 5,60, terwijl een eerlijke odds 5,24 zou zijn. Daardoor is de x-factor +6,9%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €56,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Sports Mole (bijgewerkt 28/12): vorm Everton (alle comp.) LDLWLL, drie competitienederlagen op rij en zeven zonder zege; City (alle comp.) DLDWWW, drie competitiezeges op rij. Everton mist Nørgaard en Grealish (huurling), Garner terug. City mist enkel Kovačić; Rulli mogelijk in doel i.p.v. Donnarumma. Kans 59% < 60%: geen pick."
+    "Nieuws: Uitslag 29/12: Everton 0-0 Manchester City, Rulli in doel bij City (Sky Sports, ESPN)."
    ]
   },
   {
@@ -1854,7 +1855,7 @@
     "Dit is een risicobet. De kans dat Ipswich Town wint is volgens 22 bookmakers (waaronder Pinnacle, de scherpste) maar ongeveer 19%: zo'n 1 op 5 keer.",
     "Unibet betaalt wel 5,50, terwijl een eerlijke odds 5,28 zou zijn. Daardoor is de x-factor +4,2%: wie zulke bets vaak speelt, wint op lange termijn gemiddeld zoveel bovenop zijn inzet terug.",
     "Je verliest de meeste van deze bets. Met €10 krijg je €55,00 terug als het lukt. Speel ze alleen met een klein bedrag en als reeks, nooit om verlies goed te maken.",
-    "Nieuws: Chelsea won gisteren 1-3 in Coventry (Fox Sports, hattrick João Pedro). Sports Mole (21/12): Colwill en Neto staan op vier gele kaarten. Kans 57% < 60%: geen pick."
+    "Nieuws: Sports Mole: Ipswich 11 matchen zonder zege en scoorde niet in vier van de laatste vijf; Emersonn out. Chelsea mist James, Hato, Anselmino en Emegha, João Pedro (knie) late test, Colwill terug na schorsing. Kans 59% < 60%: geen pick."
    ]
   },
   {
@@ -2333,20 +2334,20 @@
  "alerts": [
   {
    "tag": "BLESSURE",
-   "time": "07:50",
-   "title": "Liverpool met lange ziekenboeg naar Villa en Coventry",
-   "body": "Gravenberch, Ekitiké, Bradley en Endo zijn out, Van Dijk is twijfelachtig (Footballdream, 26/12). Raakt Liverpool–Coventry @1,29 (2/1) en Villa–Liverpool (30/12).",
-   "url": "https://www.footballdream.in/blog/liverpool-vs-coventry-city-gw19-premier-league-2026-27"
+   "time": "07:55",
+   "title": "Barça: De Jong en Christensen niet op training, García nog onzeker",
+   "body": "De Jong en Christensen trainden dinsdag niet mee, Joan García trainde met masker maar is nog niet vrijgegeven; Gerard Martín is geschorst (World Soccer Talk, 29/12). Raakt Espanyol–Barcelona @1,21 (2/1).",
+   "url": "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-29-2026/"
   },
   {
    "tag": "BLESSURE",
-   "time": "07:55",
-   "title": "Barça: doelman en De Jong onzeker voor derby",
-   "body": "Joan García (gebroken neus) en Frenkie de Jong (kuit) zijn twijfelachtig voor Espanyol–Barcelona (2/1), Gerard Martín is geschorst. Espanyol is acht matchen ongeslagen. Raakt de bet Barcelona @1,24.",
-   "url": "https://www.fotmob.com/matches/espanyol-vs-barcelona/2fzuy6"
+   "time": "07:57",
+   "title": "United met lange ziekenboeg tegen Sunderland",
+   "body": "Ugarte, Šeško, Baleba, Yoro en De Ligt zijn out, Cunha, Dorgu en Lisandro Martínez twijfel (Sports Mole). Sunderland mist dan weer zes spelers, onder wie Xhaka. Raakt Manchester United–Sunderland @1,57 vanavond.",
+   "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
   }
  ],
- "summary": "Braga won zondag 0-2 op Marítimo (twee keer Gabriel Silva, Sofascore). Geen eigen picks vandaag: Barcelona in Espanyol zakte naar value 0,97 net onder de drempel (1,21 × 80%), en Liverpool–Coventry haalt wel 0,97 maar Liverpool mist Gravenberch, Ekitiké, Bradley en Endo en Van Dijk is twijfelachtig. De odds in de app dateren nog van gisteren 15u09 (de update van vandaag liep nog niet) en Unibet België-promo's van vandaag kon ik niet bevestigen.",
+ "summary": "Uitslagen gisteren: Everton–Manchester City 0-0 (Rulli hield City overeind maar City won niet) en Benfica–Sporting 3-1 (Pavlidis, Prestianni, Lukébakio na 0-1 van Zalazar). Geen eigen picks vandaag: enkel Barcelona in Espanyol haalt value ≥ 0,97, maar Gerard Martín is geschorst, De Jong en Christensen trainden dinsdag niet mee en Joan García (gebroken neus) is nog onzeker; de andere favorieten (Arsenal in Fulham 0,96, United–Sunderland 0,95) blijven onder de drempel. De odds in de app dateren nog van gisteren 14u28 en Unibet België-promo's van vandaag kon ik niet bevestigen.",
  "portfolio": {
   "weeks": [
    {
@@ -2699,13 +2700,13 @@
   "budget": 100.0
  },
  "calibration": {
-  "n": 409,
+  "n": 412,
   "rows": [
    {
     "label": "0–30%",
-    "n": 124,
-    "pred": 0.2236,
-    "hit": 0.2581
+    "n": 125,
+    "pred": 0.2233,
+    "hit": 0.256
    },
    {
     "label": "30–45%",
@@ -2721,9 +2722,9 @@
    },
    {
     "label": "55–65%",
-    "n": 144,
-    "pred": 0.5907,
-    "hit": 0.6042
+    "n": 146,
+    "pred": 0.5903,
+    "hit": 0.6027
    },
    {
     "label": "65–75%",
@@ -2739,9 +2740,9 @@
    }
   ],
   "clv": -0.0147,
-  "pred_avg": 0.5084,
-  "hit_avg": 0.5061,
-  "brier": 0.2129
+  "pred_avg": 0.5078,
+  "hit_avg": 0.5049,
+  "brier": 0.2127
  },
  "settings": {
   "min_value": 0.03,
