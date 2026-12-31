@@ -9899,13 +9899,15 @@
    "ev": -0.0159,
    "score": 4.3,
    "tipped_at": "2026-12-24T12:22:52Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.594,
-   "clv": 0.0289
+   "clv": 0.0289,
+   "result": "1-2",
+   "settled_at": "2026-12-31T06:38:11Z"
   },
   {
    "key": "f75d58e41afc77de7f5e1fbf892a579d|home",
@@ -9920,13 +9922,15 @@
    "ev": -0.021,
    "score": 4.2,
    "tipped_at": "2026-12-24T12:22:52Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.632,
-   "clv": 0.0292
+   "clv": 0.0292,
+   "result": "2-0",
+   "settled_at": "2026-12-31T06:38:11Z"
   },
   {
    "key": "9c2249676e25040a6e28e430b8067ed3|away",
@@ -9941,13 +9945,15 @@
    "ev": -0.0304,
    "score": 3.9,
    "tipped_at": "2026-12-24T12:22:52Z",
-   "status": "open",
+   "status": "won",
    "tracked": true,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.754,
-   "clv": -0.0137
+   "clv": -0.0137,
+   "result": "0-4",
+   "settled_at": "2026-12-31T06:38:11Z"
   },
   {
    "key": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|draw",
@@ -10035,7 +10041,16 @@
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.224,
-   "clv": 0.0128
+   "clv": 0.0128,
+   "pick_odds": 1.2,
+   "pick_p": 0.8168,
+   "pick_ev": -0.0198,
+   "claude_pick": true,
+   "pick_week": "2026-W53",
+   "pick_stake": 10,
+   "pick_at": "2026-12-31T06:38:11Z",
+   "pick_reason": "Barcelona won zijn laatste vijf competitiematchen met ruime cijfers, en Lamine Yamal, Pedri en Eric García zijn terug. Value 0,98 haalt de drempel van 0,97, en LaLiga-favorieten zijn onze sterkste groep (+7,9%). De Jong en Christensen zijn out, Martín is geschorst en het is een derby, dus de inzet blijft klein (€10).",
+   "pick_auto": false
   },
   {
    "key": "463e4b62d1ce56e5db8c960ad4543782|away",
@@ -10344,13 +10359,15 @@
    "ev": 0.0306,
    "score": 5.1,
    "tipped_at": "2026-12-28T14:09:04Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.999,
-   "clv": -0.0415
+   "clv": -0.0415,
+   "result": "2-0",
+   "settled_at": "2026-12-31T06:38:11Z"
   },
   {
    "key": "e38c9cf0c412a729c225fa2b844f4ee4|home",
@@ -10514,13 +10531,15 @@
    "ev": 0.0423,
    "score": 5.9,
    "tipped_at": "2026-12-29T13:28:35Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 5.227,
-   "clv": 0.0522
+   "clv": 0.0522,
+   "result": "0-4",
+   "settled_at": "2026-12-31T06:38:11Z"
   },
   {
    "key": "efabfbb5bd7d70d3ca419c19f0080f97|home",
@@ -10598,13 +10617,15 @@
    "ev": -0.0239,
    "score": 4.0,
    "tipped_at": "2026-12-30T12:46:33Z",
-   "status": "open",
+   "status": "won",
    "tracked": false,
    "category": "safe",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 1.813,
-   "clv": -0.0238
+   "clv": -0.0238,
+   "result": "1-3",
+   "settled_at": "2026-12-31T06:38:11Z"
   },
   {
    "key": "b5903f892ee330960d3215c42390d6af|away",
