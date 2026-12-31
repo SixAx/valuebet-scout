@@ -1,56 +1,40 @@
 {
-  "date": "2026-12-30",
-  "summary": "Uitslagen gisteren: Everton–Manchester City 0-0 (Rulli hield City overeind maar City won niet) en Benfica–Sporting 3-1 (Pavlidis, Prestianni, Lukébakio na 0-1 van Zalazar). Geen eigen picks vandaag: enkel Barcelona in Espanyol haalt value ≥ 0,97, maar Gerard Martín is geschorst, De Jong en Christensen trainden dinsdag niet mee en Joan García (gebroken neus) is nog onzeker; de andere favorieten (Arsenal in Fulham 0,96, United–Sunderland 0,95) blijven onder de drempel. De odds in de app dateren nog van gisteren 14u28 en Unibet België-promo's van vandaag kon ik niet bevestigen.",
+  "date": "2026-12-31",
+  "summary": "Uitslagen gisteren: Fulham–Arsenal 1-2, Manchester United–Sunderland 2-0 (Rashford, Fernandes), Ipswich–Chelsea 0-4 (2x Caicedo, Rogers, João Pedro) en Coventry–Brentford 1-3 (2x Igor Thiago). Eén eigen pick voor W53: Barcelona wint in Espanyol @1,20 voor €10. Lamine Yamal, Pedri en Eric García zijn terug, maar De Jong en Christensen ontbreken en Gerard Martín is geschorst, dus een kleine inzet. De andere favorieten van het weekend blijven onder value 0,97 of onder 60% kans. Unibet België-promo's van vandaag kon ik niet bevestigen. De odds in de app komen nog van gisteren 12u46.",
   "adjustments": {},
   "match_notes": {
-    "4702c08839779282168d2aa43c5574e3": "World Soccer Talk (29/12): Joan García trainde dinsdag met masker, nog onduidelijk of hij zaterdag mag spelen; De Jong en Christensen trainden niet mee (blessure). Gerard Martín geschorst. Vorm Barça WWWWW, Espanyol WDDDW en acht matchen ongeslagen (FotMob/El1900, 28/12). Value 0,98 maar meerdere twijfels bij de favoriet in een derby: geen pick tot er duidelijkheid is.",
-    "dd26c58d8d16d61459d2f466db206ed5": "Sports Mole (29/12): Fulham drie competitienederlagen op rij zonder goal (0-4 Brighton, 0-3 Leeds, 0-2 Brentford), zonder Sessegnon, Bobb, King en Lecomte; Robinson en Charles terug. Arsenal (D W W D D) mist Mosquera en Kepa, Saka (dij) kleine kans; vier uitgelijkspelen op rij. Value 0,96 < 0,97: geen pick.",
-    "f75d58e41afc77de7f5e1fbf892a579d": "Sports Mole (29/12): United zonder Ugarte, Šeško, Baleba, Yoro en De Ligt; Cunha, Dorgu en Lisandro Martínez twijfel. Competitievorm United L W L L W (2 nederlagen in de laatste 5). Sunderland mist Angulo (geschorst), Xhaka, Brobbey, Meunier, Talbi en Browne. Value 0,95 en twee nederlagen in vijf: geen pick.",
-    "9c2249676e25040a6e28e430b8067ed3": "Sports Mole: Ipswich 11 matchen zonder zege en scoorde niet in vier van de laatste vijf; Emersonn out. Chelsea mist James, Hato, Anselmino en Emegha, João Pedro (knie) late test, Colwill terug na schorsing. Kans 59% < 60%: geen pick.",
-    "3a22512dccf13c475e6592e80fc898e3": "Sports Mole (28/12): Liverpool zonder Endo, Gravenberch, Bradley, Ekitiké en Kerkez (geschorst); Van Dijk grote twijfel (knie), Gakpo en Barcola lichte twijfel.",
-    "bcbe960e6a5b39536305f784e72be6c9": "Uitslag 29/12: Everton 0-0 Manchester City, Rulli in doel bij City (Sky Sports, ESPN).",
-    "f5387f42bf1e682bd490c4fd05c42f4b": "Uitslag 29/12: Benfica 3-1 Sporting, Zalazar 5' (0-1), Pavlidis 25', Prestianni 34', Lukébakio 90+1' (beIN Sports)."
+    "4702c08839779282168d2aa43c5574e3": "Vorm Barça WWWWW (o.a. 6-0 in Málaga, 3-0 tegen Real Sociedad), koploper met 51 punten; Espanyol DDW in de laatste drie, tiende, zonder Edu Expósito (FootballDream, 30/12). Lamine Yamal traint weer normaal en is beschikbaar, Pedri en Eric García zijn hersteld. De Jong (kuit) en Christensen (spier) zijn out, Gerard Martín is geschorst en Joan García (gebroken neus, masker) twijfelt (World Soccer Talk 30/12, Forbes 30/12). Value 0,98: kleine pick.",
+    "b8a1f873d3951ef7d81eac51e422e5e3": "Arsenal won gisteren 1-2 in Fulham. Vorm daarvoor DDDWW; Saka twijfel (dij). Ipswich DLLLL, tien matchen zonder zege, zonder Furlong en Palacios (FootballDream, 26/12) en verloor gisteren 0-4 van Chelsea. Value 0,96 < 0,97: geen pick.",
+    "dd26c58d8d16d61459d2f466db206ed5": "Uitslag 30/12: Fulham 1-2 Arsenal. Bassey scoorde voor Fulham, daarna Hincapié en Tzolis (SportyTrader).",
+    "f75d58e41afc77de7f5e1fbf892a579d": "Uitslag 30/12: Manchester United 2-0 Sunderland, goals van Rashford en Fernandes (ESPN, The Analyst).",
+    "9c2249676e25040a6e28e430b8067ed3": "Uitslag 30/12: Ipswich 0-4 Chelsea, met goals van Caicedo (37' en 50'), Rogers (78') en João Pedro (83') (FOX Sports).",
+    "59173e89b34c91bdb63264dfe7bc8d44": "Uitslag 30/12: Coventry 1-3 Brentford. Igor Thiago scoorde twee keer en Carvalho één keer; Rudoni scoorde voor Coventry (theScore)."
   },
   "community": {
-    "dd26c58d8d16d61459d2f466db206ed5": [
+    "4702c08839779282168d2aa43c5574e3": [
       {
         "outcome": "away",
-        "note": "Voorspelling 0-2 voor Arsenal: Fulham zit defensief in de problemen en Arsenal is bijna volledig.",
-        "source": "Sports Mole",
-        "url": "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
+        "note": "Het model van FootballDream voorspelt 0-2 voor Barcelona (69% winkans, xG 2,3 tegen 0,9).",
+        "source": "FootballDream",
+        "url": "https://www.footballdream.in/blog/espanyol-vs-barcelona-matchday-18-la-liga-2026-27"
       }
     ],
-    "f75d58e41afc77de7f5e1fbf892a579d": [
+    "b8a1f873d3951ef7d81eac51e422e5e3": [
       {
         "outcome": "home",
-        "note": "Voorspelling 2-0 voor United: Sunderland won sinds 2014 niet meer op Old Trafford en mist veel spelers.",
-        "source": "Sports Mole",
-        "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
-      }
-    ],
-    "9c2249676e25040a6e28e430b8067ed3": [
-      {
-        "outcome": "away",
-        "note": "Voorspelling 1-2 voor Chelsea: Ipswich scoort amper, Palmer, Rogers en Pedro Neto moeten het verschil maken.",
-        "source": "Sports Mole",
-        "url": "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+        "note": "Het model voorspelt 3-0 voor Arsenal (87% winkans) en ziet Ipswich als het zwakste team in vorm.",
+        "source": "FootballDream",
+        "url": "https://www.footballdream.in/blog/arsenal-vs-ipswich-town-gw19-premier-league-2026-27"
       }
     ]
   },
   "alerts": [
     {
-      "tag": "BLESSURE",
-      "time": "07:55",
-      "title": "Barça: De Jong en Christensen niet op training, García nog onzeker",
-      "body": "De Jong en Christensen trainden dinsdag niet mee, Joan García trainde met masker maar is nog niet vrijgegeven; Gerard Martín is geschorst (World Soccer Talk, 29/12). Raakt Espanyol–Barcelona @1,21 (2/1).",
-      "url": "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-29-2026/"
-    },
-    {
-      "tag": "BLESSURE",
-      "time": "07:57",
-      "title": "United met lange ziekenboeg tegen Sunderland",
-      "body": "Ugarte, Šeško, Baleba, Yoro en De Ligt zijn out, Cunha, Dorgu en Lisandro Martínez twijfel (Sports Mole). Sunderland mist dan weer zes spelers, onder wie Xhaka. Raakt Manchester United–Sunderland @1,57 vanavond.",
-      "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      "tag": "NIEUWS",
+      "time": "07:48",
+      "title": "Lamine Yamal terug bij Barça voor de derby",
+      "body": "Yamal traint na een maand hamstringblessure weer normaal en is beschikbaar tegen Espanyol; ook Pedri en Eric García zijn fit. De Jong en Christensen blijven out, Gerard Martín is geschorst en Joan García twijfelt. Dit raakt Espanyol–Barcelona @1,20 (2/1).",
+      "url": "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-30-2026/"
     }
   ],
   "results": {
@@ -85,8 +69,30 @@
     "f5387f42bf1e682bd490c4fd05c42f4b": {
       "home": 3,
       "away": 1
+    },
+    "dd26c58d8d16d61459d2f466db206ed5": {
+      "home": 1,
+      "away": 2
+    },
+    "f75d58e41afc77de7f5e1fbf892a579d": {
+      "home": 2,
+      "away": 0
+    },
+    "9c2249676e25040a6e28e430b8067ed3": {
+      "home": 0,
+      "away": 4
+    },
+    "59173e89b34c91bdb63264dfe7bc8d44": {
+      "home": 1,
+      "away": 3
     }
   },
-  "picks": [],
+  "picks": [
+    {
+      "key": "4702c08839779282168d2aa43c5574e3|away",
+      "stake": 10,
+      "reason": "Barcelona won zijn laatste vijf competitiematchen met ruime cijfers, en Lamine Yamal, Pedri en Eric García zijn terug. Value 0,98 haalt de drempel van 0,97, en LaLiga-favorieten zijn onze sterkste groep (+7,9%). De Jong en Christensen zijn out, Martín is geschorst en het is een derby, dus de inzet blijft klein (€10)."
+    }
+  ],
   "urgent": false
 }
