@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:08:41Z",
+ "generated_at": "2027-01-02T14:16:13Z",
  "fetched_at": "2027-01-02T12:08:41Z",
  "research_date": "2027-01-02",
  "odds_remaining": "488",
@@ -79,7 +79,9 @@
     "Unibet betaalt 1,16; een eerlijke odds voor die kans is 1,20. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 3,2% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €11,60 terug als het lukt (winst €1,60). In ongeveer 17% van de gevallen verlies je je inzet.",
     "Nieuws: Arteta (1/1): Saka (quadriceps, twee maanden out) kan terugkeren als hij de laatste trainingen afwerkt; verder een volledig fitte kern. Arsenal won 30/12 met 1-2 in Fulham. Ipswich (PL L-L-L-D-L) speelt onder interim-coach Sone Aluko (Sky Sports 1/1). Value 0,96 < 0,97: geen eigen pick."
-   ]
+   ],
+   "claude_pick": true,
+   "pick_reason": "Automatisch aangevuld: 83% winkans, value −3,2% bij odds 1,16."
   },
   {
    "key": "33c6284a1177c7cbc60698777868259e|away",
@@ -421,7 +423,9 @@
     "Unibet betaalt 1,42; een eerlijke odds voor die kans is 1,46. Het verschil is de marge van de bookmaker: op lange termijn kost dit ongeveer 2,9% van je inzet. Je wint deze bet vaak, maar niet gratis. Die marge is klein voor een favoriet.",
     "Met €10 krijg je €14,20 terug als het lukt (winst €4,20). In ongeveer 32% van de gevallen verlies je je inzet.",
     "Nieuws: Roma zonder Mancini en Hermoso, en Gasperini is geschorst (Gritti op de bank); Frosinone zonder Oyono en Monterisi (TMW 1/1). Value 0,93: geen pick."
-   ]
+   ],
+   "claude_pick": true,
+   "pick_reason": "Automatisch aangevuld: 68% winkans, value −2,9% bij odds 1,42."
   },
   {
    "key": "4a44ba4af189b53114dec27d2732e98e|home",
@@ -2971,17 +2975,17 @@
    {
     "week": "2026-W53",
     "label": "28/12 – 3/1",
-    "n": 1,
+    "n": 3,
     "won": 0,
     "lost": 0,
-    "open": 1,
+    "open": 3,
     "void": 0,
     "staked": 0.0,
     "returned": 0.0,
     "pnl": 0.0,
     "report": "",
     "breakdown": null,
-    "committed": 10
+    "committed": 30.0
    },
    {
     "week": "2026-W51",
