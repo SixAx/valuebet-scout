@@ -10871,13 +10871,15 @@
    "ev": 0.0349,
    "score": 5.4,
    "tipped_at": "2027-01-01T13:36:19Z",
-   "status": "open",
+   "status": "lost",
    "tracked": false,
    "category": "risky",
    "fixture_id": null,
    "promo": null,
    "last_fair_odds": 4.831,
-   "clv": 0.035
+   "clv": 0.035,
+   "result": "3-1",
+   "settled_at": "2027-01-02T06:43:35Z"
   },
   {
    "key": "b5903f892ee330960d3215c42390d6af|home",
