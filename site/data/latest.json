@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:43:35Z",
+ "generated_at": "2027-01-02T09:50:10Z",
  "fetched_at": "2027-01-01T13:36:19Z",
  "research_date": "2027-01-02",
  "odds_remaining": "495",
@@ -146,7 +146,7 @@
     "Barcelona is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Barcelona wint ongeveer 82%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,15, terwijl een eerlijke odds voor die kans 1,22 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,8% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €11,50 terug als het lukt (winst €1,50). In ongeveer 18% van de gevallen verlies je je inzet.",
-    "Nieuws: Pick van 31/12 blijft (Barcelona @1,24). Barça won 12 keer op rij en alle acht uitmatchen; out: De Jong, Christensen, Bardghji, Gerard Martín (geschorst); twijfel Pedri en Eric García, Yamal terug maar niet zeker basis. Espanyol is zeven matchen ongeslagen (won 0-2 in Valencia), maar won thuis sinds speeldag 1 niet meer; zonder Edu Expósito, Moscardó en Calatrava (EFE/Infobae 1/1)."
+    "Nieuws: Pick van 31/12 blijft (Barcelona @1,24). Barça won 12 keer op rij en alle acht uitmatchen; out: De Jong, Christensen, Bardghji, Gerard Martín (geschorst); twijfel Pedri en Eric García, Yamal terug maar niet zeker basis. Espanyol is zeven matchen ongeslagen (won 0-2 in Valencia), maar won thuis sinds speeldag 1 niet meer; zonder Edu Expósito, Moscardó en Calatrava (EFE/Infobae 1/1). Flick (persconferentie 1/1): Yamal kan starten, Joan García in doel, Éric García beschikbaar na aparte trainingen; De Jong en Christensen pas over ±een week terug (Crónica Global 1/1)."
    ],
    "claude_pick": true,
    "pick_reason": "Barcelona won zijn laatste vijf competitiematchen met ruime cijfers, en Lamine Yamal, Pedri en Eric García zijn terug. Value 0,98 haalt de drempel van 0,97, en LaLiga-favorieten zijn onze sterkste groep (+7,9%). De Jong en Christensen zijn out, Martín is geschorst en het is een derby, dus de inzet blijft klein (€10)."
@@ -427,7 +427,7 @@
     "Liverpool is de favoriet. Volgens 21 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Liverpool wint ongeveer 77%: zo'n 8 op 10 keer.",
     "Let op: Unibet betaalt 1,23, terwijl een eerlijke odds voor die kans 1,30 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,5% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €12,30 terug als het lukt (winst €2,30). In ongeveer 23% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Liverpool: Van Dijk (knie, zes matchen gemist) en Barcola grote twijfel; Endo, Gravenberch, Bradley en Ekitike out; Gakpo en Muñoz kleine twijfel (ziekte) (Sports Mole 31/12). Value 0,945: geen pick."
    ]
   },
   {
@@ -1386,7 +1386,7 @@
     "Atlético Madrid is de favoriet. Volgens 17 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat Atlético Madrid wint ongeveer 56%: zo'n 6 op 10 keer.",
     "Let op: Unibet betaalt 1,68, terwijl een eerlijke odds voor die kans 1,77 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 5,1% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €16,80 terug als het lukt (winst €6,80). In ongeveer 44% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Atlético (3e, 8 op 10 uitmatchen gewonnen, 0-2 in Celta) zonder Hjulmand, Álex Baena en Lookman; Julián Álvarez en Musso terug. Rayo twijfelt over Fran Pérez (griep), Luiz Felipe out (Comuniate 1/1). Atlético 56,5% < 60%: geen pick."
    ]
   },
   {
@@ -1590,7 +1590,7 @@
     "AS Roma is de favoriet. Volgens 22 bookmakers (waaronder Pinnacle, de scherpste) is de kans dat AS Roma wint ongeveer 66%: zo'n 7 op 10 keer.",
     "Let op: Unibet betaalt 1,42, terwijl een eerlijke odds voor die kans 1,53 is. Unibet rekent hier een grote marge: op lange termijn kost dit ongeveer 7,0% van je inzet. Je wint deze bet vaak, maar je wordt er te weinig voor betaald. Kijk eventueel of een combi-boost dit goedmaakt.",
     "Met €10 krijg je €14,20 terug als het lukt (winst €4,20). In ongeveer 34% van de gevallen verlies je je inzet.",
-    "Nog geen ploegnieuws verwerkt: dat gebeurt elke ochtend om 7u35."
+    "Nieuws: Roma zonder Mancini en Hermoso, en Gasperini is geschorst (Gritti op de bank); Frosinone zonder Oyono en Monterisi (TMW 1/1). Value 0,93: geen pick."
    ]
   },
   {
@@ -2731,9 +2731,30 @@
    "title": "Saka mogelijk terug tegen Ipswich",
    "body": "Arteta zegt dat Saka na twee maanden kan terugkeren; Arsenal heeft dan een volledig fitte kern. Arsenal–Ipswich @1,17 blijft wel te krap geprijsd (value 0,96).",
    "url": "https://www.skysports.com/football/news/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+  },
+  {
+   "tag": "NIEUWS",
+   "time": "10:55",
+   "title": "Flick: Yamal, Joan García en Éric García spelen in Espanyol",
+   "body": "Flick bevestigt dat Yamal kan starten, Joan García in doel staat en Éric García fit is; De Jong en Christensen blijven out. Goed nieuws voor de pick Barcelona @1,24; de odds (@1,15) zijn niet gezakt door dit nieuws.",
+   "url": "https://cronicaglobal.elespanol.com/culemania/primer-equipo/20270101/hansi-flick-lamine-garcia-espanyol-rcde-stadium/1003742824655_0.html"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:55",
+   "title": "Van Dijk grote twijfel tegen Coventry",
+   "body": "Van Dijk (knie) en Barcola zijn grote twijfel, Gravenberch, Endo, Bradley en Ekitike out. Raakt Liverpool–Coventry @1,23 (value 0,945): geen pick.",
+   "url": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-munoz-barcola-latest-liverpool-injury-suspension-list-vs-coventry_612146.html"
+  },
+  {
+   "tag": "BLESSURE",
+   "time": "10:55",
+   "title": "Atlético zonder Hjulmand, Baena en Lookman in Vallecas",
+   "body": "Drie afwezigen bij Atlético voor Rayo–Atlético (14u); Julián Álvarez is wel terug. Atlético @1,68 (56,5%) blijft onder de 60%-grens.",
+   "url": "https://www.comuniate.com/noticias/39965/rayo-vallecano-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga"
   }
  ],
- "summary": "Vandaag geen nieuwe eigen picks: geen enkele favoriet haalt tegelijk 60% kans en value ≥ 0,97 (de beste, Napoli–Cagliari op 7/1, zit op 0,967, en Napoli mist Meret, Buongiorno en Beukema). Leeds won gisteren 3-1 van Everton. De pick Barcelona in Espanyol (€10) blijft staan; het weekend vult de engine aan met favorieten die de drempels halen. De odds komen nog van gisteren 13u36, en Unibet België-promo's voor vandaag kon ik niet bevestigen.",
+ "summary": "Vandaag geen nieuwe eigen picks: geen enkele favoriet haalt tegelijk 60% kans en value ≥ 0,97 (de beste, Napoli–Cagliari op 7/1, zit op 0,967, en Napoli mist Meret, Buongiorno en Beukema). Leeds won gisteren 3-1 van Everton. De pick Barcelona in Espanyol (€10) blijft staan; het weekend vult de engine aan met favorieten die de drempels halen. De odds komen nog van gisteren 13u36, en Unibet België-promo's voor vandaag kon ik niet bevestigen. Weekendronde (10u55): Flick bevestigt Yamal, Joan García en Éric García voor de derby (goed voor de Barça-pick); Van Dijk is twijfel bij Liverpool en Atlético mist Hjulmand, Baena en Lookman. Geen nieuwe picks: geen favoriet van vandaag haalt 60% én value ≥ 0,97.",
  "portfolio": {
   "weeks": [
    {
